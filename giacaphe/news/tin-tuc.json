@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T07:12:31+07:00",
+  "generated_at": "2026-11-29T07:40:23+07:00",
   "date": "2026-11-29",
   "groups": [
     {
@@ -9,20 +9,20 @@
       "important": true,
       "items": [
         {
+          "id": "tbtc-207694",
+          "title": "Ngày 29/11: Giá cà phê phục hồi mạnh, hồ tiêu chưa dứt đà giảm",
+          "url": "https://thoibaotaichinhvietnam.vn/ngay-29-11-gia-ca-phe-phuc-hoi-manh-ho-tieu-chua-dut-da-giam-207694.html",
+          "source": "Thời báo Tài chính Việt Nam",
+          "published_at": "2026-11-29T06:34:38+07:00",
+          "image": "https://photo-baomoi.bmcdn.me/w250_r3x2/2026_11_29_578_56626291/265dc7d0839b6ac5338a.jpg"
+        },
+        {
           "id": "bm-56625973",
           "title": "Giá cà phê hôm nay 29/11: Trong nước phục hồi mạnh, Robusta tăng hơn 3%",
           "url": "https://baomoi.com/gia-ca-phe-hom-nay-29-11-trong-nuoc-phuc-hoi-manh-robusta-tang-hon-3-c56625973.epi",
           "source": "Báo Lào Cai",
           "published_at": "2026-11-29T06:29:00+07:00",
           "image": "https://photo-baomoi.bmcdn.me/w250_r3x2/2026_11_29_438_56625973/a08b5c99c3d22a8c73c3.jpg"
-        },
-        {
-          "id": "tbtc-207694",
-          "title": "Ngày 29 11 Giá cà phê phục hồi mạnh hồ tiêu chưa dứt đà giảm",
-          "url": "https://thoibaotaichinhvietnam.vn/ngay-29-11-gia-ca-phe-phuc-hoi-manh-ho-tieu-chua-dut-da-giam-207694.html",
-          "source": "Thời báo Tài chính Việt Nam",
-          "published_at": "2026-11-29T06:34:38+07:00",
-          "image": ""
         },
         {
           "id": "thcl-295702",
@@ -108,6 +108,38 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sau-rieng",
+      "label": "Sầu riêng",
+      "title": "Tin tức sầu riêng",
+      "date": "2026-11-29",
+      "groups": [
+        {
+          "id": "gia-sau-rieng-2026-11-29",
+          "label": "Giá sầu riêng ngày 29/11",
+          "important": false,
+          "items": [
+            {
+              "id": "dnhn-155382",
+              "title": "Giá sầu riêng hôm nay 29 11 Thị trường giữ đà ổn định",
+              "url": "https://doanhnghiephoinhap.vn/gia-sau-rieng-hom-nay-2911-thi-truong-giu-da-on-dinh-155382.html",
+              "source": "Doanh nghiệp và Hội nhập",
+              "published_at": "2026-11-29T07:30:19+07:00",
+              "image": "https://doanhnghiephoinhap.vn/stores/news_dataimages/2026/112026/29/06/in_social/anh-sau-rieng-lua-gao-heo-hoi-220261129064033.png",
+              "image_small": "news/anh/4f8bfe4a75b0b63849b2.jpg"
+            },
+            {
+              "id": "thcl-295709",
+              "title": "Giá sầu riêng hôm nay 29/11: Tăng ở Lâm Đồng",
+              "url": "https://hangthat.thuonghieucongluan.com.vn/gia-sau-rieng-hom-nay-29-11-tang-o-lam-dong-a295709.html",
+              "source": "Thương hiệu và Công luận",
+              "published_at": "2026-11-29T07:21:00+07:00",
+              "image": ""
+            }
+          ]
+        }
+      ]
     }
   ],
   "hien_thi": {
@@ -120,18 +152,32 @@
     "ca_phe_trong": null,
     "muc": [
       {
+        "chu_de": "sau-rieng",
+        "id": "dnhn-155382",
+        "the": "Sầu riêng",
+        "dong_nguon": "Doanh nghiệp và Hội nhập · 07:30",
+        "noi_bat": false
+      },
+      {
+        "chu_de": "sau-rieng",
+        "id": "thcl-295709",
+        "the": "Sầu riêng",
+        "dong_nguon": "Thương hiệu và Công luận · 07:21",
+        "noi_bat": false
+      },
+      {
         "chu_de": "",
         "id": "tbtc-207694",
         "the": "Cà phê",
         "dong_nguon": "Thời báo Tài chính Việt Nam · 06:34",
-        "noi_bat": false
+        "noi_bat": true
       },
       {
         "chu_de": "",
         "id": "bm-56625973",
         "the": "Cà phê",
         "dong_nguon": "Báo Lào Cai · 06:29",
-        "noi_bat": true
+        "noi_bat": false
       },
       {
         "chu_de": "",
