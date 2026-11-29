@@ -1,6 +1,6 @@
 # Sổ học kinh nghiệm dự đoán giá cà phê
 
-Cập nhật: 29/11/2026 22:00. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
+Cập nhật: 30/11/2026 06:15. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
 
 Đây là sổ nội bộ để cải thiện mô hình — không phải khuyến nghị mua bán.
 
@@ -68,12 +68,12 @@ Tỷ lệ truyền dẫn thực (giá trong nước chép bao nhiêu phần cú 
 
 | beta | Sai số TB nếu dùng |
 |---|---|
-| 0,3 | 598 đ |
-| 0,4 | 548 đ |
+| 0,3 | 595 đ |
+| 0,4 | 546 đ |
 | 0,5 | 515 đ |
-| 0,6 | 518 đ |
-| 0,7 | 534 đ |
-| 0,8 | 557 đ |
+| 0,6 | 520 đ |
+| 0,7 | 539 đ |
+| 0,8 | 565 đ |
 
 ### Năm lỗi lớn nhất và lý do
 
