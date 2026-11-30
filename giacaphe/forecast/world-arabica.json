@@ -1,25 +1,13 @@
 {
-  "generated_at": "2026-11-30T06:15:15+07:00",
+  "generated_at": "2026-11-30T11:06:32+07:00",
   "model": "tv-live-v1",
   "horizon_days": 7,
-  "trained_days": 89,
+  "trained_days": 90,
   "anchor": {
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "price": 6075
   },
   "predictions": [
-    {
-      "date": "2026-11-29",
-      "price": 6075,
-      "low": 6025,
-      "high": 6125
-    },
-    {
-      "date": "2026-11-30",
-      "price": 6075,
-      "low": 6025,
-      "high": 6125
-    },
     {
       "date": "2026-12-01",
       "price": 6074,
@@ -49,6 +37,18 @@
       "price": 6071,
       "low": 5601,
       "high": 6541
+    },
+    {
+      "date": "2026-12-06",
+      "price": 6071,
+      "low": 5601,
+      "high": 6541
+    },
+    {
+      "date": "2026-12-07",
+      "price": 6071,
+      "low": 5601,
+      "high": 6541
     }
   ],
   "accuracy_30d": {
@@ -59,16 +59,16 @@
   "stats": {
     "window_days": 30,
     "high": {
-      "date": "2026-10-24",
-      "price": 6778
+      "date": "2026-10-27",
+      "price": 6635
     },
     "low": {
       "date": "2026-11-25",
       "price": 5789
     },
-    "average": 6146,
-    "ma7": 5930,
-    "ma30": 6146
+    "average": 6123,
+    "ma7": 5952,
+    "ma30": 6123
   },
   "disclaimer": "Dự đoán tham khảo, không phải khuyến nghị mua bán.",
   "series": "arabica",
@@ -83,7 +83,7 @@
     "rsi": 50.45032343848855,
     "close": 6075.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-11-30T06:15:15+07:00",
+    "fetched_at": "2026-11-30T11:06:32+07:00",
     "open": 6045.0,
     "high": 6205.0,
     "low": 6031.0,
@@ -95,17 +95,9 @@
     "sai_so": "21 lần dự đoán Arabica gần nhất lệch giá thật trung bình 98 USD/tấn"
   },
   "pre_session": {
-    "anchor_date": "2026-11-28",
+    "anchor_date": "2026-11-30",
     "anchor_price": 6075,
     "predictions": [
-      {
-        "date": "2026-11-29",
-        "price": 6075
-      },
-      {
-        "date": "2026-11-30",
-        "price": 6075
-      },
       {
         "date": "2026-12-01",
         "price": 6074
@@ -113,6 +105,14 @@
       {
         "date": "2026-12-02",
         "price": 6073
+      },
+      {
+        "date": "2026-12-03",
+        "price": 6072
+      },
+      {
+        "date": "2026-12-04",
+        "price": 6072
       }
     ]
   }
