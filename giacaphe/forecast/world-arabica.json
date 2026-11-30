@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:00:17+07:00",
+  "generated_at": "2026-12-01T06:15:20+07:00",
   "model": "tv-live-v1",
   "horizon_days": 7,
   "trained_days": 90,
@@ -10,51 +10,51 @@
   "predictions": [
     {
       "date": "2026-12-01",
-      "price": 5927,
-      "low": 5798,
-      "high": 6056
+      "price": 5904,
+      "low": 5854,
+      "high": 5954
     },
     {
       "date": "2026-12-02",
-      "price": 5913,
-      "low": 5667,
-      "high": 6160
+      "price": 5890,
+      "low": 5680,
+      "high": 6100
     },
     {
       "date": "2026-12-03",
-      "price": 5903,
-      "low": 5579,
-      "high": 6227
+      "price": 5880,
+      "low": 5583,
+      "high": 6177
     },
     {
       "date": "2026-12-04",
-      "price": 5895,
-      "low": 5509,
-      "high": 6281
+      "price": 5872,
+      "low": 5508,
+      "high": 6236
     },
     {
       "date": "2026-12-05",
-      "price": 5889,
-      "low": 5450,
-      "high": 6329
+      "price": 5866,
+      "low": 5446,
+      "high": 6287
     },
     {
       "date": "2026-12-06",
-      "price": 5889,
-      "low": 5450,
-      "high": 6329
+      "price": 5866,
+      "low": 5446,
+      "high": 6287
     },
     {
       "date": "2026-12-07",
-      "price": 5889,
-      "low": 5450,
-      "high": 6329
+      "price": 5866,
+      "low": 5446,
+      "high": 6287
     }
   ],
   "accuracy_30d": {
     "samples": 21,
-    "mae": 98,
-    "direction_hit_rate": 0.364
+    "mae": 104,
+    "direction_hit_rate": 0.417
   },
   "stats": {
     "window_days": 30,
@@ -80,19 +80,19 @@
     "rating": -0.5121212121212121,
     "rating_ma": -0.9333333333333333,
     "rating_other": -0.09090909090909091,
-    "rsi": 44.96827240593779,
-    "close": 5927.0,
+    "rsi": 44.2153219387073,
+    "close": 5904.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-11-30T22:00:17+07:00",
+    "fetched_at": "2026-12-01T06:15:20+07:00",
     "open": 6075.0,
     "high": 6152.0,
-    "low": 5897.0,
-    "volume": 7439
+    "low": 5887.0,
+    "volume": 15243
   },
   "the": {
     "schema": 1,
     "the": [],
-    "sai_so": "21 lần dự đoán Arabica gần nhất lệch giá thật trung bình 98 USD/tấn"
+    "sai_so": "21 lần dự đoán Arabica gần nhất lệch giá thật trung bình 104 USD/tấn"
   },
   "pre_session": {
     "anchor_date": "2026-11-30",
