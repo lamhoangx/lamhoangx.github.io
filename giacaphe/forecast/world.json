@@ -1,6 +1,6 @@
 {
   "model": "robusta-technical-v3",
-  "generated_at": "2026-12-01T22:00:19+07:00",
+  "generated_at": "2026-12-02T06:15:17+07:00",
   "horizon_days": 7,
   "trained_days": 91,
   "anchor": {
@@ -10,51 +10,51 @@
   "predictions": [
     {
       "date": "2026-12-02",
-      "price": 2935,
-      "low": 2887,
-      "high": 2983
+      "price": 2927,
+      "low": 2903,
+      "high": 2951
     },
     {
       "date": "2026-12-03",
-      "price": 2942,
-      "low": 2840,
-      "high": 3043
+      "price": 2923,
+      "low": 2835,
+      "high": 3012
     },
     {
       "date": "2026-12-04",
-      "price": 2937,
-      "low": 2802,
-      "high": 3072
+      "price": 2923,
+      "low": 2797,
+      "high": 3049
     },
     {
       "date": "2026-12-05",
-      "price": 2935,
-      "low": 2774,
-      "high": 3097
+      "price": 2924,
+      "low": 2769,
+      "high": 3078
     },
     {
       "date": "2026-12-06",
-      "price": 2935,
-      "low": 2774,
-      "high": 3097
+      "price": 2924,
+      "low": 2769,
+      "high": 3078
     },
     {
       "date": "2026-12-07",
-      "price": 2935,
-      "low": 2774,
-      "high": 3097
+      "price": 2924,
+      "low": 2769,
+      "high": 3078
     },
     {
       "date": "2026-12-08",
-      "price": 2932,
-      "low": 2747,
-      "high": 3116
+      "price": 2922,
+      "low": 2744,
+      "high": 3100
     }
   ],
   "accuracy_30d": {
-    "samples": 5,
-    "mae": 51,
-    "direction_hit_rate": 0.6
+    "samples": 6,
+    "mae": 53,
+    "direction_hit_rate": 0.5
   },
   "pre_session": {
     "anchor_date": "2026-12-01",
@@ -113,18 +113,18 @@
     "rating": -0.4,
     "rating_ma": -0.8,
     "rating_other": 0,
-    "rsi": 37.47949972787759,
-    "close": 2935.0,
+    "rsi": 36.99213298225914,
+    "close": 2927.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-12-01T22:00:19+07:00",
+    "fetched_at": "2026-12-02T06:15:17+07:00",
     "open": 2978.0,
     "high": 3002.0,
     "low": 2909.0,
-    "volume": 9852
+    "volume": 14831
   },
   "the": {
     "schema": 1,
     "the": [],
-    "sai_so": "5 lần dự đoán Robusta gần nhất lệch giá thật trung bình 51 USD/tấn"
+    "sai_so": "6 lần dự đoán Robusta gần nhất lệch giá thật trung bình 53 USD/tấn"
   }
 }
