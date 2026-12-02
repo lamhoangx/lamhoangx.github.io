@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T10:10:12+07:00",
+  "updated_at": "2026-12-02T14:40:11+07:00",
   "fallback_host": "https://lamhoangx.github.io/giacaphe/",
   "domestic": {
     "unit": "VND/kg",
@@ -661,28 +661,10 @@
       {
         "ten": "Robusta",
         "phu": "London · USD/⁠tấn\nPhiên Thứ 3, 01/12",
-        "mo_lai": {
-          "san": "robusta",
-          "luc": "2026-12-02T16:00:00+07:00"
-        },
         "gia": "2.927",
         "doi": {
           "chu": "▼ 1,8%",
           "mau": "giam"
-        },
-        "doi_ngay": {
-          "2026-12-01": {
-            "chu": "▼ 1,8%",
-            "mau": "giam"
-          },
-          "2026-12-02": {
-            "chu": "▼ 1,8%",
-            "mau": "giam"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "gia_san": {
@@ -695,6 +677,10 @@
           "ngay_gia": "2026-12-02",
           "gia": 2927,
           "tham_chieu": 2982
+        },
+        "mo_lai": {
+          "san": "robusta",
+          "luc": "2026-12-02T16:00:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -849,33 +835,29 @@
               "tu": "2026-12-12T00:30:00+07:00"
             }
           ]
-        }
-      },
-      {
-        "ten": "Arabica",
-        "phu": "New York · USD/⁠tấn\nPhiên Thứ 3, 01/12",
-        "mo_lai": {
-          "san": "arabica",
-          "luc": "2026-12-02T16:15:00+07:00"
-        },
-        "gia": "5.808",
-        "doi": {
-          "chu": "▼ 1,78%",
-          "mau": "giam"
         },
         "doi_ngay": {
           "2026-12-01": {
-            "chu": "▼ 1,78%",
+            "chu": "▼ 1,8%",
             "mau": "giam"
           },
           "2026-12-02": {
-            "chu": "▼ 1,78%",
+            "chu": "▼ 1,8%",
             "mau": "giam"
           },
           "khac": {
             "chu": "---",
             "mau": null
           }
+        }
+      },
+      {
+        "ten": "Arabica",
+        "phu": "New York · USD/⁠tấn\nPhiên Thứ 3, 01/12",
+        "gia": "5.808",
+        "doi": {
+          "chu": "▼ 1,78%",
+          "mau": "giam"
         },
         "bieu_do_the_gioi": true,
         "gia_san": {
@@ -888,6 +870,10 @@
           "ngay_gia": "2026-12-02",
           "gia": 5808,
           "tham_chieu": 5913
+        },
+        "mo_lai": {
+          "san": "arabica",
+          "luc": "2026-12-02T16:15:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -1042,6 +1028,20 @@
               "tu": "2026-12-12T01:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-01": {
+            "chu": "▼ 1,78%",
+            "mau": "giam"
+          },
+          "2026-12-02": {
+            "chu": "▼ 1,78%",
+            "mau": "giam"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -1073,6 +1073,19 @@
       }
     ],
     "san_mo_lai": "Sàn mở lại từ 16:00 Thứ 4",
+    "bieu_do_the_gioi": {
+      "diem": {
+        "robusta": {
+          "ngay": "2026-12-02",
+          "gia": 2927
+        },
+        "arabica": {
+          "ngay": "2026-12-02",
+          "gia": 5808
+        }
+      },
+      "moi_nhat": "2.927 USD/tấn · Thứ Tư, 02/12/2026 · 10:10"
+    },
     "ky_han": {
       "san": [
         {
@@ -1209,6 +1222,269 @@
         }
       ]
     },
+    "tieu_de_tab": {
+      "trong_nuoc": {
+        "2026-12-02": "Trung bình 73.400 đ/⁠kg",
+        "khac": "Ngày 02/12: TB 73.400 đ/⁠kg"
+      },
+      "the_gioi": {
+        "mo": "Đang mở cửa",
+        "dong": "Đóng cửa",
+        "quang": [
+          {
+            "tu": "2026-12-02T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "2026-12-02": "Đóng cửa · mở lại 16:00",
+              "2026-12-01": "Đóng cửa · mở lại 16:00 ngày mai",
+              "khac": "Đóng cửa · mở lại 16:00 Thứ 4"
+            }
+          },
+          {
+            "tu": "2026-12-02T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-02T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-03T00:30:00+07:00",
+            "mo": true,
+            "nhan": "New York đang mở",
+            "chu": {
+              "khac": "New York đang mở · đóng 01:30"
+            }
+          },
+          {
+            "tu": "2026-12-03T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "2026-12-03": "Đóng cửa · mở lại 16:00",
+              "2026-12-02": "Đóng cửa · mở lại 16:00 ngày mai",
+              "khac": "Đóng cửa · mở lại 16:00 Thứ 5"
+            }
+          },
+          {
+            "tu": "2026-12-03T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-03T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-04T00:30:00+07:00",
+            "mo": true,
+            "nhan": "New York đang mở",
+            "chu": {
+              "khac": "New York đang mở · đóng 01:30"
+            }
+          },
+          {
+            "tu": "2026-12-04T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "2026-12-04": "Đóng cửa · mở lại 16:00",
+              "2026-12-03": "Đóng cửa · mở lại 16:00 ngày mai",
+              "khac": "Đóng cửa · mở lại 16:00 Thứ 6"
+            }
+          },
+          {
+            "tu": "2026-12-04T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-04T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-05T00:30:00+07:00",
+            "mo": true,
+            "nhan": "New York đang mở",
+            "chu": {
+              "khac": "New York đang mở · đóng 01:30"
+            }
+          },
+          {
+            "tu": "2026-12-05T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "2026-12-07": "Đóng cửa · mở lại 16:00",
+              "2026-12-06": "Đóng cửa · mở lại 16:00 ngày mai",
+              "khac": "Đóng cửa · mở lại 16:00 Thứ 2"
+            }
+          },
+          {
+            "tu": "2026-12-07T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-07T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-08T00:30:00+07:00",
+            "mo": true,
+            "nhan": "New York đang mở",
+            "chu": {
+              "khac": "New York đang mở · đóng 01:30"
+            }
+          },
+          {
+            "tu": "2026-12-08T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "2026-12-08": "Đóng cửa · mở lại 16:00",
+              "2026-12-07": "Đóng cửa · mở lại 16:00 ngày mai",
+              "khac": "Đóng cửa · mở lại 16:00 Thứ 3"
+            }
+          },
+          {
+            "tu": "2026-12-08T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-08T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-09T00:30:00+07:00",
+            "mo": true,
+            "nhan": "New York đang mở",
+            "chu": {
+              "khac": "New York đang mở · đóng 01:30"
+            }
+          },
+          {
+            "tu": "2026-12-09T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "2026-12-09": "Đóng cửa · mở lại 16:00",
+              "2026-12-08": "Đóng cửa · mở lại 16:00 ngày mai",
+              "khac": "Đóng cửa · mở lại 16:00 Thứ 4"
+            }
+          },
+          {
+            "tu": "2026-12-09T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-09T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-10T00:30:00+07:00",
+            "mo": true,
+            "nhan": "New York đang mở",
+            "chu": {
+              "khac": "New York đang mở · đóng 01:30"
+            }
+          },
+          {
+            "tu": "2026-12-10T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "2026-12-10": "Đóng cửa · mở lại 16:00",
+              "2026-12-09": "Đóng cửa · mở lại 16:00 ngày mai",
+              "khac": "Đóng cửa · mở lại 16:00 Thứ 5"
+            }
+          },
+          {
+            "tu": "2026-12-10T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-10T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-11T00:30:00+07:00",
+            "mo": true,
+            "nhan": "New York đang mở",
+            "chu": {
+              "khac": "New York đang mở · đóng 01:30"
+            }
+          },
+          {
+            "tu": "2026-12-11T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "2026-12-11": "Đóng cửa · mở lại 16:00",
+              "2026-12-10": "Đóng cửa · mở lại 16:00 ngày mai",
+              "khac": "Đóng cửa · mở lại 16:00 Thứ 6"
+            }
+          },
+          {
+            "tu": "2026-12-11T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-11T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa · đóng 00:30"
+            }
+          },
+          {
+            "tu": "2026-12-12T00:30:00+07:00"
+          }
+        ]
+      }
+    },
     "chia_se_chung": "\n\nGiá các tỉnh:\n- Đắk Lắk: 73.400 đ/kg\n- Lâm Đồng: 72.300 đ/kg\n- Gia Lai: 73.400 đ/kg\n- Đắk Nông: 73.500 đ/kg\n\nThế giới: Robusta London 2.927 USD/tấn\n\n(Xem trên app Giá cà phê: https://play.google.com/store/apps/details?id=com.lamhoangx.giacaphe)",
     "gia_cu": {
       "hom_nay": "Đang hiện giá ngày Thứ Tư, 02/12/2026.",
@@ -1216,19 +1492,6 @@
         "2026-12-02": "Giá ngày 02/12/2026 — chưa cập nhật hôm nay"
       }
     },
-    "the_gioi_moi_nhat": "2.927 USD/tấn · Thứ Tư, 02/12/2026",
-    "bieu_do_the_gioi": {
-      "diem": {
-        "robusta": {
-          "ngay": "2026-12-02",
-          "gia": 2927
-        },
-        "arabica": {
-          "ngay": "2026-12-02",
-          "gia": 5808
-        }
-      },
-      "moi_nhat": "2.927 USD/tấn · Thứ Tư, 02/12/2026 · 10:10"
-    }
+    "the_gioi_moi_nhat": "2.927 USD/tấn · Thứ Tư, 02/12/2026"
   }
 }
