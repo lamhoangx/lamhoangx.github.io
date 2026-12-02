@@ -1,54 +1,54 @@
 {
-  "generated_at": "2026-12-02T06:15:17+07:00",
+  "generated_at": "2026-12-02T10:10:19+07:00",
   "model": "tv-live-v1",
   "horizon_days": 7,
-  "trained_days": 91,
+  "trained_days": 92,
   "anchor": {
-    "date": "2026-12-01",
-    "price": 5913
+    "date": "2026-12-02",
+    "price": 5808
   },
   "predictions": [
     {
-      "date": "2026-12-02",
-      "price": 5816,
-      "low": 5768,
-      "high": 5864
-    },
-    {
       "date": "2026-12-03",
-      "price": 5799,
-      "low": 5595,
-      "high": 6003
+      "price": 5791,
+      "low": 5592,
+      "high": 5991
     },
     {
       "date": "2026-12-04",
-      "price": 5786,
-      "low": 5498,
-      "high": 6074
+      "price": 5779,
+      "low": 5497,
+      "high": 6061
     },
     {
       "date": "2026-12-05",
-      "price": 5777,
+      "price": 5770,
       "low": 5424,
-      "high": 6130
+      "high": 6115
     },
     {
       "date": "2026-12-06",
-      "price": 5777,
+      "price": 5770,
       "low": 5424,
-      "high": 6130
+      "high": 6115
     },
     {
       "date": "2026-12-07",
-      "price": 5777,
+      "price": 5770,
       "low": 5424,
-      "high": 6130
+      "high": 6115
     },
     {
       "date": "2026-12-08",
-      "price": 5770,
-      "low": 5363,
-      "high": 6177
+      "price": 5763,
+      "low": 5364,
+      "high": 6161
+    },
+    {
+      "date": "2026-12-09",
+      "price": 5758,
+      "low": 5312,
+      "high": 6203
     }
   ],
   "accuracy_30d": {
@@ -59,16 +59,16 @@
   "stats": {
     "window_days": 30,
     "high": {
-      "date": "2026-10-28",
-      "price": 6476
+      "date": "2026-11-03",
+      "price": 6440
     },
     "low": {
       "date": "2026-11-25",
       "price": 5789
     },
-    "average": 6099,
-    "ma7": 5951,
-    "ma30": 6099
+    "average": 6076,
+    "ma7": 5938,
+    "ma30": 6076
   },
   "disclaimer": "Dự đoán tham khảo, không phải khuyến nghị mua bán.",
   "series": "arabica",
@@ -80,10 +80,10 @@
     "rating": -0.6484848484848484,
     "rating_ma": -0.9333333333333333,
     "rating_other": -0.36363636363636365,
-    "rsi": 41.35426215282362,
-    "close": 5816.0,
+    "rsi": 41.12307870387828,
+    "close": 5808.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-12-02T06:15:17+07:00",
+    "fetched_at": "2026-12-02T10:10:19+07:00",
     "open": 5964.0,
     "high": 5973.0,
     "low": 5789.0,
@@ -95,24 +95,24 @@
     "sai_so": "22 lần dự đoán Arabica gần nhất lệch giá thật trung bình 103 USD/tấn"
   },
   "pre_session": {
-    "anchor_date": "2026-12-01",
-    "anchor_price": 5913,
+    "anchor_date": "2026-12-02",
+    "anchor_price": 5808,
     "predictions": [
       {
-        "date": "2026-12-02",
-        "price": 5900
-      },
-      {
         "date": "2026-12-03",
-        "price": 5890
+        "price": 5791
       },
       {
         "date": "2026-12-04",
-        "price": 5882
+        "price": 5779
       },
       {
         "date": "2026-12-05",
-        "price": 5876
+        "price": 5770
+      },
+      {
+        "date": "2026-12-06",
+        "price": 5770
       }
     ]
   }
