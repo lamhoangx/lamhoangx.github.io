@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T22:00:14+07:00",
+  "generated_at": "2026-12-04T05:40:16+07:00",
   "source": "MET Norway",
   "regions": {
     "daklak": {
       "place": "Buôn Ma Thuột",
       "days": [
         {
-          "date": "2026-12-03",
-          "t_min": 22,
-          "t_max": 22,
+          "date": "2026-12-04",
+          "t_min": 21,
+          "t_max": 28,
           "rain_mm": 0.0,
           "rain": {
             "sang": 0.0,
@@ -18,25 +18,25 @@
           }
         },
         {
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "t_min": 21,
-          "t_max": 28,
-          "rain_mm": 0.3,
+          "t_max": 29,
+          "rain_mm": 0.0,
           "rain": {
             "sang": 0.0,
-            "chieu": 0.3,
+            "chieu": 0.0,
             "toi": 0.0
           }
         },
         {
-          "date": "2026-12-05",
-          "t_min": 22,
-          "t_max": 28,
-          "rain_mm": 0.4,
+          "date": "2026-12-06",
+          "t_min": 21,
+          "t_max": 29,
+          "rain_mm": 0.1,
           "rain": {
             "sang": 0.0,
-            "chieu": 0.4,
-            "toi": 0.0
+            "chieu": 0.0,
+            "toi": 0.1
           }
         }
       ],
@@ -44,25 +44,6 @@
         "tieu_de": "Thời tiết 3 ngày · Buôn Ma Thuột",
         "nguon": "Nguồn: Viện Khí tượng Na Uy (MET Norway)",
         "ngay": [
-          {
-            "ngay": "2026-12-03",
-            "nhan": {
-              "2026-12-03": "Hôm nay",
-              "2026-12-02": "Ngày mai",
-              "khac": "Thứ 5, 03/12"
-            },
-            "ten": {
-              "2026-12-03": "Hôm nay",
-              "2026-12-02": "Ngày mai",
-              "khac": "Thứ 5"
-            },
-            "ngay_thang": "03/12",
-            "nhiet_do": "22–22°C",
-            "mua_gon": "Không mưa",
-            "mua_mm": null,
-            "mua_day_du": "Không mưa",
-            "co_mua": false
-          },
           {
             "ngay": "2026-12-04",
             "nhan": {
@@ -77,10 +58,10 @@
             },
             "ngay_thang": "04/12",
             "nhiet_do": "21–28°C",
-            "mua_gon": "Có thể mưa nhỏ",
+            "mua_gon": "Không mưa",
             "mua_mm": null,
-            "mua_day_du": "Có thể mưa nhỏ (dưới 1 mm)",
-            "co_mua": true
+            "mua_day_du": "Không mưa",
+            "co_mua": false
           },
           {
             "ngay": "2026-12-05",
@@ -95,11 +76,30 @@
               "khac": "Thứ 7"
             },
             "ngay_thang": "05/12",
-            "nhiet_do": "22–28°C",
-            "mua_gon": "Có thể mưa nhỏ",
+            "nhiet_do": "21–29°C",
+            "mua_gon": "Không mưa",
             "mua_mm": null,
-            "mua_day_du": "Có thể mưa nhỏ (dưới 1 mm)",
-            "co_mua": true
+            "mua_day_du": "Không mưa",
+            "co_mua": false
+          },
+          {
+            "ngay": "2026-12-06",
+            "nhan": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật, 06/12"
+            },
+            "ten": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật"
+            },
+            "ngay_thang": "06/12",
+            "nhiet_do": "21–29°C",
+            "mua_gon": "Không mưa",
+            "mua_mm": null,
+            "mua_day_du": "Không mưa",
+            "co_mua": false
           }
         ]
       }
@@ -108,24 +108,13 @@
       "place": "Gia Nghĩa",
       "days": [
         {
-          "date": "2026-12-03",
-          "t_min": 21,
-          "t_max": 21,
-          "rain_mm": 0.0,
-          "rain": {
-            "sang": 0.0,
-            "chieu": 0.0,
-            "toi": 0.0
-          }
-        },
-        {
           "date": "2026-12-04",
           "t_min": 19,
           "t_max": 29,
-          "rain_mm": 2.3,
+          "rain_mm": 2.4,
           "rain": {
             "sang": 0.0,
-            "chieu": 2.3,
+            "chieu": 2.4,
             "toi": 0.0
           }
         },
@@ -133,10 +122,21 @@
           "date": "2026-12-05",
           "t_min": 20,
           "t_max": 30,
-          "rain_mm": 3.4,
+          "rain_mm": 5.7,
           "rain": {
             "sang": 0.0,
-            "chieu": 3.4,
+            "chieu": 5.7,
+            "toi": 0.0
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "t_min": 21,
+          "t_max": 30,
+          "rain_mm": 4.2,
+          "rain": {
+            "sang": 0.5,
+            "chieu": 3.7,
             "toi": 0.0
           }
         }
@@ -145,25 +145,6 @@
         "tieu_de": "Thời tiết 3 ngày · Gia Nghĩa",
         "nguon": "Nguồn: Viện Khí tượng Na Uy (MET Norway)",
         "ngay": [
-          {
-            "ngay": "2026-12-03",
-            "nhan": {
-              "2026-12-03": "Hôm nay",
-              "2026-12-02": "Ngày mai",
-              "khac": "Thứ 5, 03/12"
-            },
-            "ten": {
-              "2026-12-03": "Hôm nay",
-              "2026-12-02": "Ngày mai",
-              "khac": "Thứ 5"
-            },
-            "ngay_thang": "03/12",
-            "nhiet_do": "21–21°C",
-            "mua_gon": "Không mưa",
-            "mua_mm": null,
-            "mua_day_du": "Không mưa",
-            "co_mua": false
-          },
           {
             "ngay": "2026-12-04",
             "nhan": {
@@ -179,8 +160,8 @@
             "ngay_thang": "04/12",
             "nhiet_do": "19–29°C",
             "mua_gon": "Mưa chiều",
-            "mua_mm": "cả ngày 2,3 mm",
-            "mua_day_du": "Có mưa buổi chiều (cả ngày 2,3 mm)",
+            "mua_mm": "cả ngày 2,4 mm",
+            "mua_day_du": "Có mưa buổi chiều (cả ngày 2,4 mm)",
             "co_mua": true
           },
           {
@@ -198,8 +179,27 @@
             "ngay_thang": "05/12",
             "nhiet_do": "20–30°C",
             "mua_gon": "Mưa chiều",
-            "mua_mm": "cả ngày 3,4 mm",
-            "mua_day_du": "Có mưa buổi chiều (cả ngày 3,4 mm)",
+            "mua_mm": "cả ngày 5,7 mm",
+            "mua_day_du": "Có mưa buổi chiều (cả ngày 5,7 mm)",
+            "co_mua": true
+          },
+          {
+            "ngay": "2026-12-06",
+            "nhan": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật, 06/12"
+            },
+            "ten": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật"
+            },
+            "ngay_thang": "06/12",
+            "nhiet_do": "21–30°C",
+            "mua_gon": "Mưa chiều",
+            "mua_mm": "cả ngày 4,2 mm",
+            "mua_day_du": "Có mưa buổi chiều (cả ngày 4,2 mm)",
             "co_mua": true
           }
         ]
@@ -208,17 +208,6 @@
     "gialai": {
       "place": "Pleiku",
       "days": [
-        {
-          "date": "2026-12-03",
-          "t_min": 20,
-          "t_max": 20,
-          "rain_mm": 0.0,
-          "rain": {
-            "sang": 0.0,
-            "chieu": 0.0,
-            "toi": 0.0
-          }
-        },
         {
           "date": "2026-12-04",
           "t_min": 20,
@@ -234,11 +223,22 @@
           "date": "2026-12-05",
           "t_min": 19,
           "t_max": 28,
-          "rain_mm": 0.5,
+          "rain_mm": 0.2,
           "rain": {
             "sang": 0.0,
-            "chieu": 0.5,
+            "chieu": 0.2,
             "toi": 0.0
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "t_min": 20,
+          "t_max": 29,
+          "rain_mm": 1.6,
+          "rain": {
+            "sang": 0.2,
+            "chieu": 1.2,
+            "toi": 0.2
           }
         }
       ],
@@ -246,25 +246,6 @@
         "tieu_de": "Thời tiết 3 ngày · Pleiku",
         "nguon": "Nguồn: Viện Khí tượng Na Uy (MET Norway)",
         "ngay": [
-          {
-            "ngay": "2026-12-03",
-            "nhan": {
-              "2026-12-03": "Hôm nay",
-              "2026-12-02": "Ngày mai",
-              "khac": "Thứ 5, 03/12"
-            },
-            "ten": {
-              "2026-12-03": "Hôm nay",
-              "2026-12-02": "Ngày mai",
-              "khac": "Thứ 5"
-            },
-            "ngay_thang": "03/12",
-            "nhiet_do": "20–20°C",
-            "mua_gon": "Không mưa",
-            "mua_mm": null,
-            "mua_day_du": "Không mưa",
-            "co_mua": false
-          },
           {
             "ngay": "2026-12-04",
             "nhan": {
@@ -302,6 +283,25 @@
             "mua_mm": null,
             "mua_day_du": "Có thể mưa nhỏ (dưới 1 mm)",
             "co_mua": true
+          },
+          {
+            "ngay": "2026-12-06",
+            "nhan": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật, 06/12"
+            },
+            "ten": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật"
+            },
+            "ngay_thang": "06/12",
+            "nhiet_do": "20–29°C",
+            "mua_gon": "Mưa chiều",
+            "mua_mm": "cả ngày 1,6 mm",
+            "mua_day_du": "Có mưa buổi chiều (cả ngày 1,6 mm)",
+            "co_mua": true
           }
         ]
       }
@@ -310,35 +310,35 @@
       "place": "Bảo Lộc",
       "days": [
         {
-          "date": "2026-12-03",
-          "t_min": 19,
-          "t_max": 19,
-          "rain_mm": 0.0,
-          "rain": {
-            "sang": 0.0,
-            "chieu": 0.0,
-            "toi": 0.0
-          }
-        },
-        {
           "date": "2026-12-04",
           "t_min": 16,
           "t_max": 28,
-          "rain_mm": 2.2,
+          "rain_mm": 2.1,
           "rain": {
             "sang": 0.0,
-            "chieu": 2.2,
+            "chieu": 2.1,
             "toi": 0.0
           }
         },
         {
           "date": "2026-12-05",
           "t_min": 20,
-          "t_max": 27,
-          "rain_mm": 2.6,
+          "t_max": 28,
+          "rain_mm": 5.0,
           "rain": {
             "sang": 0.1,
-            "chieu": 2.5,
+            "chieu": 4.9,
+            "toi": 0.0
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "t_min": 20,
+          "t_max": 26,
+          "rain_mm": 6.4,
+          "rain": {
+            "sang": 1.0,
+            "chieu": 5.4,
             "toi": 0.0
           }
         }
@@ -347,25 +347,6 @@
         "tieu_de": "Thời tiết 3 ngày · Bảo Lộc",
         "nguon": "Nguồn: Viện Khí tượng Na Uy (MET Norway)",
         "ngay": [
-          {
-            "ngay": "2026-12-03",
-            "nhan": {
-              "2026-12-03": "Hôm nay",
-              "2026-12-02": "Ngày mai",
-              "khac": "Thứ 5, 03/12"
-            },
-            "ten": {
-              "2026-12-03": "Hôm nay",
-              "2026-12-02": "Ngày mai",
-              "khac": "Thứ 5"
-            },
-            "ngay_thang": "03/12",
-            "nhiet_do": "19–19°C",
-            "mua_gon": "Không mưa",
-            "mua_mm": null,
-            "mua_day_du": "Không mưa",
-            "co_mua": false
-          },
           {
             "ngay": "2026-12-04",
             "nhan": {
@@ -381,8 +362,8 @@
             "ngay_thang": "04/12",
             "nhiet_do": "16–28°C",
             "mua_gon": "Mưa chiều",
-            "mua_mm": "cả ngày 2,2 mm",
-            "mua_day_du": "Có mưa buổi chiều (cả ngày 2,2 mm)",
+            "mua_mm": "cả ngày 2,1 mm",
+            "mua_day_du": "Có mưa buổi chiều (cả ngày 2,1 mm)",
             "co_mua": true
           },
           {
@@ -398,10 +379,29 @@
               "khac": "Thứ 7"
             },
             "ngay_thang": "05/12",
-            "nhiet_do": "20–27°C",
+            "nhiet_do": "20–28°C",
             "mua_gon": "Mưa chiều",
-            "mua_mm": "cả ngày 2,6 mm",
-            "mua_day_du": "Có mưa buổi chiều (cả ngày 2,6 mm)",
+            "mua_mm": "cả ngày 5,0 mm",
+            "mua_day_du": "Có mưa buổi chiều (cả ngày 5,0 mm)",
+            "co_mua": true
+          },
+          {
+            "ngay": "2026-12-06",
+            "nhan": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật, 06/12"
+            },
+            "ten": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật"
+            },
+            "ngay_thang": "06/12",
+            "nhiet_do": "20–26°C",
+            "mua_gon": "Mưa sáng, chiều",
+            "mua_mm": "cả ngày 6,4 mm",
+            "mua_day_du": "Có mưa buổi sáng, chiều (cả ngày 6,4 mm)",
             "co_mua": true
           }
         ]
