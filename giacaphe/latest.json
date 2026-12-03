@@ -660,11 +660,25 @@
     "thi_truong": [
       {
         "ten": "Robusta",
-        "phu": "London · USD/⁠tấn\nPhiên Thứ 4, 02/12",
+        "phu": "London · USD/⁠tấn\nPhiên 03/12 · 16:00",
         "gia": "2.952",
         "doi": {
-          "chu": "▲ 0,9%",
-          "mau": "tang"
+          "chu": "—",
+          "mau": null
+        },
+        "doi_ngay": {
+          "2026-12-03": {
+            "chu": "—",
+            "mau": null
+          },
+          "2026-12-04": {
+            "chu": "—",
+            "mau": null
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         },
         "bieu_do_the_gioi": true,
         "gia_san": {
@@ -673,14 +687,10 @@
           "ngay_bang": "03/12/2026",
           "gia_bang": 2952.0,
           "ngay_moc": "2026-12-03",
-          "doc_luc": "2026-12-03T11:01:41+07:00",
+          "doc_luc": "2026-12-03T16:00:24+07:00",
           "ngay_gia": "2026-12-03",
           "gia": 2952,
-          "tham_chieu": 2927
-        },
-        "mo_lai": {
-          "san": "robusta",
-          "luc": "2026-12-03T16:00:00+07:00"
+          "tham_chieu": 2952
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -835,29 +845,33 @@
               "tu": "2026-12-15T00:30:00+07:00"
             }
           ]
+        }
+      },
+      {
+        "ten": "Arabica",
+        "phu": "New York · USD/⁠tấn\nPhiên Thứ 4, 02/12",
+        "mo_lai": {
+          "san": "arabica",
+          "luc": "2026-12-03T16:15:00+07:00"
+        },
+        "gia": "5.878",
+        "doi": {
+          "chu": "▲ 1,21%",
+          "mau": "tang"
         },
         "doi_ngay": {
           "2026-12-02": {
-            "chu": "▲ 0,9%",
+            "chu": "▲ 1,21%",
             "mau": "tang"
           },
           "2026-12-03": {
-            "chu": "▲ 0,9%",
+            "chu": "▲ 1,21%",
             "mau": "tang"
           },
           "khac": {
             "chu": "---",
             "mau": null
           }
-        }
-      },
-      {
-        "ten": "Arabica",
-        "phu": "New York · USD/⁠tấn\nPhiên Thứ 4, 02/12",
-        "gia": "5.878",
-        "doi": {
-          "chu": "▲ 1,21%",
-          "mau": "tang"
         },
         "bieu_do_the_gioi": true,
         "gia_san": {
@@ -866,14 +880,10 @@
           "ngay_bang": "03/12/2026",
           "gia_bang": 5878.0,
           "ngay_moc": "2026-12-03",
-          "doc_luc": "2026-12-03T11:01:41+07:00",
+          "doc_luc": "2026-12-03T13:50:23+07:00",
           "ngay_gia": "2026-12-03",
           "gia": 5878,
           "tham_chieu": 5808
-        },
-        "mo_lai": {
-          "san": "arabica",
-          "luc": "2026-12-03T16:15:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -1028,20 +1038,6 @@
               "tu": "2026-12-15T01:30:00+07:00"
             }
           ]
-        },
-        "doi_ngay": {
-          "2026-12-02": {
-            "chu": "▲ 1,21%",
-            "mau": "tang"
-          },
-          "2026-12-03": {
-            "chu": "▲ 1,21%",
-            "mau": "tang"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         }
       },
       {
@@ -1060,7 +1056,7 @@
         "bieu_do_ty_gia": true
       }
     ],
-    "san_mo_lai": "Sàn mở lại từ 16:00 Thứ 5",
+    "san_mo_lai": "Sàn New York mở lại 16:15 Thứ 5",
     "bieu_do_the_gioi": {
       "diem": {
         "robusta": {
@@ -1072,7 +1068,7 @@
           "gia": 5878
         }
       },
-      "moi_nhat": "2.952 USD/tấn · Thứ Năm, 03/12/2026 · 11:01"
+      "moi_nhat": "2.952 USD/tấn · Thứ Năm, 03/12/2026 · 16:00"
     },
     "ky_han": {
       "san": [
@@ -1234,7 +1230,7 @@
               }
             ]
           },
-          "phien": "Phiên Thứ 4, 02/12",
+          "phien": "Phiên ngày 03/12",
           "hang": [
             {
               "ky_han": "01/27",
@@ -1289,7 +1285,7 @@
           ],
           "nguon": {
             "bang": "03/12/2026|01/27:2952.0,03/27:2921.0,05/27:2890.0,07/27:2878.0,09/27:2865.0",
-            "doc_luc": "2026-12-03T11:01:41+07:00",
+            "doc_luc": "2026-12-03T16:00:24+07:00",
             "tu": "tradingview"
           }
         },
