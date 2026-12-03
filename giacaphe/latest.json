@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-03",
-  "updated_at": "2026-12-03T13:50:16+07:00",
+  "updated_at": "2026-12-03T17:30:10+07:00",
   "fallback_host": "https://lamhoangx.github.io/giacaphe/",
   "domestic": {
     "unit": "VND/kg",
@@ -666,20 +666,6 @@
           "chu": "▼ 0,8%",
           "mau": "giam"
         },
-        "doi_ngay": {
-          "2026-12-03": {
-            "chu": "▼ 0,8%",
-            "mau": "giam"
-          },
-          "2026-12-04": {
-            "chu": "▼ 0,8%",
-            "mau": "giam"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
-        },
         "bieu_do_the_gioi": true,
         "gia_san": {
           "san": "robusta",
@@ -845,6 +831,20 @@
               "tu": "2026-12-15T00:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-03": {
+            "chu": "▼ 0,8%",
+            "mau": "giam"
+          },
+          "2026-12-04": {
+            "chu": "▼ 0,8%",
+            "mau": "giam"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -854,20 +854,6 @@
         "doi": {
           "chu": "▲ 0,12%",
           "mau": "tang"
-        },
-        "doi_ngay": {
-          "2026-12-03": {
-            "chu": "▲ 0,12%",
-            "mau": "tang"
-          },
-          "2026-12-04": {
-            "chu": "▲ 0,12%",
-            "mau": "tang"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "gia_san": {
@@ -1034,6 +1020,20 @@
               "tu": "2026-12-15T01:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-03": {
+            "chu": "▲ 0,12%",
+            "mau": "tang"
+          },
+          "2026-12-04": {
+            "chu": "▲ 0,12%",
+            "mau": "tang"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -1765,6 +1765,9 @@
         "2026-12-03": "Giá ngày 03/12/2026 — chưa cập nhật hôm nay"
       }
     },
-    "the_gioi_moi_nhat": "2.952 USD/tấn · Thứ Năm, 03/12/2026"
+    "the_gioi_moi_nhat": "2.952 USD/tấn · Thứ Năm, 03/12/2026",
+    "notification_rules": {
+      "lift_price_until": "12:00"
+    }
   }
 }
