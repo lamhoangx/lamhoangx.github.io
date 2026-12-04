@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T16:00:14+07:00",
-  "fallback_host": "https://lamhoangx.github.io/giacaphe/",
+  "updated_at": "2026-12-04T16:10:13+07:00",
+  "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
     "average": 73400,
@@ -36,6 +36,9 @@
     ]
   },
   "fallback_hosts": [
+    "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
+    "https://giacaphe-j7.tail8cc2f2.ts.net/",
+    "https://giacaphe-pixel5.tail8cc2f2.ts.net/",
     "https://lamhoangx.github.io/giacaphe/"
   ],
   "pepper": {
@@ -663,20 +666,20 @@
     "thi_truong": [
       {
         "ten": "Robusta",
-        "phu": "London · USD/⁠tấn\nPhiên 04/12 · 16:00",
-        "gia": "2.920",
+        "phu": "London · USD/⁠tấn\nPhiên 04/12 · 16:10",
+        "gia": "2.910",
         "doi": {
-          "chu": "—",
-          "mau": null
+          "chu": "▼ 0,3%",
+          "mau": "giam"
         },
         "doi_ngay": {
           "2026-12-04": {
-            "chu": "—",
-            "mau": null
+            "chu": "▼ 0,3%",
+            "mau": "giam"
           },
           "2026-12-05": {
-            "chu": "—",
-            "mau": null
+            "chu": "▼ 0,3%",
+            "mau": "giam"
           },
           "khac": {
             "chu": "---",
@@ -692,11 +695,11 @@
           "ngay_bang": "04/12/2026",
           "gia_bang": 2920.0,
           "ngay_moc": "2026-12-04",
-          "doc_luc": "2026-12-04T16:00:15+07:00",
+          "doc_luc": "2026-12-04T16:10:14+07:00",
           "ngay_gia": "2026-12-04",
-          "gia": 2920,
+          "gia": 2910,
           "tham_chieu": 2920,
-          "mo_cua": 2938
+          "mo_cua": 2910
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -888,7 +891,7 @@
           "ngay_bang": "04/12/2026",
           "gia_bang": 5992.0,
           "ngay_moc": "2026-12-04",
-          "doc_luc": "2026-12-04T16:00:15+07:00",
+          "doc_luc": "2026-12-04T16:10:14+07:00",
           "ngay_gia": "2026-12-04",
           "gia": 5992,
           "tham_chieu": 5878,
@@ -1070,14 +1073,14 @@
       "diem": {
         "robusta": {
           "ngay": "2026-12-04",
-          "gia": 2920
+          "gia": 2910
         },
         "arabica": {
           "ngay": "2026-12-04",
           "gia": 5992
         }
       },
-      "moi_nhat": "2.920 USD/tấn · Thứ Sáu, 04/12/2026 · 16:00"
+      "moi_nhat": "2.910 USD/tấn · Thứ Sáu, 04/12/2026 · 16:10"
     },
     "ky_han": {
       "san": [
@@ -1243,47 +1246,55 @@
           "hang": [
             {
               "ky_han": "01/27",
-              "gia": "2.920",
+              "gia": "2.910",
               "doi": {
-                "chu": "---",
-                "mau": null
+                "chu": "▼ 10",
+                "mau": "giam"
               },
-              "cao": "---",
-              "thap": "---",
-              "price": 2920
+              "phan_tram": "0,34%",
+              "cao": "2.910",
+              "thap": "2.910",
+              "price": 2910,
+              "base": 2920
             },
             {
               "ky_han": "03/27",
-              "gia": "2.898",
+              "gia": "2.885",
               "doi": {
-                "chu": "---",
-                "mau": null
+                "chu": "▼ 13",
+                "mau": "giam"
               },
-              "cao": "---",
-              "thap": "---",
-              "price": 2898
+              "phan_tram": "0,45%",
+              "cao": "2.885",
+              "thap": "2.885",
+              "price": 2885,
+              "base": 2898
             },
             {
               "ky_han": "05/27",
-              "gia": "2.875",
+              "gia": "2.866",
               "doi": {
-                "chu": "---",
-                "mau": null
+                "chu": "▼ 9",
+                "mau": "giam"
               },
-              "cao": "---",
-              "thap": "---",
-              "price": 2875
+              "phan_tram": "0,31%",
+              "cao": "2.866",
+              "thap": "2.866",
+              "price": 2866,
+              "base": 2875
             },
             {
               "ky_han": "07/27",
-              "gia": "2.863",
+              "gia": "2.855",
               "doi": {
-                "chu": "---",
-                "mau": null
+                "chu": "▼ 8",
+                "mau": "giam"
               },
-              "cao": "---",
-              "thap": "---",
-              "price": 2863
+              "phan_tram": "0,28%",
+              "cao": "2.855",
+              "thap": "2.855",
+              "price": 2855,
+              "base": 2863
             },
             {
               "ky_han": "09/27",
@@ -1297,11 +1308,12 @@
               "price": 2848
             }
           ],
-          "read_at": "2026-12-04T16:00:15+07:00",
+          "read_at": "2026-12-04T16:10:14+07:00",
+          "prev_read_at": "2026-12-04T16:00:15+07:00",
           "session_open": "2026-12-04T16:00:00+07:00",
           "nguon": {
             "bang": "04/12/2026|01/27:2920.0,03/27:2898.0,05/27:2875.0,07/27:2863.0,09/27:2848.0",
-            "doc_luc": "2026-12-04T16:00:15+07:00",
+            "doc_luc": "2026-12-04T16:10:14+07:00",
             "tu": "tradingview"
           }
         },
@@ -1521,11 +1533,12 @@
               "price": 5667
             }
           ],
-          "read_at": "2026-12-04T16:00:15+07:00",
+          "read_at": "2026-12-04T16:10:14+07:00",
+          "prev_read_at": "2026-12-04T16:00:15+07:00",
           "session_open": "2026-12-03T16:15:00+07:00",
           "nguon": {
             "bang": "04/12/2026|03/27:5992.0,12/26:6070.0,05/27:5861.0,07/27:5760.0,09/27:5667.0",
-            "doc_luc": "2026-12-04T16:00:15+07:00",
+            "doc_luc": "2026-12-04T16:10:14+07:00",
             "tu": "tradingview"
           }
         }
