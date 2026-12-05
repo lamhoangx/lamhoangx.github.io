@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T19:30:24+07:00",
+  "generated_at": "2026-12-05T22:00:14+07:00",
   "source": "MET Norway",
   "regions": {
     "daklak": {
@@ -21,10 +21,10 @@
           "date": "2026-12-06",
           "t_min": 21,
           "t_max": 29,
-          "rain_mm": 0.0,
+          "rain_mm": 0.3,
           "rain": {
-            "sang": 0.0,
-            "chieu": 0.0,
+            "sang": 0.1,
+            "chieu": 0.2,
             "toi": 0.0
           }
         },
@@ -32,10 +32,10 @@
           "date": "2026-12-07",
           "t_min": 22,
           "t_max": 30,
-          "rain_mm": 0.7,
+          "rain_mm": 0.4,
           "rain": {
             "sang": 0.1,
-            "chieu": 0.6,
+            "chieu": 0.3,
             "toi": 0.0
           }
         }
@@ -77,10 +77,10 @@
             },
             "ngay_thang": "06/12",
             "nhiet_do": "21–29°C",
-            "mua_gon": "Không mưa",
+            "mua_gon": "Có thể mưa nhỏ",
             "mua_mm": null,
-            "mua_day_du": "Không mưa",
-            "co_mua": false
+            "mua_day_du": "Có thể mưa nhỏ (dưới 1 mm)",
+            "co_mua": true
           },
           {
             "ngay": "2026-12-07",
@@ -110,7 +110,7 @@
         {
           "date": "2026-12-05",
           "t_min": 22,
-          "t_max": 24,
+          "t_max": 23,
           "rain_mm": 0.0,
           "rain": {
             "sang": 0.0,
@@ -122,21 +122,21 @@
           "date": "2026-12-06",
           "t_min": 20,
           "t_max": 31,
-          "rain_mm": 0.4,
+          "rain_mm": 0.2,
           "rain": {
             "sang": 0.0,
-            "chieu": 0.4,
-            "toi": 0.0
+            "chieu": 0.0,
+            "toi": 0.2
           }
         },
         {
           "date": "2026-12-07",
-          "t_min": 22,
+          "t_min": 21,
           "t_max": 30,
-          "rain_mm": 0.4,
+          "rain_mm": 1.2,
           "rain": {
-            "sang": 0.0,
-            "chieu": 0.4,
+            "sang": 0.1,
+            "chieu": 1.1,
             "toi": 0.0
           }
         }
@@ -158,7 +158,7 @@
               "khac": "Thứ 7"
             },
             "ngay_thang": "05/12",
-            "nhiet_do": "22–24°C",
+            "nhiet_do": "22–23°C",
             "mua_gon": "Không mưa",
             "mua_mm": null,
             "mua_day_du": "Không mưa",
@@ -196,7 +196,108 @@
               "khac": "Thứ 2"
             },
             "ngay_thang": "07/12",
-            "nhiet_do": "22–30°C",
+            "nhiet_do": "21–30°C",
+            "mua_gon": "Mưa chiều",
+            "mua_mm": "cả ngày 1,2 mm",
+            "mua_day_du": "Có mưa buổi chiều (cả ngày 1,2 mm)",
+            "co_mua": true
+          }
+        ]
+      }
+    },
+    "gialai": {
+      "place": "Pleiku",
+      "days": [
+        {
+          "date": "2026-12-05",
+          "t_min": 21,
+          "t_max": 21,
+          "rain_mm": 0.0,
+          "rain": {
+            "sang": 0.0,
+            "chieu": 0.0,
+            "toi": 0.0
+          }
+        },
+        {
+          "date": "2026-12-06",
+          "t_min": 20,
+          "t_max": 29,
+          "rain_mm": 0.0,
+          "rain": {
+            "sang": 0.0,
+            "chieu": 0.0,
+            "toi": 0.0
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "t_min": 21,
+          "t_max": 28,
+          "rain_mm": 0.5,
+          "rain": {
+            "sang": 0.1,
+            "chieu": 0.3,
+            "toi": 0.1
+          }
+        }
+      ],
+      "hien_thi": {
+        "tieu_de": "Thời tiết 3 ngày · Pleiku",
+        "nguon": "Nguồn: Viện Khí tượng Na Uy (MET Norway)",
+        "ngay": [
+          {
+            "ngay": "2026-12-05",
+            "nhan": {
+              "2026-12-05": "Hôm nay",
+              "2026-12-04": "Ngày mai",
+              "khac": "Thứ 7, 05/12"
+            },
+            "ten": {
+              "2026-12-05": "Hôm nay",
+              "2026-12-04": "Ngày mai",
+              "khac": "Thứ 7"
+            },
+            "ngay_thang": "05/12",
+            "nhiet_do": "21–21°C",
+            "mua_gon": "Không mưa",
+            "mua_mm": null,
+            "mua_day_du": "Không mưa",
+            "co_mua": false
+          },
+          {
+            "ngay": "2026-12-06",
+            "nhan": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật, 06/12"
+            },
+            "ten": {
+              "2026-12-06": "Hôm nay",
+              "2026-12-05": "Ngày mai",
+              "khac": "Chủ Nhật"
+            },
+            "ngay_thang": "06/12",
+            "nhiet_do": "20–29°C",
+            "mua_gon": "Không mưa",
+            "mua_mm": null,
+            "mua_day_du": "Không mưa",
+            "co_mua": false
+          },
+          {
+            "ngay": "2026-12-07",
+            "nhan": {
+              "2026-12-07": "Hôm nay",
+              "2026-12-06": "Ngày mai",
+              "khac": "Thứ 2, 07/12"
+            },
+            "ten": {
+              "2026-12-07": "Hôm nay",
+              "2026-12-06": "Ngày mai",
+              "khac": "Thứ 2"
+            },
+            "ngay_thang": "07/12",
+            "nhiet_do": "21–28°C",
             "mua_gon": "Có thể mưa nhỏ",
             "mua_mm": null,
             "mua_day_du": "Có thể mưa nhỏ (dưới 1 mm)",
@@ -205,8 +306,8 @@
         ]
       }
     },
-    "gialai": {
-      "place": "Pleiku",
+    "lamdong": {
+      "place": "Bảo Lộc",
       "days": [
         {
           "date": "2026-12-05",
@@ -222,28 +323,28 @@
         {
           "date": "2026-12-06",
           "t_min": 19,
-          "t_max": 29,
-          "rain_mm": 0.1,
+          "t_max": 28,
+          "rain_mm": 0.2,
           "rain": {
             "sang": 0.0,
-            "chieu": 0.1,
+            "chieu": 0.2,
             "toi": 0.0
           }
         },
         {
           "date": "2026-12-07",
-          "t_min": 22,
-          "t_max": 28,
-          "rain_mm": 0.4,
+          "t_min": 21,
+          "t_max": 29,
+          "rain_mm": 0.5,
           "rain": {
-            "sang": 0.1,
-            "chieu": 0.3,
+            "sang": 0.0,
+            "chieu": 0.5,
             "toi": 0.0
           }
         }
       ],
       "hien_thi": {
-        "tieu_de": "Thời tiết 3 ngày · Pleiku",
+        "tieu_de": "Thời tiết 3 ngày · Bảo Lộc",
         "nguon": "Nguồn: Viện Khí tượng Na Uy (MET Norway)",
         "ngay": [
           {
@@ -278,108 +379,7 @@
               "khac": "Chủ Nhật"
             },
             "ngay_thang": "06/12",
-            "nhiet_do": "19–29°C",
-            "mua_gon": "Không mưa",
-            "mua_mm": null,
-            "mua_day_du": "Không mưa",
-            "co_mua": false
-          },
-          {
-            "ngay": "2026-12-07",
-            "nhan": {
-              "2026-12-07": "Hôm nay",
-              "2026-12-06": "Ngày mai",
-              "khac": "Thứ 2, 07/12"
-            },
-            "ten": {
-              "2026-12-07": "Hôm nay",
-              "2026-12-06": "Ngày mai",
-              "khac": "Thứ 2"
-            },
-            "ngay_thang": "07/12",
-            "nhiet_do": "22–28°C",
-            "mua_gon": "Có thể mưa nhỏ",
-            "mua_mm": null,
-            "mua_day_du": "Có thể mưa nhỏ (dưới 1 mm)",
-            "co_mua": true
-          }
-        ]
-      }
-    },
-    "lamdong": {
-      "place": "Bảo Lộc",
-      "days": [
-        {
-          "date": "2026-12-05",
-          "t_min": 20,
-          "t_max": 22,
-          "rain_mm": 0.0,
-          "rain": {
-            "sang": 0.0,
-            "chieu": 0.0,
-            "toi": 0.0
-          }
-        },
-        {
-          "date": "2026-12-06",
-          "t_min": 20,
-          "t_max": 28,
-          "rain_mm": 0.3,
-          "rain": {
-            "sang": 0.0,
-            "chieu": 0.3,
-            "toi": 0.0
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "t_min": 21,
-          "t_max": 28,
-          "rain_mm": 2.6,
-          "rain": {
-            "sang": 0.0,
-            "chieu": 2.6,
-            "toi": 0.0
-          }
-        }
-      ],
-      "hien_thi": {
-        "tieu_de": "Thời tiết 3 ngày · Bảo Lộc",
-        "nguon": "Nguồn: Viện Khí tượng Na Uy (MET Norway)",
-        "ngay": [
-          {
-            "ngay": "2026-12-05",
-            "nhan": {
-              "2026-12-05": "Hôm nay",
-              "2026-12-04": "Ngày mai",
-              "khac": "Thứ 7, 05/12"
-            },
-            "ten": {
-              "2026-12-05": "Hôm nay",
-              "2026-12-04": "Ngày mai",
-              "khac": "Thứ 7"
-            },
-            "ngay_thang": "05/12",
-            "nhiet_do": "20–22°C",
-            "mua_gon": "Không mưa",
-            "mua_mm": null,
-            "mua_day_du": "Không mưa",
-            "co_mua": false
-          },
-          {
-            "ngay": "2026-12-06",
-            "nhan": {
-              "2026-12-06": "Hôm nay",
-              "2026-12-05": "Ngày mai",
-              "khac": "Chủ Nhật, 06/12"
-            },
-            "ten": {
-              "2026-12-06": "Hôm nay",
-              "2026-12-05": "Ngày mai",
-              "khac": "Chủ Nhật"
-            },
-            "ngay_thang": "06/12",
-            "nhiet_do": "20–28°C",
+            "nhiet_do": "19–28°C",
             "mua_gon": "Có thể mưa nhỏ",
             "mua_mm": null,
             "mua_day_du": "Có thể mưa nhỏ (dưới 1 mm)",
@@ -398,10 +398,10 @@
               "khac": "Thứ 2"
             },
             "ngay_thang": "07/12",
-            "nhiet_do": "21–28°C",
-            "mua_gon": "Mưa chiều",
-            "mua_mm": "cả ngày 2,6 mm",
-            "mua_day_du": "Có mưa buổi chiều (cả ngày 2,6 mm)",
+            "nhiet_do": "21–29°C",
+            "mua_gon": "Có thể mưa nhỏ",
+            "mua_mm": null,
+            "mua_day_du": "Có thể mưa nhỏ (dưới 1 mm)",
             "co_mua": true
           }
         ]
