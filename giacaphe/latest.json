@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T11:35:13+07:00",
+  "updated_at": "2026-12-09T13:40:14+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -269,6 +269,7 @@
           "tong_ket_tuan": {
             "ngay": "2026-12-13",
             "show_from": "2026-12-13T06:50:00+07:00",
+            "tray_until": "2026-12-14T06:50:00+07:00",
             "tieu_de": "Giá cà phê Trung bình 4 tỉnh tuần qua",
             "noi_dung": "Cả tuần giảm 2.500đ. Cao nhất 73.900 đ/kg (ngày 03/12), thấp nhất 70.900 đ/kg (ngày 09/12)."
           }
@@ -356,6 +357,7 @@
           "tong_ket_tuan": {
             "ngay": "2026-12-13",
             "show_from": "2026-12-13T06:50:00+07:00",
+            "tray_until": "2026-12-14T06:50:00+07:00",
             "tieu_de": "Giá cà phê Đắk Lắk tuần qua",
             "noi_dung": "Cả tuần giảm 2.600đ. Cao nhất 73.900 đ/kg (ngày 03/12), thấp nhất 70.800 đ/kg (ngày 09/12)."
           }
@@ -443,6 +445,7 @@
           "tong_ket_tuan": {
             "ngay": "2026-12-13",
             "show_from": "2026-12-13T06:50:00+07:00",
+            "tray_until": "2026-12-14T06:50:00+07:00",
             "tieu_de": "Giá cà phê Lâm Đồng tuần qua",
             "noi_dung": "Cả tuần giảm 2.500đ. Cao nhất 72.800 đ/kg (ngày 03/12), thấp nhất 69.800 đ/kg (ngày 09/12)."
           }
@@ -530,6 +533,7 @@
           "tong_ket_tuan": {
             "ngay": "2026-12-13",
             "show_from": "2026-12-13T06:50:00+07:00",
+            "tray_until": "2026-12-14T06:50:00+07:00",
             "tieu_de": "Giá cà phê Gia Lai tuần qua",
             "noi_dung": "Cả tuần giảm 2.600đ. Cao nhất 73.900 đ/kg (ngày 03/12), thấp nhất 70.800 đ/kg (ngày 09/12)."
           }
@@ -617,6 +621,7 @@
           "tong_ket_tuan": {
             "ngay": "2026-12-13",
             "show_from": "2026-12-13T06:50:00+07:00",
+            "tray_until": "2026-12-14T06:50:00+07:00",
             "tieu_de": "Giá cà phê Đắk Nông tuần qua",
             "noi_dung": "Cả tuần giảm 2.500đ. Cao nhất 74.000 đ/kg (ngày 07/12), thấp nhất 71.000 đ/kg (ngày 09/12)."
           }
@@ -1786,6 +1791,7 @@
     "notification_rules": {
       "lift_price_until": "12:00",
       "backup_sync_at": "11:00",
+      "price_tray_hours": 24,
       "alert_windows": [
         {
           "alert_from": "2026-12-09T05:45:00+07:00",
