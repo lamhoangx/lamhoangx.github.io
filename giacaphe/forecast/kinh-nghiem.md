@@ -1,49 +1,49 @@
 # Sổ học kinh nghiệm dự đoán giá cà phê
 
-Cập nhật: 10/12/2026 06:15. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
+Cập nhật: 10/12/2026 10:27. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
 
 Đây là sổ nội bộ để cải thiện mô hình — không phải khuyến nghị mua bán.
 
 ## Trung bình 4 tỉnh
 
-Đã ghi 15 mốc dự đoán, 14 mốc đã có giá thật để chấm.
+Đã ghi 16 mốc dự đoán, 15 mốc đã có giá thật để chấm.
 
 ### Sai số theo tầm dự đoán
 
 | Tầm (ngày) | Số lần | Sai số TB | Đứng yên | Dải 90% phủ |
 |---|---|---|---|---|
-| 1 | 12 | 356 đ | 817 đ | 92% |
-| 2 | 11 | 908 đ | 1.109 đ | 91% |
-| 3 | 10 | 1.283 đ | 1.240 đ | 90% |
+| 1 | 13 | 342 đ | 846 đ | 92% |
+| 2 | 12 | 972 đ | 1.050 đ | 92% |
+| 3 | 11 | 1.180 đ | 1.273 đ | 91% |
 | 4 | 10 | 1.776 đ | 1.640 đ | 90% |
-| 5 | 9 | 2.645 đ | 2.100 đ | 78% |
-| 6 | 8 | 3.377 đ | 2.388 đ | 62% |
-| 7 | 9 | 3.440 đ | 2.244 đ | 67% |
+| 5 | 10 | 2.390 đ | 1.970 đ | 80% |
+| 6 | 9 | 3.015 đ | 2.267 đ | 67% |
+| 7 | 10 | 3.126 đ | 2.200 đ | 70% |
 
 ### Lớp xu hướng chậm (ngày 2–7)
 
-Từ `tv-close-gemini-v12` các ngày 2–7 cộng thêm 0,5 × mức đổi trung bình mỗi ngày trên 20 phiên của chính chuỗi giá (từ `tv-close-gemini-v13`: 0,25 khi chuỗi vừa qua phiên sốc). Trên 13 mốc lớp có lên tiếng (55 lần chấm ngày 2–7): sai số TB **2.190 đ**, nếu bỏ lớp **1.927 đ**.
-Luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 13) rồi mới kết luận.
+Từ `tv-close-gemini-v12` các ngày 2–7 cộng thêm 0,5 × mức đổi trung bình mỗi ngày trên 20 phiên của chính chuỗi giá (từ `tv-close-gemini-v13`: 0,25 khi chuỗi vừa qua phiên sốc). Trên 14 mốc lớp có lên tiếng (60 lần chấm ngày 2–7): sai số TB **2.046 đ**, nếu bỏ lớp **1.858 đ**.
+Luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 14) rồi mới kết luận.
 
 ### Ngày-1: mô hình so với đứng yên
 
-Trên 14 lần đo: sai số TB **441 đ**, đứng yên **829 đ**, đúng chiều 86%, dải 90% phủ 93%.
-→ Mô hình **đang thắng** mốc đứng yên (−388 đ).
+Trên 15 lần đo: sai số TB **423 đ**, đứng yên **853 đ**, đúng chiều 87%, dải 90% phủ 93%.
+→ Mô hình **đang thắng** mốc đứng yên (−430 đ).
 
 ### Từng lớp giúp hay hại (ngày-1)
 
 | Lớp | Có tiếng nói | Đúng chiều | Nếu bỏ lớp, sai số TB | Kết luận |
 |---|---|---|---|---|
-| truyền dẫn London | 12 | 100% | 836 đ | giúp (+395 đ) |
-| dự đoán sàn London | 0 | — | 441 đ | chưa có tiếng nói |
-| giá sàn đã chạy | 0 | — | 441 đ | chưa có tiếng nói |
-| tín hiệu sàn | 0 | — | 441 đ | chưa có tiếng nói |
-| xu hướng gần | 0 | — | 441 đ | chưa có tiếng nói |
-| AI điều tiết | 0 | — | 441 đ | chưa có tiếng nói |
-| xu hướng và mốc kỹ thuật từ nến | 0 | — | 441 đ | chưa có tiếng nói |
-| cung cầu có dẫn nguồn | 0 | — | 441 đ | chưa có tiếng nói |
-| các yếu tố thị trường đã qua kiểm định | 0 | — | 441 đ | chưa có tiếng nói |
-| tỷ giá và thời tiết địa phương đã qua kiểm định | 0 | — | 441 đ | chưa có tiếng nói |
+| truyền dẫn London | 13 | 100% | 860 đ | giúp (+437 đ) |
+| dự đoán sàn London | 0 | — | 423 đ | chưa có tiếng nói |
+| giá sàn đã chạy | 0 | — | 423 đ | chưa có tiếng nói |
+| tín hiệu sàn | 0 | — | 423 đ | chưa có tiếng nói |
+| xu hướng gần | 0 | — | 423 đ | chưa có tiếng nói |
+| AI điều tiết | 0 | — | 423 đ | chưa có tiếng nói |
+| xu hướng và mốc kỹ thuật từ nến | 0 | — | 423 đ | chưa có tiếng nói |
+| cung cầu có dẫn nguồn | 0 | — | 423 đ | chưa có tiếng nói |
+| các yếu tố thị trường đã qua kiểm định | 0 | — | 423 đ | chưa có tiếng nói |
+| tỷ giá và thời tiết địa phương đã qua kiểm định | 0 | — | 423 đ | chưa có tiếng nói |
 
 ### Lớp đang đo BÓNG (chưa áp vào dự đoán)
 
@@ -53,31 +53,31 @@ Luật chốt trước: cần ≥ 20 mẫu có nhãn khác "đi ngang" (hiện 1
 
 ### Lời đầu: dự đoán lúc giá vừa về, sàn London chưa có phiên mới
 
-Từ `tv-close-gemini-v9` bản này lấy mức sàn DỰ ĐOÁN thay cho "đứng yên vì sàn chưa đi thêm". Trên 11 mốc: sai số TB **817 đ**, đoán đứng yên **836 đ**, đúng chiều 60%; lời cuối (sáng hôm sau, sàn đã đi thật) của chính các mốc đó **365 đ**.
-Luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 11) rồi mới kết luận.
+Từ `tv-close-gemini-v9` bản này lấy mức sàn DỰ ĐOÁN thay cho "đứng yên vì sàn chưa đi thêm". Trên 12 mốc: sai số TB **891 đ**, đoán đứng yên **867 đ**, đúng chiều 55%; lời cuối (sáng hôm sau, sàn đã đi thật) của chính các mốc đó **348 đ**.
+Luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 12) rồi mới kết luận.
 
 ### Phân loại lỗi ngày-1
 
-- đúng chiều, vừa: 8 lần
+- đúng chiều, vừa: 9 lần
 - bỏ lỡ cú đi: 3 lần
 - đúng chiều, non tay: 1 lần
 - bỏ lỡ cú đi lớn: 1 lần
 - đoán cú đi không xảy ra: 1 lần
 
-Tỷ lệ truyền dẫn thực (giá trong nước chép bao nhiêu phần cú đi của sàn London, trung vị trên 12 ngày sàn đi ≥ +0,50%): **0,72**.
+Tỷ lệ truyền dẫn thực (giá trong nước chép bao nhiêu phần cú đi của sàn London, trung vị trên 13 ngày sàn đi ≥ +0,50%): **0,80**.
 
 ### Hiệu chỉnh hệ số truyền dẫn (beta)
 
-Đang dùng **beta 0,7** (mặc định 0,5). giữ 0,7: tốt nhất trên lưới là 0,7 (MAE 476 so với 476) nhưng chưa vượt ngưỡng cải thiện 3%.
+Đang dùng **beta 0,7** (mặc định 0,5). giữ 0,7: tốt nhất trên lưới là 0,7 (MAE 468 so với 468) nhưng chưa vượt ngưỡng cải thiện 3%.
 
 | beta | Sai số TB nếu dùng |
 |---|---|
-| 0,3 | 593 đ |
-| 0,4 | 533 đ |
+| 0,3 | 597 đ |
+| 0,4 | 534 đ |
 | 0,5 | 495 đ |
-| 0,6 | 477 đ |
-| 0,7 | 476 đ |
-| 0,8 | 483 đ |
+| 0,6 | 473 đ |
+| 0,7 | 468 đ |
+| 0,8 | 472 đ |
 
 ### Năm lỗi lớn nhất và lý do
 
@@ -104,12 +104,12 @@ Tỷ lệ truyền dẫn thực (giá trong nước chép bao nhiêu phần cú 
 
 | Chuỗi | Số lần | Sai số TB | Đứng yên | Đúng chiều | Dải 90% phủ |
 |---|---|---|---|---|---|
-| Đắk Lắk | 14 | 427 đ | 843 đ | 86% | 93% |
-| Lâm Đồng | 14 | 429 đ | 800 đ | 79% | 93% |
-| Gia Lai | 14 | 427 đ | 843 đ | 86% | 93% |
-| Đắk Nông | 14 | 471 đ | 843 đ | 79% | 93% |
+| Đắk Lắk | 15 | 410 đ | 867 đ | 87% | 93% |
+| Lâm Đồng | 15 | 446 đ | 860 đ | 80% | 93% |
+| Gia Lai | 15 | 409 đ | 867 đ | 87% | 93% |
+| Đắk Nông | 15 | 457 đ | 873 đ | 80% | 93% |
 | Robusta London | 15 | 10 USD | 51 USD | 100% | 87% |
-| Arabica New York | 23 | 19 USD | 82 USD | 87% | 100% |
+| Arabica New York | 23 | 20 USD | 81 USD | 87% | 100% |
 
 ## Dự đoán sàn TRƯỚC PHIÊN (lời đầu của hai chuỗi sàn)
 
@@ -118,7 +118,7 @@ Bản dựng lúc bảng sàn vừa sang ngày, phiên tối nay chưa mở: ch�
 | Chuỗi | Số mốc | Trước phiên: sai số TB | Đứng yên | Đúng chiều | Lời cuối |
 |---|---|---|---|---|---|
 | Robusta London | 14 | 53 USD | 52 USD | 64% | 11 USD |
-| Arabica New York | 23 | 85 USD | 82 USD | 36% | 19 USD |
+| Arabica New York | 23 | 84 USD | 81 USD | 36% | 20 USD |
 
 - Robusta London: luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 14) rồi mới kết luận.
 - Arabica New York: → bản trước phiên đang THUA đoán đứng yên (+3 USD, quá ngưỡng 3%): báo user xét bỏ tín hiệu TradingView khỏi bước trước phiên (đổi tên mô hình sàn).
