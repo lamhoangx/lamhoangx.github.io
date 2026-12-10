@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T10:27:16+07:00",
+  "updated_at": "2026-12-11T05:40:17+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -828,28 +828,10 @@
       {
         "ten": "Arabica",
         "phu": "New York · USD/⁠tấn\nPhiên Thứ 5, 10/12",
-        "mo_lai": {
-          "san": "arabica",
-          "luc": "2026-12-11T16:15:00+07:00"
-        },
         "gia": "6.065",
         "doi": {
           "chu": "▲ 0,03%",
           "mau": "tang"
-        },
-        "doi_ngay": {
-          "2026-12-10": {
-            "chu": "▲ 0,03%",
-            "mau": "tang"
-          },
-          "2026-12-11": {
-            "chu": "▲ 0,03%",
-            "mau": "tang"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "exchange": "arabica",
@@ -865,6 +847,10 @@
           "gia": 6065,
           "tham_chieu": 6063,
           "mo_cua": 6035
+        },
+        "mo_lai": {
+          "san": "arabica",
+          "luc": "2026-12-11T16:15:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -1019,6 +1005,20 @@
               "tu": "2026-12-22T01:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-10": {
+            "chu": "▲ 0,03%",
+            "mau": "tang"
+          },
+          "2026-12-11": {
+            "chu": "▲ 0,03%",
+            "mau": "tang"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -1050,6 +1050,20 @@
         "bieu_do_ty_gia": true
       }
     ],
+    "san_mo_lai": "Sàn mở lại từ 16:00 Thứ 6",
+    "bieu_do_the_gioi": {
+      "diem": {
+        "robusta": {
+          "ngay": "2026-12-11",
+          "gia": 2743
+        },
+        "arabica": {
+          "ngay": "2026-12-11",
+          "gia": 6065
+        }
+      },
+      "moi_nhat": "2.743 USD/tấn · Thứ Sáu, 11/12/2026 · 01:29"
+    },
     "ky_han": {
       "san": [
         {
@@ -1784,10 +1798,6 @@
       "price_tray_hours": 24,
       "alert_windows": [
         {
-          "alert_from": "2026-12-10T05:45:00+07:00",
-          "alert_until": "2026-12-10T22:00:00+07:00"
-        },
-        {
           "alert_from": "2026-12-11T05:45:00+07:00",
           "alert_until": "2026-12-11T22:00:00+07:00"
         },
@@ -1810,22 +1820,12 @@
         {
           "alert_from": "2026-12-16T05:45:00+07:00",
           "alert_until": "2026-12-16T22:00:00+07:00"
+        },
+        {
+          "alert_from": "2026-12-17T05:45:00+07:00",
+          "alert_until": "2026-12-17T22:00:00+07:00"
         }
       ]
-    },
-    "bieu_do_the_gioi": {
-      "diem": {
-        "robusta": {
-          "ngay": "2026-12-11",
-          "gia": 2743
-        },
-        "arabica": {
-          "ngay": "2026-12-11",
-          "gia": 6065
-        }
-      },
-      "moi_nhat": "2.743 USD/tấn · Thứ Sáu, 11/12/2026 · 01:29"
-    },
-    "san_mo_lai": "Sàn mở lại từ 16:00 Thứ 6"
+    }
   }
 }
