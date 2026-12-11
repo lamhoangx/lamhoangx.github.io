@@ -1,19 +1,13 @@
 {
   "model": "robusta-technical-v3",
-  "generated_at": "2026-12-11T06:15:18+07:00",
+  "generated_at": "2026-12-11T10:35:18+07:00",
   "horizon_days": 7,
-  "trained_days": 99,
+  "trained_days": 100,
   "anchor": {
-    "date": "2026-12-10",
-    "price": 2785
+    "date": "2026-12-11",
+    "price": 2743
   },
   "predictions": [
-    {
-      "date": "2026-12-11",
-      "price": 2743,
-      "low": 2720,
-      "high": 2766
-    },
     {
       "date": "2026-12-12",
       "price": 2730,
@@ -49,6 +43,12 @@
       "price": 2723,
       "low": 2570,
       "high": 2875
+    },
+    {
+      "date": "2026-12-18",
+      "price": 2721,
+      "low": 2550,
+      "high": 2891
     }
   ],
   "accuracy_30d": {
@@ -57,50 +57,50 @@
     "direction_hit_rate": 0.615
   },
   "pre_session": {
-    "anchor_date": "2026-12-10",
-    "anchor_price": 2785,
+    "anchor_date": "2026-12-11",
+    "anchor_price": 2743,
     "predictions": [
       {
-        "date": "2026-12-11",
-        "price": 2773,
-        "low": 2697,
-        "high": 2850
-      },
-      {
         "date": "2026-12-12",
-        "price": 2773,
-        "low": 2665,
-        "high": 2881
+        "price": 2730,
+        "low": 2654,
+        "high": 2807
       },
       {
         "date": "2026-12-13",
-        "price": 2773,
-        "low": 2665,
-        "high": 2881
+        "price": 2730,
+        "low": 2654,
+        "high": 2807
       },
       {
         "date": "2026-12-14",
-        "price": 2773,
-        "low": 2665,
-        "high": 2881
+        "price": 2730,
+        "low": 2654,
+        "high": 2807
       },
       {
         "date": "2026-12-15",
-        "price": 2769,
-        "low": 2637,
-        "high": 2901
+        "price": 2731,
+        "low": 2623,
+        "high": 2839
       },
       {
         "date": "2026-12-16",
-        "price": 2767,
-        "low": 2614,
-        "high": 2919
+        "price": 2726,
+        "low": 2594,
+        "high": 2858
       },
       {
         "date": "2026-12-17",
-        "price": 2766,
-        "low": 2595,
-        "high": 2937
+        "price": 2723,
+        "low": 2570,
+        "high": 2875
+      },
+      {
+        "date": "2026-12-18",
+        "price": 2721,
+        "low": 2550,
+        "high": 2891
       }
     ]
   },
@@ -116,7 +116,7 @@
     "rsi": 31.737410406496082,
     "close": 2743.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-12-11T06:15:18+07:00",
+    "fetched_at": "2026-12-11T10:35:18+07:00",
     "open": 2802.0,
     "high": 2802.0,
     "low": 2715.0,
