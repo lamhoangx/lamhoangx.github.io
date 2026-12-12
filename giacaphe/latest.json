@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-12",
-  "updated_at": "2026-12-12T10:46:14+07:00",
+  "updated_at": "2026-12-13T05:40:11+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -632,28 +632,10 @@
       {
         "ten": "Robusta",
         "phu": "London · USD/⁠tấn\nPhiên Thứ 6, 11/12",
-        "mo_lai": {
-          "san": "robusta",
-          "luc": "2026-12-14T16:00:00+07:00"
-        },
         "gia": "2.647",
         "doi": {
           "chu": "▼ 3,5%",
           "mau": "giam"
-        },
-        "doi_ngay": {
-          "2026-12-11": {
-            "chu": "▼ 3,5%",
-            "mau": "giam"
-          },
-          "2026-12-12": {
-            "chu": "▼ 3,5%",
-            "mau": "giam"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "exchange": "robusta",
@@ -669,6 +651,10 @@
           "gia": 2647,
           "tham_chieu": 2743,
           "mo_cua": 2725
+        },
+        "mo_lai": {
+          "san": "robusta",
+          "luc": "2026-12-14T16:00:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -823,33 +809,29 @@
               "tu": "2026-12-23T00:30:00+07:00"
             }
           ]
-        }
-      },
-      {
-        "ten": "Arabica",
-        "phu": "New York · USD/⁠tấn\nPhiên Thứ 6, 11/12",
-        "mo_lai": {
-          "san": "arabica",
-          "luc": "2026-12-14T16:15:00+07:00"
-        },
-        "gia": "6.021",
-        "doi": {
-          "chu": "▼ 0,89%",
-          "mau": "giam"
         },
         "doi_ngay": {
           "2026-12-11": {
-            "chu": "▼ 0,89%",
+            "chu": "▼ 3,5%",
             "mau": "giam"
           },
           "2026-12-12": {
-            "chu": "▼ 0,89%",
+            "chu": "▼ 3,5%",
             "mau": "giam"
           },
           "khac": {
             "chu": "---",
             "mau": null
           }
+        }
+      },
+      {
+        "ten": "Arabica",
+        "phu": "New York · USD/⁠tấn\nPhiên Thứ 6, 11/12",
+        "gia": "6.021",
+        "doi": {
+          "chu": "▼ 0,89%",
+          "mau": "giam"
         },
         "bieu_do_the_gioi": true,
         "exchange": "arabica",
@@ -865,6 +847,10 @@
           "gia": 6021,
           "tham_chieu": 6075,
           "mo_cua": 6041
+        },
+        "mo_lai": {
+          "san": "arabica",
+          "luc": "2026-12-14T16:15:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -1019,6 +1005,20 @@
               "tu": "2026-12-23T01:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-11": {
+            "chu": "▼ 0,89%",
+            "mau": "giam"
+          },
+          "2026-12-12": {
+            "chu": "▼ 0,89%",
+            "mau": "giam"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -1038,6 +1038,19 @@
       }
     ],
     "san_mo_lai": "Sàn mở lại từ 16:00 Thứ 2",
+    "bieu_do_the_gioi": {
+      "diem": {
+        "robusta": {
+          "ngay": "2026-12-12",
+          "gia": 2647
+        },
+        "arabica": {
+          "ngay": "2026-12-12",
+          "gia": 6021
+        }
+      },
+      "moi_nhat": "2.647 USD/tấn · Thứ Bảy, 12/12/2026 · 10:46"
+    },
     "ky_han": {
       "san": [
         {
@@ -1768,10 +1781,6 @@
       "price_tray_hours": 24,
       "alert_windows": [
         {
-          "alert_from": "2026-12-12T05:45:00+07:00",
-          "alert_until": "2026-12-12T22:00:00+07:00"
-        },
-        {
           "alert_from": "2026-12-13T05:45:00+07:00",
           "alert_until": "2026-12-13T22:00:00+07:00"
         },
@@ -1794,21 +1803,12 @@
         {
           "alert_from": "2026-12-18T05:45:00+07:00",
           "alert_until": "2026-12-18T22:00:00+07:00"
+        },
+        {
+          "alert_from": "2026-12-19T05:45:00+07:00",
+          "alert_until": "2026-12-19T22:00:00+07:00"
         }
       ]
-    },
-    "bieu_do_the_gioi": {
-      "diem": {
-        "robusta": {
-          "ngay": "2026-12-12",
-          "gia": 2647
-        },
-        "arabica": {
-          "ngay": "2026-12-12",
-          "gia": 6021
-        }
-      },
-      "moi_nhat": "2.647 USD/tấn · Thứ Bảy, 12/12/2026 · 10:46"
     }
   }
 }
