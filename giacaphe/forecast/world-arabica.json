@@ -1,25 +1,13 @@
 {
-  "generated_at": "2026-12-14T06:15:13+07:00",
+  "generated_at": "2026-12-14T10:04:19+07:00",
   "model": "tv-live-v1",
   "horizon_days": 7,
-  "trained_days": 101,
+  "trained_days": 102,
   "anchor": {
-    "date": "2026-12-12",
+    "date": "2026-12-14",
     "price": 6021
   },
   "predictions": [
-    {
-      "date": "2026-12-13",
-      "price": 6021,
-      "low": 5972,
-      "high": 6070
-    },
-    {
-      "date": "2026-12-14",
-      "price": 6021,
-      "low": 5972,
-      "high": 6070
-    },
     {
       "date": "2026-12-15",
       "price": 6020,
@@ -49,6 +37,18 @@
       "price": 6018,
       "low": 5576,
       "high": 6459
+    },
+    {
+      "date": "2026-12-20",
+      "price": 6018,
+      "low": 5576,
+      "high": 6459
+    },
+    {
+      "date": "2026-12-21",
+      "price": 6018,
+      "low": 5576,
+      "high": 6459
     }
   ],
   "accuracy_30d": {
@@ -66,9 +66,9 @@
       "date": "2026-11-25",
       "price": 5789
     },
-    "average": 5987,
-    "ma7": 5980,
-    "ma30": 5987
+    "average": 5982,
+    "ma7": 5997,
+    "ma30": 5982
   },
   "disclaimer": "Dự đoán tham khảo, không phải khuyến nghị mua bán.",
   "series": "arabica",
@@ -83,7 +83,7 @@
     "rsi": 50.33148515386213,
     "close": 6021.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-12-14T06:15:13+07:00",
+    "fetched_at": "2026-12-14T10:04:19+07:00",
     "open": 6041.0,
     "high": 6177.0,
     "low": 5914.0,
@@ -95,17 +95,9 @@
     "sai_so": "21 lần dự đoán Arabica gần nhất lệch giá thật trung bình 84 USD/tấn"
   },
   "pre_session": {
-    "anchor_date": "2026-12-12",
+    "anchor_date": "2026-12-14",
     "anchor_price": 6021,
     "predictions": [
-      {
-        "date": "2026-12-13",
-        "price": 6021
-      },
-      {
-        "date": "2026-12-14",
-        "price": 6021
-      },
       {
         "date": "2026-12-15",
         "price": 6020
@@ -113,6 +105,14 @@
       {
         "date": "2026-12-16",
         "price": 6019
+      },
+      {
+        "date": "2026-12-17",
+        "price": 6018
+      },
+      {
+        "date": "2026-12-18",
+        "price": 6018
       }
     ]
   }

@@ -1,49 +1,49 @@
 # Sổ học kinh nghiệm dự đoán giá cà phê
 
-Cập nhật: 14/12/2026 06:15. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
+Cập nhật: 14/12/2026 10:04. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
 
 Đây là sổ nội bộ để cải thiện mô hình — không phải khuyến nghị mua bán.
 
 ## Trung bình 4 tỉnh
 
-Đã ghi 18 mốc dự đoán, 17 mốc đã có giá thật để chấm.
+Đã ghi 19 mốc dự đoán, 18 mốc đã có giá thật để chấm.
 
 ### Sai số theo tầm dự đoán
 
 | Tầm (ngày) | Số lần | Sai số TB | Đứng yên | Dải 90% phủ |
 |---|---|---|---|---|
 | 1 | 15 | 368 đ | 887 đ | 93% |
-| 2 | 14 | 964 đ | 1.064 đ | 93% |
-| 3 | 13 | 1.168 đ | 1.223 đ | 92% |
-| 4 | 12 | 1.549 đ | 1.758 đ | 92% |
-| 5 | 11 | 2.324 đ | 2.145 đ | 82% |
-| 6 | 10 | 2.818 đ | 2.240 đ | 70% |
-| 7 | 12 | 2.856 đ | 2.300 đ | 75% |
+| 2 | 15 | 932 đ | 1.013 đ | 93% |
+| 3 | 14 | 1.196 đ | 1.193 đ | 93% |
+| 4 | 13 | 1.456 đ | 1.777 đ | 92% |
+| 5 | 12 | 2.168 đ | 2.033 đ | 83% |
+| 6 | 11 | 2.645 đ | 2.182 đ | 73% |
+| 7 | 13 | 2.709 đ | 2.400 đ | 77% |
 
 ### Lớp xu hướng chậm (ngày 2–7)
 
-Từ `tv-close-gemini-v12` các ngày 2–7 cộng thêm 0,5 × mức đổi trung bình mỗi ngày trên 20 phiên của chính chuỗi giá (từ `tv-close-gemini-v13`: 0,25 khi chuỗi vừa qua phiên sốc). Trên 16 mốc lớp có lên tiếng (70 lần chấm ngày 2–7): sai số TB **1.906 đ**, nếu bỏ lớp **1.828 đ**.
-Luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 16) rồi mới kết luận.
+Từ `tv-close-gemini-v12` các ngày 2–7 cộng thêm 0,5 × mức đổi trung bình mỗi ngày trên 20 phiên của chính chuỗi giá (từ `tv-close-gemini-v13`: 0,25 khi chuỗi vừa qua phiên sốc). Trên 17 mốc lớp có lên tiếng (75 lần chấm ngày 2–7): sai số TB **1.835 đ**, nếu bỏ lớp **1.785 đ**.
+Luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 17) rồi mới kết luận.
 
 ### Ngày-1: mô hình so với đứng yên
 
-Trên 17 lần đo: sai số TB **436 đ**, đứng yên **888 đ**, đúng chiều 88%, dải 90% phủ 94%.
-→ Mô hình **đang thắng** mốc đứng yên (−452 đ).
+Trên 18 lần đo: sai số TB **439 đ**, đứng yên **856 đ**, đúng chiều 83%, dải 90% phủ 94%.
+→ Mô hình **đang thắng** mốc đứng yên (−417 đ).
 
 ### Từng lớp giúp hay hại (ngày-1)
 
 | Lớp | Có tiếng nói | Đúng chiều | Nếu bỏ lớp, sai số TB | Kết luận |
 |---|---|---|---|---|
-| truyền dẫn London | 15 | 100% | 894 đ | giúp (+458 đ) |
-| dự đoán sàn London | 0 | — | 436 đ | chưa có tiếng nói |
-| giá sàn đã chạy | 0 | — | 436 đ | chưa có tiếng nói |
-| tín hiệu sàn | 0 | — | 436 đ | chưa có tiếng nói |
-| xu hướng gần | 0 | — | 436 đ | chưa có tiếng nói |
-| AI điều tiết | 0 | — | 436 đ | chưa có tiếng nói |
-| xu hướng và mốc kỹ thuật từ nến | 0 | — | 436 đ | chưa có tiếng nói |
-| cung cầu có dẫn nguồn | 0 | — | 436 đ | chưa có tiếng nói |
-| các yếu tố thị trường đã qua kiểm định | 0 | — | 436 đ | chưa có tiếng nói |
-| tỷ giá và thời tiết địa phương đã qua kiểm định | 0 | — | 436 đ | chưa có tiếng nói |
+| truyền dẫn London | 15 | 100% | 871 đ | giúp (+432 đ) |
+| dự đoán sàn London | 0 | — | 439 đ | chưa có tiếng nói |
+| giá sàn đã chạy | 0 | — | 439 đ | chưa có tiếng nói |
+| tín hiệu sàn | 0 | — | 439 đ | chưa có tiếng nói |
+| xu hướng gần | 0 | — | 439 đ | chưa có tiếng nói |
+| AI điều tiết | 0 | — | 439 đ | chưa có tiếng nói |
+| xu hướng và mốc kỹ thuật từ nến | 0 | — | 439 đ | chưa có tiếng nói |
+| cung cầu có dẫn nguồn | 0 | — | 439 đ | chưa có tiếng nói |
+| các yếu tố thị trường đã qua kiểm định | 0 | — | 439 đ | chưa có tiếng nói |
+| tỷ giá và thời tiết địa phương đã qua kiểm định | 0 | — | 439 đ | chưa có tiếng nói |
 
 ### Lớp đang đo BÓNG (chưa áp vào dự đoán)
 
@@ -59,7 +59,7 @@ Luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 14) rồi mới k
 ### Phân loại lỗi ngày-1
 
 - đúng chiều, vừa: 10 lần
-- bỏ lỡ cú đi: 3 lần
+- bỏ lỡ cú đi: 4 lần
 - đúng chiều, non tay: 1 lần
 - bỏ lỡ cú đi lớn: 1 lần
 - đoán cú đi không xảy ra: 1 lần
@@ -105,10 +105,10 @@ Tỷ lệ truyền dẫn thực (giá trong nước chép bao nhiêu phần cú 
 
 | Chuỗi | Số lần | Sai số TB | Đứng yên | Đúng chiều | Dải 90% phủ |
 |---|---|---|---|---|---|
-| Đắk Lắk | 17 | 431 đ | 894 đ | 88% | 94% |
-| Lâm Đồng | 17 | 421 đ | 906 đ | 82% | 94% |
-| Gia Lai | 17 | 424 đ | 900 đ | 88% | 94% |
-| Đắk Nông | 17 | 479 đ | 906 đ | 82% | 94% |
+| Đắk Lắk | 18 | 428 đ | 856 đ | 83% | 94% |
+| Lâm Đồng | 18 | 423 đ | 872 đ | 78% | 94% |
+| Gia Lai | 18 | 427 đ | 867 đ | 83% | 94% |
+| Đắk Nông | 18 | 473 đ | 867 đ | 78% | 94% |
 | Robusta London | 17 | 9 USD | 53 USD | 100% | 88% |
 | Arabica New York | 25 | 22 USD | 77 USD | 88% | 96% |
 
