@@ -1,6 +1,6 @@
 # Sổ học kinh nghiệm dự đoán giá cà phê
 
-Cập nhật: 15/12/2026 19:31. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
+Cập nhật: 16/12/2026 06:15. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
 
 Đây là sổ nội bộ để cải thiện mô hình — không phải khuyến nghị mua bán.
 
@@ -69,16 +69,16 @@ Tỷ lệ truyền dẫn thực (giá trong nước chép bao nhiêu phần cú 
 
 ### Hiệu chỉnh hệ số truyền dẫn (beta)
 
-Đang dùng **beta 0,7** (mặc định 0,5). giữ 0,7: tốt nhất trên lưới là 0,8 (MAE 469 so với 474) nhưng chưa vượt ngưỡng cải thiện 3%.
+Đang dùng **beta 0,7** (mặc định 0,5). giữ 0,7: tốt nhất trên lưới là 0,8 (MAE 475 so với 478) nhưng chưa vượt ngưỡng cải thiện 3%.
 
 | beta | Sai số TB nếu dùng |
 |---|---|
-| 0,3 | 616 đ |
-| 0,4 | 549 đ |
-| 0,5 | 511 đ |
-| 0,6 | 486 đ |
-| 0,7 | 474 đ |
-| 0,8 | 469 đ |
+| 0,3 | 613 đ |
+| 0,4 | 546 đ |
+| 0,5 | 510 đ |
+| 0,6 | 487 đ |
+| 0,7 | 478 đ |
+| 0,8 | 475 đ |
 
 ### Năm lỗi lớn nhất và lý do
 
@@ -109,8 +109,8 @@ Tỷ lệ truyền dẫn thực (giá trong nước chép bao nhiêu phần cú 
 | Lâm Đồng | 19 | 413 đ | 832 đ | 79% | 95% |
 | Gia Lai | 19 | 412 đ | 832 đ | 84% | 95% |
 | Đắk Nông | 19 | 455 đ | 832 đ | 79% | 95% |
-| Robusta London | 19 | 8 USD | 49 USD | 100% | 90% |
-| Arabica New York | 27 | 22 USD | 75 USD | 89% | 96% |
+| Robusta London | 20 | 8 USD | 48 USD | 100% | 90% |
+| Arabica New York | 28 | 22 USD | 72 USD | 89% | 96% |
 
 ## Dự đoán sàn TRƯỚC PHIÊN (lời đầu của hai chuỗi sàn)
 
@@ -118,11 +118,11 @@ Bản dựng lúc bảng sàn vừa sang ngày, phiên tối nay chưa mở: ch�
 
 | Chuỗi | Số mốc | Trước phiên: sai số TB | Đứng yên | Đúng chiều | Lời cuối |
 |---|---|---|---|---|---|
-| Robusta London | 18 | 48 USD | 50 USD | 72% | 9 USD |
-| Arabica New York | 27 | 78 USD | 75 USD | 42% | 22 USD |
+| Robusta London | 19 | 48 USD | 49 USD | 68% | 8 USD |
+| Arabica New York | 28 | 76 USD | 72 USD | 41% | 22 USD |
 
-- Robusta London: luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 18) rồi mới kết luận.
-- Arabica New York: → bản trước phiên đang THUA đoán đứng yên (+3 USD, quá ngưỡng 3%): báo user xét bỏ tín hiệu TradingView khỏi bước trước phiên (đổi tên mô hình sàn).
+- Robusta London: luật chốt trước: cần ≥ 20 mốc đã chấm (hiện 19) rồi mới kết luận.
+- Arabica New York: → bản trước phiên đang THUA đoán đứng yên (+4 USD, quá ngưỡng 3%): báo user xét bỏ tín hiệu TradingView khỏi bước trước phiên (đổi tên mô hình sàn).
 
 ## Cách đọc
 
