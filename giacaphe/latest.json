@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-15",
-  "updated_at": "2026-12-16T07:55:12+07:00",
+  "updated_at": "2026-12-16T09:05:13+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -50,7 +50,7 @@
     "usd_vnd": 25770,
     "latest": {
       "date": "2026-12-16",
-      "value": 25810
+      "value": 25830
     }
   },
   "international": {
@@ -832,28 +832,10 @@
       {
         "ten": "Arabica",
         "phu": "New York · USD/⁠tấn\nPhiên Thứ 3, 15/12",
-        "mo_lai": {
-          "san": "arabica",
-          "luc": "2026-12-16T16:15:00+07:00"
-        },
         "gia": "6.012",
         "doi": {
           "chu": "▲ 0,74%",
           "mau": "tang"
-        },
-        "doi_ngay": {
-          "2026-12-15": {
-            "chu": "▲ 0,74%",
-            "mau": "tang"
-          },
-          "2026-12-16": {
-            "chu": "▲ 0,74%",
-            "mau": "tang"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "exchange": "arabica",
@@ -869,6 +851,10 @@
           "gia": 6012,
           "tham_chieu": 5968,
           "mo_cua": 5970
+        },
+        "mo_lai": {
+          "san": "arabica",
+          "luc": "2026-12-16T16:15:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -1023,6 +1009,20 @@
               "tu": "2026-12-25T01:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-15": {
+            "chu": "▲ 0,74%",
+            "mau": "tang"
+          },
+          "2026-12-16": {
+            "chu": "▲ 0,74%",
+            "mau": "tang"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -1035,7 +1035,7 @@
       {
         "ten": "Tỷ giá USD",
         "phu": "đồng/USD",
-        "gia": "25.810",
+        "gia": "25.830",
         "doi": null,
         "bieu_do_the_gioi": false,
         "bieu_do_ty_gia": true
