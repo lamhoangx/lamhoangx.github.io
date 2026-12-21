@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-21",
-  "updated_at": "2026-12-22T05:50:14+07:00",
+  "updated_at": "2026-12-22T06:16:56+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -612,10 +612,28 @@
       {
         "ten": "Robusta",
         "phu": "London · USD/⁠tấn\nPhiên Thứ 2, 21/12",
+        "mo_lai": {
+          "san": "robusta",
+          "luc": "2026-12-22T16:00:00+07:00"
+        },
         "gia": "2.812",
         "doi": {
           "chu": "▲ 1,2%",
           "mau": "tang"
+        },
+        "doi_ngay": {
+          "2026-12-21": {
+            "chu": "▲ 1,2%",
+            "mau": "tang"
+          },
+          "2026-12-22": {
+            "chu": "▲ 1,2%",
+            "mau": "tang"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         },
         "bieu_do_the_gioi": true,
         "exchange": "robusta",
@@ -626,15 +644,11 @@
           "ngay_bang": "21/12/2026",
           "gia_bang": 2779.0,
           "ngay_moc": "2026-12-21",
-          "doc_luc": "2026-12-22T01:40:12+07:00",
+          "doc_luc": "2026-12-22T06:15:17+07:00",
           "ngay_gia": "2026-12-22",
           "gia": 2812,
           "tham_chieu": 2779,
           "mo_cua": 2779
-        },
-        "mo_lai": {
-          "san": "robusta",
-          "luc": "2026-12-22T16:00:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -789,29 +803,33 @@
               "tu": "2027-01-05T00:30:00+07:00"
             }
           ]
+        }
+      },
+      {
+        "ten": "Arabica",
+        "phu": "New York · USD/⁠tấn\nPhiên Thứ 2, 21/12",
+        "mo_lai": {
+          "san": "arabica",
+          "luc": "2026-12-22T16:15:00+07:00"
+        },
+        "gia": "6.345",
+        "doi": {
+          "chu": "▲ 0,52%",
+          "mau": "tang"
         },
         "doi_ngay": {
           "2026-12-21": {
-            "chu": "▲ 1,2%",
+            "chu": "▲ 0,52%",
             "mau": "tang"
           },
           "2026-12-22": {
-            "chu": "▲ 1,2%",
+            "chu": "▲ 0,52%",
             "mau": "tang"
           },
           "khac": {
             "chu": "---",
             "mau": null
           }
-        }
-      },
-      {
-        "ten": "Arabica",
-        "phu": "New York · USD/⁠tấn\nPhiên Thứ 2, 21/12",
-        "gia": "6.313",
-        "doi": {
-          "chu": "▲ 0,02%",
-          "mau": "tang"
         },
         "bieu_do_the_gioi": true,
         "exchange": "arabica",
@@ -822,15 +840,11 @@
           "ngay_bang": "21/12/2026",
           "gia_bang": 6312.0,
           "ngay_moc": "2026-12-21",
-          "doc_luc": "2026-12-22T01:40:12+07:00",
+          "doc_luc": "2026-12-22T06:15:17+07:00",
           "ngay_gia": "2026-12-22",
-          "gia": 6313,
+          "gia": 6345,
           "tham_chieu": 6312,
           "mo_cua": 6309
-        },
-        "mo_lai": {
-          "san": "arabica",
-          "luc": "2026-12-22T16:15:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -985,20 +999,6 @@
               "tu": "2027-01-01T01:30:00+07:00"
             }
           ]
-        },
-        "doi_ngay": {
-          "2026-12-21": {
-            "chu": "▲ 0,02%",
-            "mau": "tang"
-          },
-          "2026-12-22": {
-            "chu": "▲ 0,02%",
-            "mau": "tang"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         }
       },
       {
@@ -1039,10 +1039,10 @@
         },
         "arabica": {
           "ngay": "2026-12-22",
-          "gia": 6313
+          "gia": 6345
         }
       },
-      "moi_nhat": "2.812 USD/tấn · Thứ Ba, 22/12/2026 · 01:40"
+      "moi_nhat": "2.812 USD/tấn · Thứ Ba, 22/12/2026 · 06:15"
     },
     "ky_han": {
       "san": [
