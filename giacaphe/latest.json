@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
-  "updated_at": "2026-12-21T09:30:13+07:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T10:14:12+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
-    "average": 72400,
-    "average_change": 900,
-    "highest": 72500,
+    "average": 72700,
+    "average_change": 300,
+    "highest": 72800,
     "regions": [
       {
         "id": "daklak",
         "name": "Đắk Lắk",
-        "price": 72300,
-        "change": 900
+        "price": 72600,
+        "change": 300
       },
       {
         "id": "lamdong",
         "name": "Lâm Đồng",
-        "price": 71800,
-        "change": 800
+        "price": 72100,
+        "change": 300
       },
       {
         "id": "gialai",
         "name": "Gia Lai",
-        "price": 72300,
-        "change": 900
+        "price": 72600,
+        "change": 300
       },
       {
         "id": "daknong",
         "name": "Đắk Nông",
-        "price": 72500,
-        "change": 800
+        "price": 72800,
+        "change": 300
       }
     ]
   },
@@ -43,29 +43,25 @@
   ],
   "pepper": {
     "unit": "VND/kg",
-    "price": 131500,
-    "change": null
+    "price": 132000,
+    "change": 500
   },
   "fx": {
-    "usd_vnd": 25840,
-    "latest": {
-      "date": "2026-12-21",
-      "value": 25890
-    }
+    "usd_vnd": 25890
   },
   "international": {
     "robusta_london": {
       "unit": "USD/tấn",
-      "updated": "19/12/2026",
+      "updated": "21/12/2026",
       "contracts": [
         {
           "month": "03/27",
           "price": 2779.0,
-          "change": 47.0,
-          "change_pct": 1.72,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 2803.0,
           "low": 2708.0,
-          "volume": 16301,
+          "volume": 0,
           "open": 2737.0,
           "previous": 2732.0,
           "open_interest": 73086
@@ -73,11 +69,11 @@
         {
           "month": "01/27",
           "price": 2753.0,
-          "change": 43.0,
-          "change_pct": 1.59,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 2778.0,
           "low": 2695.0,
-          "volume": 3538,
+          "volume": 0,
           "open": 2721.0,
           "previous": 2710.0,
           "open_interest": 9733
@@ -85,11 +81,11 @@
         {
           "month": "05/27",
           "price": 2765.0,
-          "change": 50.0,
-          "change_pct": 1.84,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 2786.0,
           "low": 2689.0,
-          "volume": 8190,
+          "volume": 0,
           "open": 2718.0,
           "previous": 2715.0,
           "open_interest": 28156
@@ -97,11 +93,11 @@
         {
           "month": "07/27",
           "price": 2753.0,
-          "change": 50.0,
-          "change_pct": 1.85,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 2774.0,
           "low": 2676.0,
-          "volume": 2504,
+          "volume": 0,
           "open": 2720.0,
           "previous": 2703.0,
           "open_interest": 10552
@@ -109,11 +105,11 @@
         {
           "month": "09/27",
           "price": 2740.0,
-          "change": 50.0,
-          "change_pct": 1.86,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 2748.0,
           "low": 2681.0,
-          "volume": 151,
+          "volume": 0,
           "open": 2682.0,
           "previous": 2690.0,
           "open_interest": 6747
@@ -122,101 +118,101 @@
     },
     "arabica_newyork": {
       "unit": "USD/tấn",
-      "updated": "19/12/2026",
+      "updated": "21/12/2026",
       "contracts": [
         {
           "month": "03/27",
-          "price": 6312.0,
-          "change": 159.0,
-          "change_pct": 2.58,
-          "high": 6388.0,
-          "low": 6205.0,
-          "volume": 20607,
-          "open": 6205.0,
-          "previous": 6153.0,
-          "open_interest": 70344
-        },
-        {
-          "month": "05/27",
           "price": 6141.0,
-          "change": 184.0,
-          "change_pct": 3.09,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 6199.0,
           "low": 5999.0,
-          "volume": 9057,
+          "volume": 0,
           "open": 5999.0,
           "previous": 5957.0,
           "open_interest": 36776
         },
         {
-          "month": "07/27",
+          "month": "05/27",
           "price": 6013.0,
-          "change": 191.0,
-          "change_pct": 3.28,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 6063.0,
           "low": 5851.0,
-          "volume": 2962,
+          "volume": 0,
           "open": 5851.0,
           "previous": 5822.0,
           "open_interest": 14255
         },
         {
-          "month": "09/27",
+          "month": "07/27",
           "price": 5895.0,
-          "change": 185.0,
-          "change_pct": 3.24,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 5937.0,
           "low": 5756.0,
-          "volume": 953,
+          "volume": 0,
           "open": 5756.0,
           "previous": 5710.0,
           "open_interest": 8167
         },
         {
-          "month": "12/27",
+          "month": "09/27",
           "price": 5766.0,
-          "change": 176.0,
-          "change_pct": 3.16,
+          "change": 0.0,
+          "change_pct": 0.0,
           "high": 5806.0,
           "low": 5634.0,
-          "volume": 490,
+          "volume": 0,
           "open": 5634.0,
           "previous": 5590.0,
           "open_interest": 7524
+        },
+        {
+          "month": "12/27",
+          "price": 5668.0,
+          "change": 0.0,
+          "change_pct": 0.0,
+          "high": 5702.0,
+          "low": 5538.0,
+          "volume": 0,
+          "open": 5541.0,
+          "previous": 5499.0,
+          "open_interest": 1882
         }
       ]
     }
   },
   "hien_thi": {
     "schema": 1,
-    "ngay": "2026-12-19",
+    "ngay": "2026-12-21",
     "chuoi": {
       "average": {
         "ten": "Trung bình 4 tỉnh",
         "don_vi": "đồng/kg · Trung bình 4 tỉnh",
         "doi": {
-          "chu": "▲ Tăng 900đ",
+          "chu": "▲ Tăng 300đ",
           "mau": "tang"
         },
         "doi_gon": {
-          "chu": "▲ 900đ",
+          "chu": "▲ 300đ",
           "mau": "tang"
         },
         "vi_the": {
-          "tu_ngay": "2026-11-20",
-          "den_ngay": "2026-12-19",
+          "tu_ngay": "2026-11-23",
+          "den_ngay": "2026-12-21",
           "cao": 73900,
           "thap": 69800,
-          "tieu_de": "Trong 26 ngày có giá gần đây",
+          "tieu_de": "Trong 25 ngày có giá gần đây",
           "dong_cao": "Cao nhất 73.900 đ/⁠kg (ngày 03/12)",
           "dong_thap": "Thấp nhất 69.800 đ/⁠kg (ngày 12/12)",
           "nhan_cham": {
-            "2026-12-19": "Hôm nay",
-            "khac": "Ngày 19/12"
+            "2026-12-21": "Hôm nay",
+            "khac": "Ngày 21/12"
           },
           "ket_luan": {
-            "2026-12-19": "Giá hôm nay cao hơn 16 trong 26 ngày đó",
-            "khac": "Giá ngày 19/12 cao hơn 16 trong 26 ngày đó"
+            "2026-12-21": "Giá hôm nay cao hơn 16 trong 25 ngày đó",
+            "khac": "Giá ngày 21/12 cao hơn 16 trong 25 ngày đó"
           }
         },
         "cung_ky": {
@@ -232,46 +228,46 @@
             }
           ],
           "so_sanh": {
-            "chu": "▼ Giá ngày 19/12 thấp hơn cùng kỳ 2025 khoảng 19.000đ/kg (21%)",
+            "chu": "▼ Giá ngày 21/12 thấp hơn cùng kỳ 2025 khoảng 18.700đ/kg (20%)",
             "mau": "giam"
           },
           "ghi_chu": "Giá mỗi năm tính từ các ngày quanh ngày 21/12 (trước và sau 3 ngày), làm tròn 100đ. Nguồn: Bộ Nông nghiệp và Môi trường."
         },
         "chia_se": {
-          "2026-12-19": "Giá cà phê Trung bình 4 tỉnh ngày 19/12/2026\n72.400 đ/kg\n▲ Tăng 900đ",
-          "khac": "Giá cà phê Trung bình 4 tỉnh ngày 19/12/2026\n72.400 đ/kg\n▲ Tăng 900đ"
+          "2026-12-21": "Giá cà phê Trung bình 4 tỉnh ngày 21/12/2026\n72.700 đ/kg\n▲ Tăng 300đ",
+          "khac": "Giá cà phê Trung bình 4 tỉnh ngày 21/12/2026\n72.700 đ/kg\n▲ Tăng 300đ"
         },
         "widget": {
           "vung": {
-            "2026-12-19": "Trung bình 4 tỉnh · giá ngày 19/12",
-            "khac": "Trung bình 4 tỉnh · giá ngày 19/12, chưa cập nhật hôm nay"
+            "2026-12-21": "Trung bình 4 tỉnh · giá ngày 21/12",
+            "khac": "Trung bình 4 tỉnh · giá ngày 21/12, chưa cập nhật hôm nay"
           },
-          "gia": "72.400 đ/kg",
+          "gia": "72.700 đ/kg",
           "doi": {
-            "chu": "▲ Tăng 900đ",
+            "chu": "▲ Tăng 300đ",
             "mau": "tang"
           }
         },
         "thong_bao": {
           "gia": {
             "tieu_de": "Giá cà phê Trung bình 4 tỉnh hôm nay",
-            "noi_dung": "72.400 đ/kg, tăng 900đ",
-            "gia": "72.400 đ/kg",
+            "noi_dung": "72.700 đ/kg, tăng 300đ",
+            "gia": "72.700 đ/kg",
             "doi": {
-              "chu": "▲ Tăng 900đ",
+              "chu": "▲ Tăng 300đ",
               "mau": "tang"
             }
           },
           "doi_trong_ngay": {
             "tieu_de": "Giá cà phê Trung bình 4 tỉnh vừa thay đổi",
-            "so_hom_qua": "tăng 900đ so với hôm qua"
+            "so_hom_qua": "tăng 300đ so với hôm qua"
           },
           "tong_ket_tuan": {
-            "ngay": "2026-12-20",
-            "show_from": "2026-12-20T06:50:00+07:00",
-            "tray_until": "2026-12-21T06:50:00+07:00",
+            "ngay": "2026-12-27",
+            "show_from": "2026-12-27T06:50:00+07:00",
+            "tray_until": "2026-12-28T06:50:00+07:00",
             "tieu_de": "Giá cà phê Trung bình 4 tỉnh tuần qua",
-            "noi_dung": "Cả tuần tăng 2.600đ.\n• Cao nhất 72.400 đ/kg ngày 19/12\n• Thấp nhất 69.800 đ/kg ngày 12/12"
+            "noi_dung": "Cả tuần tăng 2.600đ.\n• Cao nhất 72.700 đ/kg ngày 21/12\n• Thấp nhất 69.900 đ/kg ngày 15/12"
           }
         }
       },
@@ -279,28 +275,28 @@
         "ten": "Đắk Lắk",
         "don_vi": "đồng/kg · Đắk Lắk",
         "doi": {
-          "chu": "▲ Tăng 900đ",
+          "chu": "▲ Tăng 300đ",
           "mau": "tang"
         },
         "doi_gon": {
-          "chu": "▲ 900đ",
+          "chu": "▲ 300đ",
           "mau": "tang"
         },
         "vi_the": {
-          "tu_ngay": "2026-11-20",
-          "den_ngay": "2026-12-19",
+          "tu_ngay": "2026-11-23",
+          "den_ngay": "2026-12-21",
           "cao": 73900,
           "thap": 69700,
-          "tieu_de": "Trong 26 ngày có giá gần đây",
+          "tieu_de": "Trong 25 ngày có giá gần đây",
           "dong_cao": "Cao nhất 73.900 đ/⁠kg (ngày 03/12)",
           "dong_thap": "Thấp nhất 69.700 đ/⁠kg (ngày 26/11)",
           "nhan_cham": {
-            "2026-12-19": "Hôm nay",
-            "khac": "Ngày 19/12"
+            "2026-12-21": "Hôm nay",
+            "khac": "Ngày 21/12"
           },
           "ket_luan": {
-            "2026-12-19": "Giá hôm nay cao hơn 16 trong 26 ngày đó",
-            "khac": "Giá ngày 19/12 cao hơn 16 trong 26 ngày đó"
+            "2026-12-21": "Giá hôm nay cao hơn 16 trong 25 ngày đó",
+            "khac": "Giá ngày 21/12 cao hơn 16 trong 25 ngày đó"
           }
         },
         "cung_ky": {
@@ -316,46 +312,46 @@
             }
           ],
           "so_sanh": {
-            "chu": "▼ Giá ngày 19/12 thấp hơn cùng kỳ 2025 khoảng 19.100đ/kg (21%)",
+            "chu": "▼ Giá ngày 21/12 thấp hơn cùng kỳ 2025 khoảng 18.800đ/kg (21%)",
             "mau": "giam"
           },
           "ghi_chu": "Giá mỗi năm tính từ các ngày quanh ngày 21/12 (trước và sau 3 ngày), làm tròn 100đ. Nguồn: Bộ Nông nghiệp và Môi trường."
         },
         "chia_se": {
-          "2026-12-19": "Giá cà phê Đắk Lắk ngày 19/12/2026\n72.300 đ/kg\n▲ Tăng 900đ",
-          "khac": "Giá cà phê Đắk Lắk ngày 19/12/2026\n72.300 đ/kg\n▲ Tăng 900đ"
+          "2026-12-21": "Giá cà phê Đắk Lắk ngày 21/12/2026\n72.600 đ/kg\n▲ Tăng 300đ",
+          "khac": "Giá cà phê Đắk Lắk ngày 21/12/2026\n72.600 đ/kg\n▲ Tăng 300đ"
         },
         "widget": {
           "vung": {
-            "2026-12-19": "Đắk Lắk · giá ngày 19/12",
-            "khac": "Đắk Lắk · giá ngày 19/12, chưa cập nhật hôm nay"
+            "2026-12-21": "Đắk Lắk · giá ngày 21/12",
+            "khac": "Đắk Lắk · giá ngày 21/12, chưa cập nhật hôm nay"
           },
-          "gia": "72.300 đ/kg",
+          "gia": "72.600 đ/kg",
           "doi": {
-            "chu": "▲ Tăng 900đ",
+            "chu": "▲ Tăng 300đ",
             "mau": "tang"
           }
         },
         "thong_bao": {
           "gia": {
             "tieu_de": "Giá cà phê Đắk Lắk hôm nay",
-            "noi_dung": "72.300 đ/kg, tăng 900đ",
-            "gia": "72.300 đ/kg",
+            "noi_dung": "72.600 đ/kg, tăng 300đ",
+            "gia": "72.600 đ/kg",
             "doi": {
-              "chu": "▲ Tăng 900đ",
+              "chu": "▲ Tăng 300đ",
               "mau": "tang"
             }
           },
           "doi_trong_ngay": {
             "tieu_de": "Giá cà phê Đắk Lắk vừa thay đổi",
-            "so_hom_qua": "tăng 900đ so với hôm qua"
+            "so_hom_qua": "tăng 300đ so với hôm qua"
           },
           "tong_ket_tuan": {
-            "ngay": "2026-12-20",
-            "show_from": "2026-12-20T06:50:00+07:00",
-            "tray_until": "2026-12-21T06:50:00+07:00",
+            "ngay": "2026-12-27",
+            "show_from": "2026-12-27T06:50:00+07:00",
+            "tray_until": "2026-12-28T06:50:00+07:00",
             "tieu_de": "Giá cà phê Đắk Lắk tuần qua",
-            "noi_dung": "Cả tuần tăng 2.500đ.\n• Cao nhất 72.300 đ/kg ngày 19/12\n• Thấp nhất 69.800 đ/kg ngày 15/12"
+            "noi_dung": "Cả tuần tăng 2.600đ.\n• Cao nhất 72.600 đ/kg ngày 21/12\n• Thấp nhất 69.800 đ/kg ngày 15/12"
           }
         }
       },
@@ -363,28 +359,28 @@
         "ten": "Lâm Đồng",
         "don_vi": "đồng/kg · Lâm Đồng",
         "doi": {
-          "chu": "▲ Tăng 800đ",
+          "chu": "▲ Tăng 300đ",
           "mau": "tang"
         },
         "doi_gon": {
-          "chu": "▲ 800đ",
+          "chu": "▲ 300đ",
           "mau": "tang"
         },
         "vi_the": {
-          "tu_ngay": "2026-11-20",
-          "den_ngay": "2026-12-19",
-          "cao": 73200,
+          "tu_ngay": "2026-11-23",
+          "den_ngay": "2026-12-21",
+          "cao": 72800,
           "thap": 69000,
-          "tieu_de": "Trong 26 ngày có giá gần đây",
-          "dong_cao": "Cao nhất 73.200 đ/⁠kg (ngày 20/11)",
+          "tieu_de": "Trong 25 ngày có giá gần đây",
+          "dong_cao": "Cao nhất 72.800 đ/⁠kg (ngày 03/12)",
           "dong_thap": "Thấp nhất 69.000 đ/⁠kg (ngày 12/12)",
           "nhan_cham": {
-            "2026-12-19": "Hôm nay",
-            "khac": "Ngày 19/12"
+            "2026-12-21": "Hôm nay",
+            "khac": "Ngày 21/12"
           },
           "ket_luan": {
-            "2026-12-19": "Giá hôm nay cao hơn 17 trong 26 ngày đó",
-            "khac": "Giá ngày 19/12 cao hơn 17 trong 26 ngày đó"
+            "2026-12-21": "Giá hôm nay cao hơn 18 trong 25 ngày đó",
+            "khac": "Giá ngày 21/12 cao hơn 18 trong 25 ngày đó"
           }
         },
         "cung_ky": {
@@ -400,46 +396,46 @@
             }
           ],
           "so_sanh": {
-            "chu": "▼ Giá ngày 19/12 thấp hơn cùng kỳ 2025 khoảng 19.200đ/kg (21%)",
+            "chu": "▼ Giá ngày 21/12 thấp hơn cùng kỳ 2025 khoảng 18.900đ/kg (21%)",
             "mau": "giam"
           },
           "ghi_chu": "Giá mỗi năm tính từ các ngày quanh ngày 21/12 (trước và sau 3 ngày), làm tròn 100đ. Nguồn: Bộ Nông nghiệp và Môi trường."
         },
         "chia_se": {
-          "2026-12-19": "Giá cà phê Lâm Đồng ngày 19/12/2026\n71.800 đ/kg\n▲ Tăng 800đ",
-          "khac": "Giá cà phê Lâm Đồng ngày 19/12/2026\n71.800 đ/kg\n▲ Tăng 800đ"
+          "2026-12-21": "Giá cà phê Lâm Đồng ngày 21/12/2026\n72.100 đ/kg\n▲ Tăng 300đ",
+          "khac": "Giá cà phê Lâm Đồng ngày 21/12/2026\n72.100 đ/kg\n▲ Tăng 300đ"
         },
         "widget": {
           "vung": {
-            "2026-12-19": "Lâm Đồng · giá ngày 19/12",
-            "khac": "Lâm Đồng · giá ngày 19/12, chưa cập nhật hôm nay"
+            "2026-12-21": "Lâm Đồng · giá ngày 21/12",
+            "khac": "Lâm Đồng · giá ngày 21/12, chưa cập nhật hôm nay"
           },
-          "gia": "71.800 đ/kg",
+          "gia": "72.100 đ/kg",
           "doi": {
-            "chu": "▲ Tăng 800đ",
+            "chu": "▲ Tăng 300đ",
             "mau": "tang"
           }
         },
         "thong_bao": {
           "gia": {
             "tieu_de": "Giá cà phê Lâm Đồng hôm nay",
-            "noi_dung": "71.800 đ/kg, tăng 800đ",
-            "gia": "71.800 đ/kg",
+            "noi_dung": "72.100 đ/kg, tăng 300đ",
+            "gia": "72.100 đ/kg",
             "doi": {
-              "chu": "▲ Tăng 800đ",
+              "chu": "▲ Tăng 300đ",
               "mau": "tang"
             }
           },
           "doi_trong_ngay": {
             "tieu_de": "Giá cà phê Lâm Đồng vừa thay đổi",
-            "so_hom_qua": "tăng 800đ so với hôm qua"
+            "so_hom_qua": "tăng 300đ so với hôm qua"
           },
           "tong_ket_tuan": {
-            "ngay": "2026-12-20",
-            "show_from": "2026-12-20T06:50:00+07:00",
-            "tray_until": "2026-12-21T06:50:00+07:00",
+            "ngay": "2026-12-27",
+            "show_from": "2026-12-27T06:50:00+07:00",
+            "tray_until": "2026-12-28T06:50:00+07:00",
             "tieu_de": "Giá cà phê Lâm Đồng tuần qua",
-            "noi_dung": "Cả tuần tăng 2.800đ.\n• Cao nhất 71.800 đ/kg ngày 19/12\n• Thấp nhất 69.000 đ/kg ngày 12/12"
+            "noi_dung": "Cả tuần tăng 2.800đ.\n• Cao nhất 72.100 đ/kg ngày 21/12\n• Thấp nhất 69.200 đ/kg ngày 15/12"
           }
         }
       },
@@ -447,28 +443,28 @@
         "ten": "Gia Lai",
         "don_vi": "đồng/kg · Gia Lai",
         "doi": {
-          "chu": "▲ Tăng 900đ",
+          "chu": "▲ Tăng 300đ",
           "mau": "tang"
         },
         "doi_gon": {
-          "chu": "▲ 900đ",
+          "chu": "▲ 300đ",
           "mau": "tang"
         },
         "vi_the": {
-          "tu_ngay": "2026-11-20",
-          "den_ngay": "2026-12-19",
+          "tu_ngay": "2026-11-23",
+          "den_ngay": "2026-12-21",
           "cao": 73900,
           "thap": 69700,
-          "tieu_de": "Trong 26 ngày có giá gần đây",
+          "tieu_de": "Trong 25 ngày có giá gần đây",
           "dong_cao": "Cao nhất 73.900 đ/⁠kg (ngày 03/12)",
           "dong_thap": "Thấp nhất 69.700 đ/⁠kg (ngày 12/12)",
           "nhan_cham": {
-            "2026-12-19": "Hôm nay",
-            "khac": "Ngày 19/12"
+            "2026-12-21": "Hôm nay",
+            "khac": "Ngày 21/12"
           },
           "ket_luan": {
-            "2026-12-19": "Giá hôm nay cao hơn 16 trong 26 ngày đó",
-            "khac": "Giá ngày 19/12 cao hơn 16 trong 26 ngày đó"
+            "2026-12-21": "Giá hôm nay cao hơn 16 trong 25 ngày đó",
+            "khac": "Giá ngày 21/12 cao hơn 16 trong 25 ngày đó"
           }
         },
         "cung_ky": {
@@ -484,46 +480,46 @@
             }
           ],
           "so_sanh": {
-            "chu": "▼ Giá ngày 19/12 thấp hơn cùng kỳ 2025 khoảng 18.800đ/kg (21%)",
+            "chu": "▼ Giá ngày 21/12 thấp hơn cùng kỳ 2025 khoảng 18.500đ/kg (20%)",
             "mau": "giam"
           },
           "ghi_chu": "Giá mỗi năm tính từ các ngày quanh ngày 21/12 (trước và sau 3 ngày), làm tròn 100đ. Nguồn: Bộ Nông nghiệp và Môi trường."
         },
         "chia_se": {
-          "2026-12-19": "Giá cà phê Gia Lai ngày 19/12/2026\n72.300 đ/kg\n▲ Tăng 900đ",
-          "khac": "Giá cà phê Gia Lai ngày 19/12/2026\n72.300 đ/kg\n▲ Tăng 900đ"
+          "2026-12-21": "Giá cà phê Gia Lai ngày 21/12/2026\n72.600 đ/kg\n▲ Tăng 300đ",
+          "khac": "Giá cà phê Gia Lai ngày 21/12/2026\n72.600 đ/kg\n▲ Tăng 300đ"
         },
         "widget": {
           "vung": {
-            "2026-12-19": "Gia Lai · giá ngày 19/12",
-            "khac": "Gia Lai · giá ngày 19/12, chưa cập nhật hôm nay"
+            "2026-12-21": "Gia Lai · giá ngày 21/12",
+            "khac": "Gia Lai · giá ngày 21/12, chưa cập nhật hôm nay"
           },
-          "gia": "72.300 đ/kg",
+          "gia": "72.600 đ/kg",
           "doi": {
-            "chu": "▲ Tăng 900đ",
+            "chu": "▲ Tăng 300đ",
             "mau": "tang"
           }
         },
         "thong_bao": {
           "gia": {
             "tieu_de": "Giá cà phê Gia Lai hôm nay",
-            "noi_dung": "72.300 đ/kg, tăng 900đ",
-            "gia": "72.300 đ/kg",
+            "noi_dung": "72.600 đ/kg, tăng 300đ",
+            "gia": "72.600 đ/kg",
             "doi": {
-              "chu": "▲ Tăng 900đ",
+              "chu": "▲ Tăng 300đ",
               "mau": "tang"
             }
           },
           "doi_trong_ngay": {
             "tieu_de": "Giá cà phê Gia Lai vừa thay đổi",
-            "so_hom_qua": "tăng 900đ so với hôm qua"
+            "so_hom_qua": "tăng 300đ so với hôm qua"
           },
           "tong_ket_tuan": {
-            "ngay": "2026-12-20",
-            "show_from": "2026-12-20T06:50:00+07:00",
-            "tray_until": "2026-12-21T06:50:00+07:00",
+            "ngay": "2026-12-27",
+            "show_from": "2026-12-27T06:50:00+07:00",
+            "tray_until": "2026-12-28T06:50:00+07:00",
             "tieu_de": "Giá cà phê Gia Lai tuần qua",
-            "noi_dung": "Cả tuần tăng 2.600đ.\n• Cao nhất 72.300 đ/kg ngày 19/12\n• Thấp nhất 69.700 đ/kg ngày 12/12"
+            "noi_dung": "Cả tuần tăng 2.600đ.\n• Cao nhất 72.600 đ/kg ngày 21/12\n• Thấp nhất 69.800 đ/kg ngày 15/12"
           }
         }
       },
@@ -531,28 +527,28 @@
         "ten": "Đắk Nông",
         "don_vi": "đồng/kg · Đắk Nông",
         "doi": {
-          "chu": "▲ Tăng 800đ",
+          "chu": "▲ Tăng 300đ",
           "mau": "tang"
         },
         "doi_gon": {
-          "chu": "▲ 800đ",
+          "chu": "▲ 300đ",
           "mau": "tang"
         },
         "vi_the": {
-          "tu_ngay": "2026-11-20",
-          "den_ngay": "2026-12-19",
+          "tu_ngay": "2026-11-23",
+          "den_ngay": "2026-12-21",
           "cao": 74000,
           "thap": 70000,
-          "tieu_de": "Trong 26 ngày có giá gần đây",
+          "tieu_de": "Trong 25 ngày có giá gần đây",
           "dong_cao": "Cao nhất 74.000 đ/⁠kg (ngày 07/12)",
           "dong_thap": "Thấp nhất 70.000 đ/⁠kg (ngày 16/12)",
           "nhan_cham": {
-            "2026-12-19": "Hôm nay",
-            "khac": "Ngày 19/12"
+            "2026-12-21": "Hôm nay",
+            "khac": "Ngày 21/12"
           },
           "ket_luan": {
-            "2026-12-19": "Giá hôm nay cao hơn 16 trong 26 ngày đó",
-            "khac": "Giá ngày 19/12 cao hơn 16 trong 26 ngày đó"
+            "2026-12-21": "Giá hôm nay cao hơn 16 trong 25 ngày đó",
+            "khac": "Giá ngày 21/12 cao hơn 16 trong 25 ngày đó"
           }
         },
         "cung_ky": {
@@ -568,46 +564,46 @@
             }
           ],
           "so_sanh": {
-            "chu": "▼ Giá ngày 19/12 thấp hơn cùng kỳ 2025 khoảng 19.500đ/kg (21%)",
+            "chu": "▼ Giá ngày 21/12 thấp hơn cùng kỳ 2025 khoảng 19.200đ/kg (21%)",
             "mau": "giam"
           },
           "ghi_chu": "Giá mỗi năm tính từ các ngày quanh ngày 21/12 (trước và sau 3 ngày), làm tròn 100đ. Nguồn: Bộ Nông nghiệp và Môi trường."
         },
         "chia_se": {
-          "2026-12-19": "Giá cà phê Đắk Nông ngày 19/12/2026\n72.500 đ/kg\n▲ Tăng 800đ",
-          "khac": "Giá cà phê Đắk Nông ngày 19/12/2026\n72.500 đ/kg\n▲ Tăng 800đ"
+          "2026-12-21": "Giá cà phê Đắk Nông ngày 21/12/2026\n72.800 đ/kg\n▲ Tăng 300đ",
+          "khac": "Giá cà phê Đắk Nông ngày 21/12/2026\n72.800 đ/kg\n▲ Tăng 300đ"
         },
         "widget": {
           "vung": {
-            "2026-12-19": "Đắk Nông · giá ngày 19/12",
-            "khac": "Đắk Nông · giá ngày 19/12, chưa cập nhật hôm nay"
+            "2026-12-21": "Đắk Nông · giá ngày 21/12",
+            "khac": "Đắk Nông · giá ngày 21/12, chưa cập nhật hôm nay"
           },
-          "gia": "72.500 đ/kg",
+          "gia": "72.800 đ/kg",
           "doi": {
-            "chu": "▲ Tăng 800đ",
+            "chu": "▲ Tăng 300đ",
             "mau": "tang"
           }
         },
         "thong_bao": {
           "gia": {
             "tieu_de": "Giá cà phê Đắk Nông hôm nay",
-            "noi_dung": "72.500 đ/kg, tăng 800đ",
-            "gia": "72.500 đ/kg",
+            "noi_dung": "72.800 đ/kg, tăng 300đ",
+            "gia": "72.800 đ/kg",
             "doi": {
-              "chu": "▲ Tăng 800đ",
+              "chu": "▲ Tăng 300đ",
               "mau": "tang"
             }
           },
           "doi_trong_ngay": {
             "tieu_de": "Giá cà phê Đắk Nông vừa thay đổi",
-            "so_hom_qua": "tăng 800đ so với hôm qua"
+            "so_hom_qua": "tăng 300đ so với hôm qua"
           },
           "tong_ket_tuan": {
-            "ngay": "2026-12-20",
-            "show_from": "2026-12-20T06:50:00+07:00",
-            "tray_until": "2026-12-21T06:50:00+07:00",
+            "ngay": "2026-12-27",
+            "show_from": "2026-12-27T06:50:00+07:00",
+            "tray_until": "2026-12-28T06:50:00+07:00",
             "tieu_de": "Giá cà phê Đắk Nông tuần qua",
-            "noi_dung": "Cả tuần tăng 2.500đ.\n• Cao nhất 72.500 đ/kg ngày 19/12\n• Thấp nhất 70.000 đ/kg ngày 16/12"
+            "noi_dung": "Cả tuần tăng 2.600đ.\n• Cao nhất 72.800 đ/kg ngày 21/12\n• Thấp nhất 70.000 đ/kg ngày 16/12"
           }
         }
       }
@@ -616,53 +612,37 @@
       {
         "ten": "Robusta",
         "phu": "London · USD/⁠tấn\nPhiên Thứ 6, 18/12",
-        "gia": "2.779",
-        "doi": {
-          "chu": "▲ 1,7%",
-          "mau": "tang"
-        },
-        "bieu_do_the_gioi": true,
-        "exchange": "robusta",
-        "contract": "03/27",
-        "gia_san": {
-          "san": "robusta",
-          "ky_han": "03/27",
-          "ngay_bang": "19/12/2026",
-          "gia_bang": 2779.0,
-          "ngay_moc": "2026-12-19",
-          "doc_luc": "2026-12-19T10:21:19+07:00",
-          "ngay_gia": "2026-12-19",
-          "gia": 2779,
-          "tham_chieu": 2732,
-          "mo_cua": 2737
-        },
         "mo_lai": {
           "san": "robusta",
           "luc": "2026-12-21T16:00:00+07:00"
         },
+        "gia": "2.779",
+        "doi": {
+          "chu": "—",
+          "mau": null
+        },
+        "doi_ngay": {
+          "2026-12-18": {
+            "chu": "—",
+            "mau": null
+          },
+          "2026-12-19": {
+            "chu": "—",
+            "mau": null
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
+        },
+        "bieu_do_the_gioi": true,
+        "exchange": "robusta",
+        "contract": "03/27",
         "phien": {
           "mo": "Đang mở cửa",
           "dong": "Đang đóng cửa",
           "ghi_chu": "Giờ mở cửa, đóng cửa theo giờ Việt Nam.",
           "quang": [
-            {
-              "tu": "2026-12-18T00:30:00+07:00",
-              "mo": false,
-              "chu": {
-                "2026-12-18": "Đang đóng cửa · mở lại 16:00 hôm nay",
-                "2026-12-17": "Đang đóng cửa · mở lại 16:00 ngày mai",
-                "khac": "Đang đóng cửa · mở lại 16:00 Thứ 6, 18/12"
-              }
-            },
-            {
-              "tu": "2026-12-18T16:00:00+07:00",
-              "mo": true,
-              "chu": {
-                "2026-12-19": "Đang mở cửa · đóng 00:30 hôm nay",
-                "2026-12-18": "Đang mở cửa · đóng 00:30 ngày mai",
-                "khac": "Đang mở cửa · đóng 00:30 Thứ 7, 19/12"
-              }
-            },
             {
               "tu": "2026-12-19T00:30:00+07:00",
               "mo": false,
@@ -790,75 +770,63 @@
               }
             },
             {
-              "tu": "2027-01-01T00:30:00+07:00"
+              "tu": "2027-01-01T00:30:00+07:00",
+              "mo": false,
+              "chu": {
+                "2027-01-04": "Đang đóng cửa · mở lại 16:00 hôm nay",
+                "2027-01-03": "Đang đóng cửa · mở lại 16:00 ngày mai",
+                "khac": "Đang đóng cửa · mở lại 16:00 Thứ 2, 04/01"
+              }
+            },
+            {
+              "tu": "2027-01-04T16:00:00+07:00",
+              "mo": true,
+              "chu": {
+                "2027-01-05": "Đang mở cửa · đóng 00:30 hôm nay",
+                "2027-01-04": "Đang mở cửa · đóng 00:30 ngày mai",
+                "khac": "Đang mở cửa · đóng 00:30 Thứ 3, 05/01"
+              }
+            },
+            {
+              "tu": "2027-01-05T00:30:00+07:00"
             }
           ]
-        },
-        "doi_ngay": {
-          "2026-12-18": {
-            "chu": "▲ 1,7%",
-            "mau": "tang"
-          },
-          "2026-12-19": {
-            "chu": "▲ 1,7%",
-            "mau": "tang"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         }
       },
       {
         "ten": "Arabica",
         "phu": "New York · USD/⁠tấn\nPhiên Thứ 6, 18/12",
-        "gia": "6.312",
-        "doi": {
-          "chu": "▲ 2,58%",
-          "mau": "tang"
-        },
-        "bieu_do_the_gioi": true,
-        "exchange": "arabica",
-        "contract": "03/27",
-        "gia_san": {
-          "san": "arabica",
-          "ky_han": "03/27",
-          "ngay_bang": "19/12/2026",
-          "gia_bang": 6312.0,
-          "ngay_moc": "2026-12-19",
-          "doc_luc": "2026-12-19T10:21:19+07:00",
-          "ngay_gia": "2026-12-19",
-          "gia": 6312,
-          "tham_chieu": 6153,
-          "mo_cua": 6205
-        },
         "mo_lai": {
           "san": "arabica",
           "luc": "2026-12-21T16:15:00+07:00"
         },
+        "gia": "6.141",
+        "doi": {
+          "chu": "—",
+          "mau": null
+        },
+        "doi_ngay": {
+          "2026-12-18": {
+            "chu": "—",
+            "mau": null
+          },
+          "2026-12-19": {
+            "chu": "—",
+            "mau": null
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
+        },
+        "bieu_do_the_gioi": true,
+        "exchange": "arabica",
+        "contract": "03/27",
         "phien": {
           "mo": "Đang mở cửa",
           "dong": "Đang đóng cửa",
           "ghi_chu": "Giờ mở cửa, đóng cửa theo giờ Việt Nam.",
           "quang": [
-            {
-              "tu": "2026-12-18T01:30:00+07:00",
-              "mo": false,
-              "chu": {
-                "2026-12-18": "Đang đóng cửa · mở lại 16:15 hôm nay",
-                "2026-12-17": "Đang đóng cửa · mở lại 16:15 ngày mai",
-                "khac": "Đang đóng cửa · mở lại 16:15 Thứ 6, 18/12"
-              }
-            },
-            {
-              "tu": "2026-12-18T16:15:00+07:00",
-              "mo": true,
-              "chu": {
-                "2026-12-19": "Đang mở cửa · đóng 01:30 hôm nay",
-                "2026-12-18": "Đang mở cửa · đóng 01:30 ngày mai",
-                "khac": "Đang mở cửa · đóng 01:30 Thứ 7, 19/12"
-              }
-            },
             {
               "tu": "2026-12-19T01:30:00+07:00",
               "mo": false,
@@ -986,30 +954,47 @@
               }
             },
             {
-              "tu": "2026-12-31T01:30:00+07:00"
+              "tu": "2026-12-31T01:30:00+07:00",
+              "mo": false,
+              "chu": {
+                "2026-12-31": "Đang đóng cửa · mở lại 16:15 hôm nay",
+                "2026-12-30": "Đang đóng cửa · mở lại 16:15 ngày mai",
+                "khac": "Đang đóng cửa · mở lại 16:15 Thứ 5, 31/12"
+              }
+            },
+            {
+              "tu": "2026-12-31T16:15:00+07:00",
+              "mo": true,
+              "chu": {
+                "2027-01-01": "Đang mở cửa · đóng 01:30 hôm nay",
+                "2026-12-31": "Đang mở cửa · đóng 01:30 ngày mai",
+                "khac": "Đang mở cửa · đóng 01:30 Thứ 6, 01/01"
+              }
+            },
+            {
+              "tu": "2027-01-01T01:30:00+07:00"
             }
           ]
+        }
+      },
+      {
+        "ten": "Giá tiêu",
+        "phu": "đ/kg",
+        "gia": "132.000",
+        "doi": {
+          "chu": "▲ 500đ",
+          "mau": "tang"
         },
         "doi_ngay": {
-          "2026-12-18": {
-            "chu": "▲ 2,58%",
-            "mau": "tang"
-          },
-          "2026-12-19": {
-            "chu": "▲ 2,58%",
+          "2026-12-21": {
+            "chu": "▲ 500đ",
             "mau": "tang"
           },
           "khac": {
             "chu": "---",
             "mau": null
           }
-        }
-      },
-      {
-        "ten": "Giá tiêu",
-        "phu": "đ/kg",
-        "gia": "131.500",
-        "doi": null,
+        },
         "bieu_do_the_gioi": false
       },
       {
@@ -1022,19 +1007,6 @@
       }
     ],
     "san_mo_lai": "Sàn mở lại từ 16:00 Thứ 2",
-    "bieu_do_the_gioi": {
-      "diem": {
-        "robusta": {
-          "ngay": "2026-12-19",
-          "gia": 2779
-        },
-        "arabica": {
-          "ngay": "2026-12-19",
-          "gia": 6312
-        }
-      },
-      "moi_nhat": "2.779 USD/tấn · Thứ Bảy, 19/12/2026 · 10:21"
-    },
     "ky_han": {
       "san": [
         {
@@ -1046,24 +1018,6 @@
             "dong": "Đang đóng cửa",
             "ghi_chu": "Giờ mở cửa, đóng cửa theo giờ Việt Nam.",
             "quang": [
-              {
-                "tu": "2026-12-18T00:30:00+07:00",
-                "mo": false,
-                "chu": {
-                  "2026-12-18": "Đang đóng cửa · mở lại 16:00 hôm nay",
-                  "2026-12-17": "Đang đóng cửa · mở lại 16:00 ngày mai",
-                  "khac": "Đang đóng cửa · mở lại 16:00 Thứ 6, 18/12"
-                }
-              },
-              {
-                "tu": "2026-12-18T16:00:00+07:00",
-                "mo": true,
-                "chu": {
-                  "2026-12-19": "Đang mở cửa · đóng 00:30 hôm nay",
-                  "2026-12-18": "Đang mở cửa · đóng 00:30 ngày mai",
-                  "khac": "Đang mở cửa · đóng 00:30 Thứ 7, 19/12"
-                }
-              },
               {
                 "tu": "2026-12-19T00:30:00+07:00",
                 "mo": false,
@@ -1191,7 +1145,25 @@
                 }
               },
               {
-                "tu": "2027-01-01T00:30:00+07:00"
+                "tu": "2027-01-01T00:30:00+07:00",
+                "mo": false,
+                "chu": {
+                  "2027-01-04": "Đang đóng cửa · mở lại 16:00 hôm nay",
+                  "2027-01-03": "Đang đóng cửa · mở lại 16:00 ngày mai",
+                  "khac": "Đang đóng cửa · mở lại 16:00 Thứ 2, 04/01"
+                }
+              },
+              {
+                "tu": "2027-01-04T16:00:00+07:00",
+                "mo": true,
+                "chu": {
+                  "2027-01-05": "Đang mở cửa · đóng 00:30 hôm nay",
+                  "2027-01-04": "Đang mở cửa · đóng 00:30 ngày mai",
+                  "khac": "Đang mở cửa · đóng 00:30 Thứ 3, 05/01"
+                }
+              },
+              {
+                "tu": "2027-01-05T00:30:00+07:00"
               }
             ]
           },
@@ -1263,11 +1235,11 @@
               "base": 2690
             }
           ],
-          "read_at": "2026-12-19T10:21:19+07:00",
+          "read_at": "2026-12-21T10:14:22+07:00",
           "session_open": "2026-12-18T16:00:00+07:00",
           "nguon": {
-            "bang": "19/12/2026|03/27:2779.0,01/27:2753.0,05/27:2765.0,07/27:2753.0,09/27:2740.0",
-            "doc_luc": "2026-12-19T10:21:19+07:00",
+            "bang": "21/12/2026|03/27:2779.0,01/27:2753.0,05/27:2765.0,07/27:2753.0,09/27:2740.0",
+            "doc_luc": "2026-12-21T10:14:22+07:00",
             "tu": "ice"
           }
         },
@@ -1280,24 +1252,6 @@
             "dong": "Đang đóng cửa",
             "ghi_chu": "Giờ mở cửa, đóng cửa theo giờ Việt Nam.",
             "quang": [
-              {
-                "tu": "2026-12-18T01:30:00+07:00",
-                "mo": false,
-                "chu": {
-                  "2026-12-18": "Đang đóng cửa · mở lại 16:15 hôm nay",
-                  "2026-12-17": "Đang đóng cửa · mở lại 16:15 ngày mai",
-                  "khac": "Đang đóng cửa · mở lại 16:15 Thứ 6, 18/12"
-                }
-              },
-              {
-                "tu": "2026-12-18T16:15:00+07:00",
-                "mo": true,
-                "chu": {
-                  "2026-12-19": "Đang mở cửa · đóng 01:30 hôm nay",
-                  "2026-12-18": "Đang mở cửa · đóng 01:30 ngày mai",
-                  "khac": "Đang mở cửa · đóng 01:30 Thứ 7, 19/12"
-                }
-              },
               {
                 "tu": "2026-12-19T01:30:00+07:00",
                 "mo": false,
@@ -1425,7 +1379,25 @@
                 }
               },
               {
-                "tu": "2026-12-31T01:30:00+07:00"
+                "tu": "2026-12-31T01:30:00+07:00",
+                "mo": false,
+                "chu": {
+                  "2026-12-31": "Đang đóng cửa · mở lại 16:15 hôm nay",
+                  "2026-12-30": "Đang đóng cửa · mở lại 16:15 ngày mai",
+                  "khac": "Đang đóng cửa · mở lại 16:15 Thứ 5, 31/12"
+                }
+              },
+              {
+                "tu": "2026-12-31T16:15:00+07:00",
+                "mo": true,
+                "chu": {
+                  "2027-01-01": "Đang mở cửa · đóng 01:30 hôm nay",
+                  "2026-12-31": "Đang mở cửa · đóng 01:30 ngày mai",
+                  "khac": "Đang mở cửa · đóng 01:30 Thứ 6, 01/01"
+                }
+              },
+              {
+                "tu": "2027-01-01T01:30:00+07:00"
               }
             ]
           },
@@ -1497,11 +1469,11 @@
               "base": 5590
             }
           ],
-          "read_at": "2026-12-19T10:21:19+07:00",
+          "read_at": "2026-12-21T10:14:22+07:00",
           "session_open": "2026-12-18T16:15:00+07:00",
           "nguon": {
-            "bang": "19/12/2026|03/27:6312.0,05/27:6141.0,07/27:6013.0,09/27:5895.0,12/27:5766.0",
-            "doc_luc": "2026-12-19T10:21:19+07:00",
+            "bang": "21/12/2026|03/27:6141.0,05/27:6013.0,07/27:5895.0,09/27:5766.0,12/27:5668.0",
+            "doc_luc": "2026-12-21T10:14:22+07:00",
             "tu": "ice"
           }
         }
@@ -1509,42 +1481,12 @@
     },
     "tieu_de_tab": {
       "trong_nuoc": {
-        "khac": "Trung bình 72.400 đ/⁠kg"
+        "khac": "Trung bình 72.700 đ/⁠kg"
       },
       "the_gioi": {
         "mo": "Đang mở cửa",
         "dong": "Đang đóng cửa",
         "quang": [
-          {
-            "tu": "2026-12-18T01:30:00+07:00",
-            "mo": false,
-            "chu": {
-              "khac": "Đang đóng cửa"
-            }
-          },
-          {
-            "tu": "2026-12-18T16:00:00+07:00",
-            "mo": true,
-            "nhan": "London đang mở",
-            "chu": {
-              "khac": "London đang mở"
-            }
-          },
-          {
-            "tu": "2026-12-18T16:15:00+07:00",
-            "mo": true,
-            "chu": {
-              "khac": "Đang mở cửa"
-            }
-          },
-          {
-            "tu": "2026-12-19T00:30:00+07:00",
-            "mo": true,
-            "nhan": "New York đang mở",
-            "chu": {
-              "khac": "New York đang mở"
-            }
-          },
           {
             "tu": "2026-12-19T01:30:00+07:00",
             "mo": false,
@@ -1741,19 +1683,49 @@
             }
           },
           {
-            "tu": "2026-12-31T01:30:00+07:00"
+            "tu": "2026-12-31T01:30:00+07:00",
+            "mo": false,
+            "chu": {
+              "khac": "Đang đóng cửa"
+            }
+          },
+          {
+            "tu": "2026-12-31T16:00:00+07:00",
+            "mo": true,
+            "nhan": "London đang mở",
+            "chu": {
+              "khac": "London đang mở"
+            }
+          },
+          {
+            "tu": "2026-12-31T16:15:00+07:00",
+            "mo": true,
+            "chu": {
+              "khac": "Đang mở cửa"
+            }
+          },
+          {
+            "tu": "2027-01-01T00:30:00+07:00",
+            "mo": true,
+            "nhan": "New York đang mở",
+            "chu": {
+              "khac": "New York đang mở"
+            }
+          },
+          {
+            "tu": "2027-01-01T01:30:00+07:00"
           }
         ]
       }
     },
-    "chia_se_chung": "\n\nGiá các tỉnh:\n- Đắk Lắk: 72.300 đ/kg\n- Lâm Đồng: 71.800 đ/kg\n- Gia Lai: 72.300 đ/kg\n- Đắk Nông: 72.500 đ/kg\n\nThế giới: Robusta London 2.779 USD/tấn\n\n(Xem trên app Giá cà phê: https://play.google.com/store/apps/details?id=com.lamhoangx.giacaphe)",
+    "chia_se_chung": "\n\nGiá các tỉnh:\n- Đắk Lắk: 72.600 đ/kg\n- Lâm Đồng: 72.100 đ/kg\n- Gia Lai: 72.600 đ/kg\n- Đắk Nông: 72.800 đ/kg\n\nThế giới: Robusta London 2.779 USD/tấn\n\n(Xem trên app Giá cà phê: https://play.google.com/store/apps/details?id=com.lamhoangx.giacaphe)",
     "gia_cu": {
-      "hom_nay": "Đang hiện giá Thứ Bảy, 19/12.",
+      "hom_nay": "Đang hiện giá Thứ Hai, 21/12.",
       "bieu_do": {
-        "2026-12-19": "Giá ngày 19/12/2026 — chưa cập nhật hôm nay"
+        "2026-12-21": "Giá ngày 21/12/2026 — chưa cập nhật hôm nay"
       }
     },
-    "the_gioi_moi_nhat": "2.779 USD/tấn · Thứ Bảy, 19/12/2026",
+    "the_gioi_moi_nhat": "2.779 USD/tấn · Thứ Hai, 21/12/2026",
     "notification_rules": {
       "lift_price_until": "12:00",
       "backup_sync_at": "11:00",
