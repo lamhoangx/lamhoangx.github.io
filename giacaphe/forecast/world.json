@@ -1,6 +1,6 @@
 {
   "model": "robusta-technical-v3",
-  "generated_at": "2026-12-22T19:30:42+07:00",
+  "generated_at": "2026-12-23T06:15:16+07:00",
   "horizon_days": 7,
   "trained_days": 109,
   "anchor": {
@@ -10,51 +10,51 @@
   "predictions": [
     {
       "date": "2026-12-23",
-      "price": 2804,
-      "low": 2739,
-      "high": 2869
+      "price": 2840,
+      "low": 2817,
+      "high": 2863
     },
     {
       "date": "2026-12-24",
-      "price": 2809,
-      "low": 2702,
-      "high": 2916
+      "price": 2846,
+      "low": 2761,
+      "high": 2931
     },
     {
       "date": "2026-12-25",
-      "price": 2804,
-      "low": 2668,
-      "high": 2941
+      "price": 2843,
+      "low": 2723,
+      "high": 2963
     },
     {
       "date": "2026-12-26",
-      "price": 2804,
-      "low": 2643,
-      "high": 2964
+      "price": 2843,
+      "low": 2696,
+      "high": 2990
     },
     {
       "date": "2026-12-27",
-      "price": 2804,
-      "low": 2643,
-      "high": 2964
+      "price": 2843,
+      "low": 2696,
+      "high": 2990
     },
     {
       "date": "2026-12-28",
-      "price": 2804,
-      "low": 2643,
-      "high": 2964
+      "price": 2843,
+      "low": 2696,
+      "high": 2990
     },
     {
       "date": "2026-12-29",
-      "price": 2801,
-      "low": 2619,
-      "high": 2983
+      "price": 2842,
+      "low": 2672,
+      "high": 3012
     }
   ],
   "accuracy_30d": {
-    "samples": 20,
-    "mae": 48,
-    "direction_hit_rate": 0.55
+    "samples": 21,
+    "mae": 47,
+    "direction_hit_rate": 0.571
   },
   "pre_session": {
     "anchor_date": "2026-12-22",
@@ -110,21 +110,21 @@
   "technical": {
     "symbol": "ICEEUR:RCH2027",
     "month": "03/27",
-    "rating": -0.1090909090909091,
-    "rating_ma": -0.4,
+    "rating": 0.024242424242424246,
+    "rating_ma": -0.13333333333333333,
     "rating_other": 0.18181818181818182,
-    "rsi": 45.3813620987423,
-    "close": 2804.0,
+    "rsi": 48.609619358248516,
+    "close": 2840.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-12-22T19:30:42+07:00",
+    "fetched_at": "2026-12-23T06:15:16+07:00",
     "open": 2808.0,
-    "high": 2843.0,
+    "high": 2860.0,
     "low": 2794.0,
-    "volume": 4355
+    "volume": 15005
   },
   "the": {
     "schema": 1,
     "the": [],
-    "sai_so": "20 lần dự đoán Robusta gần nhất lệch giá thật trung bình 48 USD/tấn"
+    "sai_so": "21 lần dự đoán Robusta gần nhất lệch giá thật trung bình 47 USD/tấn"
   }
 }

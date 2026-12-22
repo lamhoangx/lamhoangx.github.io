@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:30:42+07:00",
+  "generated_at": "2026-12-23T06:15:16+07:00",
   "model": "taynguyen-robusta-technical-v3",
   "horizon_days": 7,
   "trained_days": 111,
@@ -10,51 +10,51 @@
   "predictions": [
     {
       "date": "2026-12-23",
-      "price": 73453,
-      "low": 71969,
-      "high": 74937
+      "price": 74113,
+      "low": 72629,
+      "high": 75597
     },
     {
       "date": "2026-12-24",
-      "price": 73575,
-      "low": 70952,
-      "high": 76198
+      "price": 74474,
+      "low": 71851,
+      "high": 77097
     },
     {
       "date": "2026-12-25",
-      "price": 73669,
-      "low": 70457,
-      "high": 76882
+      "price": 74749,
+      "low": 71536,
+      "high": 77961
     },
     {
       "date": "2026-12-26",
-      "price": 73745,
-      "low": 70036,
-      "high": 77455
+      "price": 74959,
+      "low": 71250,
+      "high": 78669
     },
     {
       "date": "2026-12-27",
-      "price": 73806,
-      "low": 69659,
-      "high": 77954
+      "price": 75121,
+      "low": 70974,
+      "high": 79269
     },
     {
       "date": "2026-12-28",
-      "price": 73856,
-      "low": 69313,
-      "high": 78398
+      "price": 75246,
+      "low": 70703,
+      "high": 79789
     },
     {
       "date": "2026-12-29",
-      "price": 73897,
-      "low": 68990,
-      "high": 78804
+      "price": 75345,
+      "low": 70438,
+      "high": 80252
     }
   ],
   "accuracy_30d": {
-    "samples": 20,
-    "mae": 543,
-    "direction_hit_rate": null
+    "samples": 25,
+    "mae": 377,
+    "direction_hit_rate": 0.88
   },
   "stats": {
     "window_days": 30,
@@ -75,32 +75,32 @@
   "technical": {
     "symbol": "ICEEUR:RCH2027",
     "month": "03/27",
-    "rating": -0.1090909090909091,
-    "rating_ma": -0.4,
+    "rating": 0.024242424242424246,
+    "rating_ma": -0.13333333333333333,
     "rating_other": 0.18181818181818182,
-    "rsi": 45.3813620987423,
-    "close": 2804.0,
+    "rsi": 48.609619358248516,
+    "close": 2840.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-12-22T19:30:42+07:00",
+    "fetched_at": "2026-12-23T06:15:16+07:00",
     "open": 2808.0,
-    "high": 2843.0,
+    "high": 2860.0,
     "low": 2794.0,
-    "volume": 4355
+    "volume": 15005
   },
   "truyen_dan": {
-    "r": -0.002845,
+    "r": 0.009957,
     "beta": 0.7
   },
   "tin_hieu_san": {
     "san": "London",
-    "phan_tram": -0.3,
+    "phan_tram": 1.0,
     "tu_ngay": "2026-12-22",
-    "luc": "2026-12-22T19:30:42+07:00"
+    "luc": "2026-12-23T06:15:16+07:00"
   },
   "de_xuat_ai": null,
   "regions": {
     "daklak": {
-      "generated_at": "2026-12-22T19:30:42+07:00",
+      "generated_at": "2026-12-23T06:15:16+07:00",
       "model": "taynguyen-robusta-technical-v3",
       "horizon_days": 7,
       "trained_days": 111,
@@ -111,51 +111,51 @@
       "predictions": [
         {
           "date": "2026-12-23",
-          "price": 73354,
-          "low": 71861,
-          "high": 74847
+          "price": 74012,
+          "low": 72519,
+          "high": 75505
         },
         {
           "date": "2026-12-24",
-          "price": 73475,
-          "low": 70836,
-          "high": 76114
+          "price": 74371,
+          "low": 71732,
+          "high": 77010
         },
         {
           "date": "2026-12-25",
-          "price": 73569,
-          "low": 70336,
-          "high": 76801
+          "price": 74644,
+          "low": 71412,
+          "high": 77876
         },
         {
           "date": "2026-12-26",
-          "price": 73644,
-          "low": 69912,
-          "high": 77376
+          "price": 74853,
+          "low": 71121,
+          "high": 78585
         },
         {
           "date": "2026-12-27",
-          "price": 73705,
-          "low": 69532,
-          "high": 77877
+          "price": 75014,
+          "low": 70842,
+          "high": 79187
         },
         {
           "date": "2026-12-28",
-          "price": 73753,
-          "low": 69183,
-          "high": 78324
+          "price": 75139,
+          "low": 70568,
+          "high": 79710
         },
         {
           "date": "2026-12-29",
-          "price": 73795,
-          "low": 68858,
-          "high": 78732
+          "price": 75237,
+          "low": 70300,
+          "high": 80174
         }
       ],
       "accuracy_30d": {
-        "samples": 20,
-        "mae": 528,
-        "direction_hit_rate": null
+        "samples": 25,
+        "mae": 361,
+        "direction_hit_rate": 0.88
       },
       "stats": {
         "window_days": 30,
@@ -177,7 +177,7 @@
         "title": "Phân tích",
         "subtitle": "Chung 4 tỉnh · dự đoán ngày 23/12",
         "target_date": "2026-12-23",
-        "markdown": "## Dự đoán\n\n**Ngày mai: có thể giảm.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 73.500 đ/⁠kg**, giảm khoảng 100đ. Có thể trong khoảng 72.000 – 74.900.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 73.900 đ/⁠kg, cao hơn giá gần nhất khoảng 300đ.\n\nTính lúc 19:30 ngày 22/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 73.400 | giảm |\n| Lâm Đồng | 72.700 | giảm |\n| Gia Lai | 73.400 | giảm |\n| Đắk Nông | 73.700 | giảm |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa giảm nhẹ.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 1,8% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Tỷ giá USD/VND tăng 0,3% (cùng một giá thế giới đổi ra nhiều tiền đồng hơn).\n- Chỉ số đô la Mỹ (DXY) gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá cao hơn ở 1 năm, gần như không đổi ở 4 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n### Tâm lý thị trường\n\nDù vậy, các nhận định trên báo hôm nay thiên về khả năng giá tăng nhẹ.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 69.000 – 78.800.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất của bản dự đoán tầm giờ này (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 72.776, giá thật 73.600 — lệch 824đ; lệch nhiều nhất (ngày 17/12) hệ thống dự đoán 69.945, giá thật 70.900 — lệch 955đ.\n- **Tính chung các bản dự đoán tầm giờ này:** 20 lần dự đoán gần nhất lệch giá thật trung bình 543đ/⁠kg; chỉ đoán giá đứng yên thì lệch 815đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 19 trong 20 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
+        "markdown": "## Dự đoán\n\n**Hôm nay: nhiều khả năng tăng.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 74.100 đ/⁠kg**, tăng khoảng 500đ. Có thể trong khoảng 72.600 – 75.600.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 75.300 đ/⁠kg, cao hơn giá gần nhất khoảng 1.700đ.\n\nTính lúc 06:15 ngày 23/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 74.000 | tăng |\n| Lâm Đồng | 73.300 | tăng |\n| Gia Lai | 74.000 | tăng |\n| Đắk Nông | 74.300 | tăng |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa tăng khá mạnh.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 2,1% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Chỉ số đô la Mỹ (DXY) và tỷ giá USD/VND gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá thấp hơn ở 1 năm, cao hơn ở 1 năm, gần như không đổi ở 3 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 70.400 – 80.300.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 73.304, giá thật 73.600 — lệch 296đ, cũng là lần lệch nhiều nhất.\n- **Tính chung:** 25 lần dự đoán gần nhất lệch giá thật trung bình 377đ/⁠kg; đoán đúng chiều 9 trong 10 lần; chỉ đoán giá đứng yên thì lệch 772đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 24 trong 25 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
         "ad_before": 1
       },
       "the": {
@@ -190,15 +190,15 @@
               "khac": "Dự đoán ngày mai (23/12)"
             },
             "chieu": {
-              "chu": "▼ Có thể giảm",
-              "mau": "giam"
+              "chu": "▲ Nhiều khả năng tăng",
+              "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.400 đ/⁠kg",
-              "mau": "giam"
+              "chu": "Giá dự đoán: khoảng 74.000 đ/⁠kg",
+              "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.800 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.200 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -213,15 +213,15 @@
               "khac": "Dự đoán ngày mai (24/12)"
             },
             "chieu": {
-              "chu": "— Có thể đi ngang",
-              "mau": "bang"
+              "chu": "▲ Nhiều khả năng tăng",
+              "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.500 đ/⁠kg",
-              "mau": "bang"
+              "chu": "Giá dự đoán: khoảng 74.400 đ/⁠kg",
+              "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.800 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.200 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -236,15 +236,15 @@
               "khac": "Dự đoán ngày mai (25/12)"
             },
             "chieu": {
-              "chu": "▲ Có thể tăng",
+              "chu": "▲ Nhiều khả năng tăng",
               "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.600 đ/⁠kg",
+              "chu": "Giá dự đoán: khoảng 74.600 đ/⁠kg",
               "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.800 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.200 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -254,35 +254,35 @@
           }
         ],
         "gia_in": {
-          "2026-12-23": 73400,
-          "2026-12-24": 73500,
-          "2026-12-25": 73600,
-          "2026-12-26": 73600,
-          "2026-12-27": 73700,
-          "2026-12-28": 73800,
-          "2026-12-29": 73800
+          "2026-12-23": 74000,
+          "2026-12-24": 74400,
+          "2026-12-25": 74600,
+          "2026-12-26": 74900,
+          "2026-12-27": 75000,
+          "2026-12-28": 75100,
+          "2026-12-29": 75200
         },
         "doc_cham": {
-          "2026-12-23": "Dự đoán ngày 23/12: khoảng 73.400 đ/⁠kg",
-          "2026-12-24": "Dự đoán ngày 24/12: khoảng 73.500 đ/⁠kg",
-          "2026-12-25": "Dự đoán ngày 25/12: khoảng 73.600 đ/⁠kg",
-          "2026-12-26": "Dự đoán ngày 26/12: khoảng 73.600 đ/⁠kg",
-          "2026-12-27": "Dự đoán ngày 27/12: khoảng 73.700 đ/⁠kg",
-          "2026-12-28": "Dự đoán ngày 28/12: khoảng 73.800 đ/⁠kg",
-          "2026-12-29": "Dự đoán ngày 29/12: khoảng 73.800 đ/⁠kg"
+          "2026-12-23": "Dự đoán ngày 23/12: khoảng 74.000 đ/⁠kg",
+          "2026-12-24": "Dự đoán ngày 24/12: khoảng 74.400 đ/⁠kg",
+          "2026-12-25": "Dự đoán ngày 25/12: khoảng 74.600 đ/⁠kg",
+          "2026-12-26": "Dự đoán ngày 26/12: khoảng 74.900 đ/⁠kg",
+          "2026-12-27": "Dự đoán ngày 27/12: khoảng 75.000 đ/⁠kg",
+          "2026-12-28": "Dự đoán ngày 28/12: khoảng 75.100 đ/⁠kg",
+          "2026-12-29": "Dự đoán ngày 29/12: khoảng 75.200 đ/⁠kg"
         },
         "so_voi": {
           "ngay_moc": "2026-12-22",
           "cung_ngay": "so với giá hôm nay",
           "khac_ngay": "so với giá gần nhất"
         },
-        "sai_so": "20 lần dự đoán gần nhất lệch giá thật trung bình 528đ",
+        "sai_so": "25 lần dự đoán gần nhất lệch giá thật trung bình 361đ",
         "dung_chieu": null,
         "bien_dong": null
       }
     },
     "lamdong": {
-      "generated_at": "2026-12-22T19:30:42+07:00",
+      "generated_at": "2026-12-23T06:15:16+07:00",
       "model": "taynguyen-robusta-technical-v3",
       "horizon_days": 7,
       "trained_days": 111,
@@ -293,51 +293,51 @@
       "predictions": [
         {
           "date": "2026-12-23",
-          "price": 72655,
-          "low": 71151,
-          "high": 74159
+          "price": 73307,
+          "low": 71803,
+          "high": 74811
         },
         {
           "date": "2026-12-24",
-          "price": 72779,
-          "low": 70120,
-          "high": 75437
+          "price": 73676,
+          "low": 71017,
+          "high": 76334
         },
         {
           "date": "2026-12-25",
-          "price": 72875,
-          "low": 69619,
-          "high": 76131
+          "price": 73955,
+          "low": 70699,
+          "high": 77212
         },
         {
           "date": "2026-12-26",
-          "price": 72952,
-          "low": 69192,
-          "high": 76712
+          "price": 74170,
+          "low": 70410,
+          "high": 77930
         },
         {
           "date": "2026-12-27",
-          "price": 73014,
-          "low": 68811,
-          "high": 77218
+          "price": 74336,
+          "low": 70132,
+          "high": 78539
         },
         {
           "date": "2026-12-28",
-          "price": 73064,
-          "low": 68459,
-          "high": 77669
+          "price": 74463,
+          "low": 69858,
+          "high": 79068
         },
         {
           "date": "2026-12-29",
-          "price": 73106,
-          "low": 68133,
-          "high": 78080
+          "price": 74563,
+          "low": 69589,
+          "high": 79537
         }
       ],
       "accuracy_30d": {
-        "samples": 20,
-        "mae": 570,
-        "direction_hit_rate": null
+        "samples": 25,
+        "mae": 357,
+        "direction_hit_rate": 0.84
       },
       "stats": {
         "window_days": 30,
@@ -359,7 +359,7 @@
         "title": "Phân tích",
         "subtitle": "Chung 4 tỉnh · dự đoán ngày 23/12",
         "target_date": "2026-12-23",
-        "markdown": "## Dự đoán\n\n**Ngày mai: có thể giảm.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 73.500 đ/⁠kg**, giảm khoảng 100đ. Có thể trong khoảng 72.000 – 74.900.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 73.900 đ/⁠kg, cao hơn giá gần nhất khoảng 300đ.\n\nTính lúc 19:30 ngày 22/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 73.400 | giảm |\n| Lâm Đồng | 72.700 | giảm |\n| Gia Lai | 73.400 | giảm |\n| Đắk Nông | 73.700 | giảm |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa giảm nhẹ.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 1,8% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Tỷ giá USD/VND tăng 0,3% (cùng một giá thế giới đổi ra nhiều tiền đồng hơn).\n- Chỉ số đô la Mỹ (DXY) gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá cao hơn ở 1 năm, gần như không đổi ở 4 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n### Tâm lý thị trường\n\nDù vậy, các nhận định trên báo hôm nay thiên về khả năng giá tăng nhẹ.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 69.000 – 78.800.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất của bản dự đoán tầm giờ này (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 72.776, giá thật 73.600 — lệch 824đ; lệch nhiều nhất (ngày 17/12) hệ thống dự đoán 69.945, giá thật 70.900 — lệch 955đ.\n- **Tính chung các bản dự đoán tầm giờ này:** 20 lần dự đoán gần nhất lệch giá thật trung bình 543đ/⁠kg; chỉ đoán giá đứng yên thì lệch 815đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 19 trong 20 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
+        "markdown": "## Dự đoán\n\n**Hôm nay: nhiều khả năng tăng.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 74.100 đ/⁠kg**, tăng khoảng 500đ. Có thể trong khoảng 72.600 – 75.600.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 75.300 đ/⁠kg, cao hơn giá gần nhất khoảng 1.700đ.\n\nTính lúc 06:15 ngày 23/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 74.000 | tăng |\n| Lâm Đồng | 73.300 | tăng |\n| Gia Lai | 74.000 | tăng |\n| Đắk Nông | 74.300 | tăng |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa tăng khá mạnh.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 2,1% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Chỉ số đô la Mỹ (DXY) và tỷ giá USD/VND gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá thấp hơn ở 1 năm, cao hơn ở 1 năm, gần như không đổi ở 3 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 70.400 – 80.300.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 73.304, giá thật 73.600 — lệch 296đ, cũng là lần lệch nhiều nhất.\n- **Tính chung:** 25 lần dự đoán gần nhất lệch giá thật trung bình 377đ/⁠kg; đoán đúng chiều 9 trong 10 lần; chỉ đoán giá đứng yên thì lệch 772đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 24 trong 25 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
         "ad_before": 1
       },
       "the": {
@@ -372,15 +372,15 @@
               "khac": "Dự đoán ngày mai (23/12)"
             },
             "chieu": {
-              "chu": "▼ Có thể giảm",
-              "mau": "giam"
+              "chu": "▲ Nhiều khả năng tăng",
+              "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 72.700 đ/⁠kg",
-              "mau": "giam"
+              "chu": "Giá dự đoán: khoảng 73.300 đ/⁠kg",
+              "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.100 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 74.600 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -395,15 +395,15 @@
               "khac": "Dự đoán ngày mai (24/12)"
             },
             "chieu": {
-              "chu": "— Có thể đi ngang",
-              "mau": "bang"
+              "chu": "▲ Nhiều khả năng tăng",
+              "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 72.800 đ/⁠kg",
-              "mau": "bang"
+              "chu": "Giá dự đoán: khoảng 73.700 đ/⁠kg",
+              "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.100 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 74.600 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -418,15 +418,15 @@
               "khac": "Dự đoán ngày mai (25/12)"
             },
             "chieu": {
-              "chu": "▲ Có thể tăng",
+              "chu": "▲ Nhiều khả năng tăng",
               "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 72.900 đ/⁠kg",
+              "chu": "Giá dự đoán: khoảng 74.000 đ/⁠kg",
               "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.100 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 74.600 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -436,35 +436,35 @@
           }
         ],
         "gia_in": {
-          "2026-12-23": 72700,
-          "2026-12-24": 72800,
-          "2026-12-25": 72900,
-          "2026-12-26": 73000,
-          "2026-12-27": 73000,
-          "2026-12-28": 73100,
-          "2026-12-29": 73100
+          "2026-12-23": 73300,
+          "2026-12-24": 73700,
+          "2026-12-25": 74000,
+          "2026-12-26": 74200,
+          "2026-12-27": 74300,
+          "2026-12-28": 74500,
+          "2026-12-29": 74600
         },
         "doc_cham": {
-          "2026-12-23": "Dự đoán ngày 23/12: khoảng 72.700 đ/⁠kg",
-          "2026-12-24": "Dự đoán ngày 24/12: khoảng 72.800 đ/⁠kg",
-          "2026-12-25": "Dự đoán ngày 25/12: khoảng 72.900 đ/⁠kg",
-          "2026-12-26": "Dự đoán ngày 26/12: khoảng 73.000 đ/⁠kg",
-          "2026-12-27": "Dự đoán ngày 27/12: khoảng 73.000 đ/⁠kg",
-          "2026-12-28": "Dự đoán ngày 28/12: khoảng 73.100 đ/⁠kg",
-          "2026-12-29": "Dự đoán ngày 29/12: khoảng 73.100 đ/⁠kg"
+          "2026-12-23": "Dự đoán ngày 23/12: khoảng 73.300 đ/⁠kg",
+          "2026-12-24": "Dự đoán ngày 24/12: khoảng 73.700 đ/⁠kg",
+          "2026-12-25": "Dự đoán ngày 25/12: khoảng 74.000 đ/⁠kg",
+          "2026-12-26": "Dự đoán ngày 26/12: khoảng 74.200 đ/⁠kg",
+          "2026-12-27": "Dự đoán ngày 27/12: khoảng 74.300 đ/⁠kg",
+          "2026-12-28": "Dự đoán ngày 28/12: khoảng 74.500 đ/⁠kg",
+          "2026-12-29": "Dự đoán ngày 29/12: khoảng 74.600 đ/⁠kg"
         },
         "so_voi": {
           "ngay_moc": "2026-12-22",
           "cung_ngay": "so với giá hôm nay",
           "khac_ngay": "so với giá gần nhất"
         },
-        "sai_so": "20 lần dự đoán gần nhất lệch giá thật trung bình 570đ",
+        "sai_so": "25 lần dự đoán gần nhất lệch giá thật trung bình 357đ",
         "dung_chieu": null,
         "bien_dong": null
       }
     },
     "gialai": {
-      "generated_at": "2026-12-22T19:30:42+07:00",
+      "generated_at": "2026-12-23T06:15:16+07:00",
       "model": "taynguyen-robusta-technical-v3",
       "horizon_days": 7,
       "trained_days": 111,
@@ -475,51 +475,51 @@
       "predictions": [
         {
           "date": "2026-12-23",
-          "price": 73354,
-          "low": 71877,
-          "high": 74831
+          "price": 74012,
+          "low": 72535,
+          "high": 75489
         },
         {
           "date": "2026-12-24",
-          "price": 73475,
-          "low": 70864,
-          "high": 76087
+          "price": 74371,
+          "low": 71760,
+          "high": 76982
         },
         {
           "date": "2026-12-25",
-          "price": 73569,
-          "low": 70371,
-          "high": 76767
+          "price": 74644,
+          "low": 71446,
+          "high": 77842
         },
         {
           "date": "2026-12-26",
-          "price": 73645,
-          "low": 69952,
-          "high": 77338
+          "price": 74853,
+          "low": 71160,
+          "high": 78546
         },
         {
           "date": "2026-12-27",
-          "price": 73706,
-          "low": 69577,
-          "high": 77834
+          "price": 75014,
+          "low": 70886,
+          "high": 79143
         },
         {
           "date": "2026-12-28",
-          "price": 73754,
-          "low": 69232,
-          "high": 78277
+          "price": 75139,
+          "low": 70616,
+          "high": 79661
         },
         {
           "date": "2026-12-29",
-          "price": 73796,
-          "low": 68911,
-          "high": 78681
+          "price": 75237,
+          "low": 70352,
+          "high": 80122
         }
       ],
       "accuracy_30d": {
-        "samples": 20,
-        "mae": 533,
-        "direction_hit_rate": null
+        "samples": 25,
+        "mae": 360,
+        "direction_hit_rate": 0.88
       },
       "stats": {
         "window_days": 30,
@@ -541,7 +541,7 @@
         "title": "Phân tích",
         "subtitle": "Chung 4 tỉnh · dự đoán ngày 23/12",
         "target_date": "2026-12-23",
-        "markdown": "## Dự đoán\n\n**Ngày mai: có thể giảm.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 73.500 đ/⁠kg**, giảm khoảng 100đ. Có thể trong khoảng 72.000 – 74.900.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 73.900 đ/⁠kg, cao hơn giá gần nhất khoảng 300đ.\n\nTính lúc 19:30 ngày 22/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 73.400 | giảm |\n| Lâm Đồng | 72.700 | giảm |\n| Gia Lai | 73.400 | giảm |\n| Đắk Nông | 73.700 | giảm |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa giảm nhẹ.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 1,8% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Tỷ giá USD/VND tăng 0,3% (cùng một giá thế giới đổi ra nhiều tiền đồng hơn).\n- Chỉ số đô la Mỹ (DXY) gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá cao hơn ở 1 năm, gần như không đổi ở 4 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n### Tâm lý thị trường\n\nDù vậy, các nhận định trên báo hôm nay thiên về khả năng giá tăng nhẹ.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 69.000 – 78.800.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất của bản dự đoán tầm giờ này (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 72.776, giá thật 73.600 — lệch 824đ; lệch nhiều nhất (ngày 17/12) hệ thống dự đoán 69.945, giá thật 70.900 — lệch 955đ.\n- **Tính chung các bản dự đoán tầm giờ này:** 20 lần dự đoán gần nhất lệch giá thật trung bình 543đ/⁠kg; chỉ đoán giá đứng yên thì lệch 815đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 19 trong 20 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
+        "markdown": "## Dự đoán\n\n**Hôm nay: nhiều khả năng tăng.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 74.100 đ/⁠kg**, tăng khoảng 500đ. Có thể trong khoảng 72.600 – 75.600.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 75.300 đ/⁠kg, cao hơn giá gần nhất khoảng 1.700đ.\n\nTính lúc 06:15 ngày 23/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 74.000 | tăng |\n| Lâm Đồng | 73.300 | tăng |\n| Gia Lai | 74.000 | tăng |\n| Đắk Nông | 74.300 | tăng |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa tăng khá mạnh.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 2,1% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Chỉ số đô la Mỹ (DXY) và tỷ giá USD/VND gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá thấp hơn ở 1 năm, cao hơn ở 1 năm, gần như không đổi ở 3 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 70.400 – 80.300.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 73.304, giá thật 73.600 — lệch 296đ, cũng là lần lệch nhiều nhất.\n- **Tính chung:** 25 lần dự đoán gần nhất lệch giá thật trung bình 377đ/⁠kg; đoán đúng chiều 9 trong 10 lần; chỉ đoán giá đứng yên thì lệch 772đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 24 trong 25 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
         "ad_before": 1
       },
       "the": {
@@ -554,15 +554,15 @@
               "khac": "Dự đoán ngày mai (23/12)"
             },
             "chieu": {
-              "chu": "▼ Có thể giảm",
-              "mau": "giam"
+              "chu": "▲ Nhiều khả năng tăng",
+              "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.400 đ/⁠kg",
-              "mau": "giam"
+              "chu": "Giá dự đoán: khoảng 74.000 đ/⁠kg",
+              "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.800 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.200 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -577,15 +577,15 @@
               "khac": "Dự đoán ngày mai (24/12)"
             },
             "chieu": {
-              "chu": "— Có thể đi ngang",
-              "mau": "bang"
+              "chu": "▲ Nhiều khả năng tăng",
+              "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.500 đ/⁠kg",
-              "mau": "bang"
+              "chu": "Giá dự đoán: khoảng 74.400 đ/⁠kg",
+              "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.800 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.200 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -600,15 +600,15 @@
               "khac": "Dự đoán ngày mai (25/12)"
             },
             "chieu": {
-              "chu": "▲ Có thể tăng",
+              "chu": "▲ Nhiều khả năng tăng",
               "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.600 đ/⁠kg",
+              "chu": "Giá dự đoán: khoảng 74.600 đ/⁠kg",
               "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.800 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.200 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -618,35 +618,35 @@
           }
         ],
         "gia_in": {
-          "2026-12-23": 73400,
-          "2026-12-24": 73500,
-          "2026-12-25": 73600,
-          "2026-12-26": 73600,
-          "2026-12-27": 73700,
-          "2026-12-28": 73800,
-          "2026-12-29": 73800
+          "2026-12-23": 74000,
+          "2026-12-24": 74400,
+          "2026-12-25": 74600,
+          "2026-12-26": 74900,
+          "2026-12-27": 75000,
+          "2026-12-28": 75100,
+          "2026-12-29": 75200
         },
         "doc_cham": {
-          "2026-12-23": "Dự đoán ngày 23/12: khoảng 73.400 đ/⁠kg",
-          "2026-12-24": "Dự đoán ngày 24/12: khoảng 73.500 đ/⁠kg",
-          "2026-12-25": "Dự đoán ngày 25/12: khoảng 73.600 đ/⁠kg",
-          "2026-12-26": "Dự đoán ngày 26/12: khoảng 73.600 đ/⁠kg",
-          "2026-12-27": "Dự đoán ngày 27/12: khoảng 73.700 đ/⁠kg",
-          "2026-12-28": "Dự đoán ngày 28/12: khoảng 73.800 đ/⁠kg",
-          "2026-12-29": "Dự đoán ngày 29/12: khoảng 73.800 đ/⁠kg"
+          "2026-12-23": "Dự đoán ngày 23/12: khoảng 74.000 đ/⁠kg",
+          "2026-12-24": "Dự đoán ngày 24/12: khoảng 74.400 đ/⁠kg",
+          "2026-12-25": "Dự đoán ngày 25/12: khoảng 74.600 đ/⁠kg",
+          "2026-12-26": "Dự đoán ngày 26/12: khoảng 74.900 đ/⁠kg",
+          "2026-12-27": "Dự đoán ngày 27/12: khoảng 75.000 đ/⁠kg",
+          "2026-12-28": "Dự đoán ngày 28/12: khoảng 75.100 đ/⁠kg",
+          "2026-12-29": "Dự đoán ngày 29/12: khoảng 75.200 đ/⁠kg"
         },
         "so_voi": {
           "ngay_moc": "2026-12-22",
           "cung_ngay": "so với giá hôm nay",
           "khac_ngay": "so với giá gần nhất"
         },
-        "sai_so": "20 lần dự đoán gần nhất lệch giá thật trung bình 533đ",
+        "sai_so": "25 lần dự đoán gần nhất lệch giá thật trung bình 360đ",
         "dung_chieu": null,
         "bien_dong": null
       }
     },
     "daknong": {
-      "generated_at": "2026-12-22T19:30:42+07:00",
+      "generated_at": "2026-12-23T06:15:16+07:00",
       "model": "taynguyen-robusta-technical-v3",
       "horizon_days": 7,
       "trained_days": 111,
@@ -657,51 +657,51 @@
       "predictions": [
         {
           "date": "2026-12-23",
-          "price": 73653,
-          "low": 72139,
-          "high": 75167
+          "price": 74314,
+          "low": 72800,
+          "high": 75828
         },
         {
           "date": "2026-12-24",
-          "price": 73777,
-          "low": 71100,
-          "high": 76454
+          "price": 74683,
+          "low": 72007,
+          "high": 77360
         },
         {
           "date": "2026-12-25",
-          "price": 73873,
-          "low": 70595,
-          "high": 77152
+          "price": 74964,
+          "low": 71685,
+          "high": 78242
         },
         {
           "date": "2026-12-26",
-          "price": 73951,
-          "low": 70165,
-          "high": 77736
+          "price": 75179,
+          "low": 71394,
+          "high": 78964
         },
         {
           "date": "2026-12-27",
-          "price": 74013,
-          "low": 69781,
-          "high": 78245
+          "price": 75345,
+          "low": 71112,
+          "high": 79577
         },
         {
           "date": "2026-12-28",
-          "price": 74063,
-          "low": 69426,
-          "high": 78699
+          "price": 75472,
+          "low": 70836,
+          "high": 80108
         },
         {
           "date": "2026-12-29",
-          "price": 74105,
-          "low": 69097,
-          "high": 79113
+          "price": 75573,
+          "low": 70565,
+          "high": 80581
         }
       ],
       "accuracy_30d": {
-        "samples": 20,
-        "mae": 577,
-        "direction_hit_rate": null
+        "samples": 25,
+        "mae": 410,
+        "direction_hit_rate": 0.8
       },
       "stats": {
         "window_days": 30,
@@ -723,7 +723,7 @@
         "title": "Phân tích",
         "subtitle": "Chung 4 tỉnh · dự đoán ngày 23/12",
         "target_date": "2026-12-23",
-        "markdown": "## Dự đoán\n\n**Ngày mai: có thể giảm.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 73.500 đ/⁠kg**, giảm khoảng 100đ. Có thể trong khoảng 72.000 – 74.900.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 73.900 đ/⁠kg, cao hơn giá gần nhất khoảng 300đ.\n\nTính lúc 19:30 ngày 22/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 73.400 | giảm |\n| Lâm Đồng | 72.700 | giảm |\n| Gia Lai | 73.400 | giảm |\n| Đắk Nông | 73.700 | giảm |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa giảm nhẹ.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 1,8% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Tỷ giá USD/VND tăng 0,3% (cùng một giá thế giới đổi ra nhiều tiền đồng hơn).\n- Chỉ số đô la Mỹ (DXY) gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá cao hơn ở 1 năm, gần như không đổi ở 4 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n### Tâm lý thị trường\n\nDù vậy, các nhận định trên báo hôm nay thiên về khả năng giá tăng nhẹ.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 69.000 – 78.800.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất của bản dự đoán tầm giờ này (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 72.776, giá thật 73.600 — lệch 824đ; lệch nhiều nhất (ngày 17/12) hệ thống dự đoán 69.945, giá thật 70.900 — lệch 955đ.\n- **Tính chung các bản dự đoán tầm giờ này:** 20 lần dự đoán gần nhất lệch giá thật trung bình 543đ/⁠kg; chỉ đoán giá đứng yên thì lệch 815đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 19 trong 20 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
+        "markdown": "## Dự đoán\n\n**Hôm nay: nhiều khả năng tăng.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 74.100 đ/⁠kg**, tăng khoảng 500đ. Có thể trong khoảng 72.600 – 75.600.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 75.300 đ/⁠kg, cao hơn giá gần nhất khoảng 1.700đ.\n\nTính lúc 06:15 ngày 23/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 74.000 | tăng |\n| Lâm Đồng | 73.300 | tăng |\n| Gia Lai | 74.000 | tăng |\n| Đắk Nông | 74.300 | tăng |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa tăng khá mạnh.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 2,1% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Chỉ số đô la Mỹ (DXY) và tỷ giá USD/VND gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá thấp hơn ở 1 năm, cao hơn ở 1 năm, gần như không đổi ở 3 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 70.400 – 80.300.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 73.304, giá thật 73.600 — lệch 296đ, cũng là lần lệch nhiều nhất.\n- **Tính chung:** 25 lần dự đoán gần nhất lệch giá thật trung bình 377đ/⁠kg; đoán đúng chiều 9 trong 10 lần; chỉ đoán giá đứng yên thì lệch 772đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 24 trong 25 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
         "ad_before": 1
       },
       "the": {
@@ -736,15 +736,15 @@
               "khac": "Dự đoán ngày mai (23/12)"
             },
             "chieu": {
-              "chu": "▼ Có thể giảm",
-              "mau": "giam"
+              "chu": "▲ Nhiều khả năng tăng",
+              "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.700 đ/⁠kg",
-              "mau": "giam"
+              "chu": "Giá dự đoán: khoảng 74.300 đ/⁠kg",
+              "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 74.100 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.600 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -759,15 +759,15 @@
               "khac": "Dự đoán ngày mai (24/12)"
             },
             "chieu": {
-              "chu": "— Có thể đi ngang",
-              "mau": "bang"
+              "chu": "▲ Nhiều khả năng tăng",
+              "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.800 đ/⁠kg",
-              "mau": "bang"
+              "chu": "Giá dự đoán: khoảng 74.700 đ/⁠kg",
+              "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 74.100 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.600 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -782,15 +782,15 @@
               "khac": "Dự đoán ngày mai (25/12)"
             },
             "chieu": {
-              "chu": "▲ Có thể tăng",
+              "chu": "▲ Nhiều khả năng tăng",
               "mau": "tang"
             },
             "gia": {
-              "chu": "Giá dự đoán: khoảng 73.900 đ/⁠kg",
+              "chu": "Giá dự đoán: khoảng 75.000 đ/⁠kg",
               "mau": "tang"
             },
             "nhung_ngay_toi": {
-              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 74.100 đ/⁠kg",
+              "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.600 đ/⁠kg",
               "mau": "tang"
             },
             "tieu_de_tinh": {
@@ -800,36 +800,36 @@
           }
         ],
         "gia_in": {
-          "2026-12-23": 73700,
-          "2026-12-24": 73800,
-          "2026-12-25": 73900,
-          "2026-12-26": 74000,
-          "2026-12-27": 74000,
-          "2026-12-28": 74100,
-          "2026-12-29": 74100
+          "2026-12-23": 74300,
+          "2026-12-24": 74700,
+          "2026-12-25": 75000,
+          "2026-12-26": 75200,
+          "2026-12-27": 75300,
+          "2026-12-28": 75500,
+          "2026-12-29": 75600
         },
         "doc_cham": {
-          "2026-12-23": "Dự đoán ngày 23/12: khoảng 73.700 đ/⁠kg",
-          "2026-12-24": "Dự đoán ngày 24/12: khoảng 73.800 đ/⁠kg",
-          "2026-12-25": "Dự đoán ngày 25/12: khoảng 73.900 đ/⁠kg",
-          "2026-12-26": "Dự đoán ngày 26/12: khoảng 74.000 đ/⁠kg",
-          "2026-12-27": "Dự đoán ngày 27/12: khoảng 74.000 đ/⁠kg",
-          "2026-12-28": "Dự đoán ngày 28/12: khoảng 74.100 đ/⁠kg",
-          "2026-12-29": "Dự đoán ngày 29/12: khoảng 74.100 đ/⁠kg"
+          "2026-12-23": "Dự đoán ngày 23/12: khoảng 74.300 đ/⁠kg",
+          "2026-12-24": "Dự đoán ngày 24/12: khoảng 74.700 đ/⁠kg",
+          "2026-12-25": "Dự đoán ngày 25/12: khoảng 75.000 đ/⁠kg",
+          "2026-12-26": "Dự đoán ngày 26/12: khoảng 75.200 đ/⁠kg",
+          "2026-12-27": "Dự đoán ngày 27/12: khoảng 75.300 đ/⁠kg",
+          "2026-12-28": "Dự đoán ngày 28/12: khoảng 75.500 đ/⁠kg",
+          "2026-12-29": "Dự đoán ngày 29/12: khoảng 75.600 đ/⁠kg"
         },
         "so_voi": {
           "ngay_moc": "2026-12-22",
           "cung_ngay": "so với giá hôm nay",
           "khac_ngay": "so với giá gần nhất"
         },
-        "sai_so": "20 lần dự đoán gần nhất lệch giá thật trung bình 577đ",
+        "sai_so": "25 lần dự đoán gần nhất lệch giá thật trung bình 410đ",
         "dung_chieu": null,
         "bien_dong": null
       }
     }
   },
   "market_evidence": {
-    "observed_at": "2026-12-22T19:30:42+07:00",
+    "observed_at": "2026-12-23T06:15:16+07:00",
     "ready_for_multifactor": false,
     "external_adjustment_active": false,
     "groups": {
@@ -935,14 +935,14 @@
     ]
   },
   "sai_so_theo_ban": {
-    "loai": "dau_phien",
-    "dung": "dau_phien"
+    "loai": "sau_phien",
+    "dung": "sau_phien"
   },
   "reason": {
     "title": "Phân tích",
     "subtitle": "Chung 4 tỉnh · dự đoán ngày 23/12",
     "target_date": "2026-12-23",
-    "markdown": "## Dự đoán\n\n**Ngày mai: có thể giảm.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 73.500 đ/⁠kg**, giảm khoảng 100đ. Có thể trong khoảng 72.000 – 74.900.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 73.900 đ/⁠kg, cao hơn giá gần nhất khoảng 300đ.\n\nTính lúc 19:30 ngày 22/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 73.400 | giảm |\n| Lâm Đồng | 72.700 | giảm |\n| Gia Lai | 73.400 | giảm |\n| Đắk Nông | 73.700 | giảm |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa giảm nhẹ.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 1,8% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Tỷ giá USD/VND tăng 0,3% (cùng một giá thế giới đổi ra nhiều tiền đồng hơn).\n- Chỉ số đô la Mỹ (DXY) gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá cao hơn ở 1 năm, gần như không đổi ở 4 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n### Tâm lý thị trường\n\nDù vậy, các nhận định trên báo hôm nay thiên về khả năng giá tăng nhẹ.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 69.000 – 78.800.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất của bản dự đoán tầm giờ này (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 72.776, giá thật 73.600 — lệch 824đ; lệch nhiều nhất (ngày 17/12) hệ thống dự đoán 69.945, giá thật 70.900 — lệch 955đ.\n- **Tính chung các bản dự đoán tầm giờ này:** 20 lần dự đoán gần nhất lệch giá thật trung bình 543đ/⁠kg; chỉ đoán giá đứng yên thì lệch 815đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 19 trong 20 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
+    "markdown": "## Dự đoán\n\n**Hôm nay: nhiều khả năng tăng.** Giá trung bình 4 tỉnh ngày 23/12: **khoảng 74.100 đ/⁠kg**, tăng khoảng 500đ. Có thể trong khoảng 72.600 – 75.600.\n\n**Những ngày tới: nghiêng tăng.** Tới ngày 29/12 khoảng 75.300 đ/⁠kg, cao hơn giá gần nhất khoảng 1.700đ.\n\nTính lúc 06:15 ngày 23/12.\n\nTừng tỉnh (đ/⁠kg):\n\n| Tỉnh | Dự đoán 23/12 | Thay đổi |\n|---|---:|---|\n| Đắk Lắk | 74.000 | tăng |\n| Lâm Đồng | 73.300 | tăng |\n| Gia Lai | 74.000 | tăng |\n| Đắk Nông | 74.300 | tăng |\n\n## Nhận định\n\n### Giá trong nước\n\nĐợt tăng từ 12/12 đến 22/12: giá từ 69.800 lên **73.600 đ/⁠kg**, tăng **3.800đ (5,4%)** sau 8 phiên.\n\nTrong 30 ngày có giá gần nhất, giá cao nhất là 77.100đ/⁠kg ngày 18/11 và thấp nhất là 69.800đ/⁠kg ngày 26/11.\n\n### Giá thế giới\n\nỞ thị trường quốc tế, giá cà phê vừa tăng khá mạnh.\n\n### Tỷ giá và vĩ mô\n\nBiến động trong một tuần:\n\n- Đồng real Brazil lên giá 2,1% so với đô la Mỹ (nông dân Brazil ít muốn bán ra hơn, thường đỡ giá cà phê thế giới).\n- Chỉ số đô la Mỹ (DXY) và tỷ giá USD/VND gần như đứng yên.\n\n### Thời vụ\n\nTây Nguyên đang thu hoạch rộ, nguồn hàng dồi dào nhất trong năm.\n\nCùng thời điểm này, số liệu 5 năm có số liệu trong 2020–2025 cho thấy một tuần sau giá thấp hơn ở 1 năm, cao hơn ở 1 năm, gần như không đổi ở 3 năm.\n\n### Chu kỳ giá\n\n| Năm | Biến động |\n|---|---|\n| 2021 | Tăng 26% |\n| 2022 | Đi ngang |\n| 2023 | Tăng 67% |\n| 2024 | Tăng 81% |\n| 2025 | Giảm 23% |\n\nTừ đầu năm nay giá giảm tiếp 23%, tức xu hướng giảm bắt đầu từ năm 2025 vẫn đang tiếp diễn.\n\n### Phân tích kỹ thuật\n\nGiá trung bình 4 tỉnh đến ngày 22/12.\n\n- **RSI 14 phiên** ở mức **50,6/100** (trong vùng 30–70), tăng 19,4 điểm so với 31,2 cách đây 5 phiên.\n- **MA20** (trung bình 20 phiên) dốc lên qua 5 phiên, giá cao hơn đường trung bình 2,1%.\n\nVị trí giá và hướng MA20 cùng xác nhận xu hướng tăng hiện tại.\n\n## Những ngày tới\n\n- Đến ngày 29/12, khoảng giá có thể là 70.400 – 80.300.\n- Trong 20 ngày có giá gần nhất, giá đã tăng 800đ.\n- Dự đoán cho ngày 24/12 – 29/12 thường lệch 900 – 2.700đ; chỉ đoán giá đứng yên thì lệch 1.000 – 2.200đ: dự đoán KHÔNG hơn cách đoán đó.\n\n## Điều cần lưu ý\n\n- Tin mới về thời tiết, nguồn cung hoặc chính sách có thể làm giá đổi hướng.\n- Giá thế giới cũng có thể diễn biến khác nhận định hiện tại.\n- Giá tại đại lý có thể khác giá niêm yết được ghi nhận.\n\n## Đối soát\n\n- **5 lần gần nhất (giá trung bình 4 tỉnh):** gần nhất (ngày 22/12) hệ thống dự đoán 73.304, giá thật 73.600 — lệch 296đ, cũng là lần lệch nhiều nhất.\n- **Tính chung:** 25 lần dự đoán gần nhất lệch giá thật trung bình 377đ/⁠kg; đoán đúng chiều 9 trong 10 lần; chỉ đoán giá đứng yên thì lệch 772đ — dự đoán lệch ít hơn. Giá thật nằm trong khoảng hệ thống đưa ra 24 trong 25 lần.\n\nHệ thống chấm lại mọi dự đoán bằng giá thật ngay khi giá về và ghi kết quả ở đây, kể cả khi sai.\n\n**Dự đoán tham khảo — không phải khuyến nghị mua bán.**",
     "ad_before": 1
   },
   "the": {
@@ -955,15 +955,15 @@
           "khac": "Dự đoán ngày mai (23/12)"
         },
         "chieu": {
-          "chu": "▼ Có thể giảm",
-          "mau": "giam"
+          "chu": "▲ Nhiều khả năng tăng",
+          "mau": "tang"
         },
         "gia": {
-          "chu": "Giá dự đoán: khoảng 73.500 đ/⁠kg",
-          "mau": "giam"
+          "chu": "Giá dự đoán: khoảng 74.100 đ/⁠kg",
+          "mau": "tang"
         },
         "nhung_ngay_toi": {
-          "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.900 đ/⁠kg",
+          "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.300 đ/⁠kg",
           "mau": "tang"
         },
         "tieu_de_tinh": {
@@ -978,15 +978,15 @@
           "khac": "Dự đoán ngày mai (24/12)"
         },
         "chieu": {
-          "chu": "— Có thể đi ngang",
-          "mau": "bang"
+          "chu": "▲ Nhiều khả năng tăng",
+          "mau": "tang"
         },
         "gia": {
-          "chu": "Giá dự đoán: khoảng 73.600 đ/⁠kg",
-          "mau": "bang"
+          "chu": "Giá dự đoán: khoảng 74.500 đ/⁠kg",
+          "mau": "tang"
         },
         "nhung_ngay_toi": {
-          "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.900 đ/⁠kg",
+          "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.300 đ/⁠kg",
           "mau": "tang"
         },
         "tieu_de_tinh": {
@@ -1001,15 +1001,15 @@
           "khac": "Dự đoán ngày mai (25/12)"
         },
         "chieu": {
-          "chu": "▲ Có thể tăng",
+          "chu": "▲ Nhiều khả năng tăng",
           "mau": "tang"
         },
         "gia": {
-          "chu": "Giá dự đoán: khoảng 73.700 đ/⁠kg",
+          "chu": "Giá dự đoán: khoảng 74.700 đ/⁠kg",
           "mau": "tang"
         },
         "nhung_ngay_toi": {
-          "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 73.900 đ/⁠kg",
+          "chu": "▲ Những ngày tới: nghiêng tăng, tới 29/12 khoảng 75.300 đ/⁠kg",
           "mau": "tang"
         },
         "tieu_de_tinh": {
@@ -1019,34 +1019,34 @@
       }
     ],
     "gia_in": {
-      "2026-12-23": 73500,
-      "2026-12-24": 73600,
-      "2026-12-25": 73700,
-      "2026-12-26": 73700,
-      "2026-12-27": 73800,
-      "2026-12-28": 73900,
-      "2026-12-29": 73900
+      "2026-12-23": 74100,
+      "2026-12-24": 74500,
+      "2026-12-25": 74700,
+      "2026-12-26": 75000,
+      "2026-12-27": 75100,
+      "2026-12-28": 75200,
+      "2026-12-29": 75300
     },
     "doc_cham": {
-      "2026-12-23": "Dự đoán ngày 23/12: khoảng 73.500 đ/⁠kg",
-      "2026-12-24": "Dự đoán ngày 24/12: khoảng 73.600 đ/⁠kg",
-      "2026-12-25": "Dự đoán ngày 25/12: khoảng 73.700 đ/⁠kg",
-      "2026-12-26": "Dự đoán ngày 26/12: khoảng 73.700 đ/⁠kg",
-      "2026-12-27": "Dự đoán ngày 27/12: khoảng 73.800 đ/⁠kg",
-      "2026-12-28": "Dự đoán ngày 28/12: khoảng 73.900 đ/⁠kg",
-      "2026-12-29": "Dự đoán ngày 29/12: khoảng 73.900 đ/⁠kg"
+      "2026-12-23": "Dự đoán ngày 23/12: khoảng 74.100 đ/⁠kg",
+      "2026-12-24": "Dự đoán ngày 24/12: khoảng 74.500 đ/⁠kg",
+      "2026-12-25": "Dự đoán ngày 25/12: khoảng 74.700 đ/⁠kg",
+      "2026-12-26": "Dự đoán ngày 26/12: khoảng 75.000 đ/⁠kg",
+      "2026-12-27": "Dự đoán ngày 27/12: khoảng 75.100 đ/⁠kg",
+      "2026-12-28": "Dự đoán ngày 28/12: khoảng 75.200 đ/⁠kg",
+      "2026-12-29": "Dự đoán ngày 29/12: khoảng 75.300 đ/⁠kg"
     },
     "so_voi": {
       "ngay_moc": "2026-12-22",
       "cung_ngay": "so với giá hôm nay",
       "khac_ngay": "so với giá gần nhất"
     },
-    "sai_so": "20 lần dự đoán gần nhất lệch giá thật trung bình 543đ",
+    "sai_so": "25 lần dự đoán gần nhất lệch giá thật trung bình 377đ",
     "dung_chieu": null,
     "bien_dong": null,
     "tin_hieu_san": {
-      "chu": "▼ Giá London giảm 0,3% so với phiên trước.",
-      "mau": "giam"
+      "chu": "▲ Giá London tăng 1,0% so với phiên trước.",
+      "mau": "tang"
     }
   }
 }
