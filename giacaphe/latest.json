@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T10:43:12+07:00",
+  "updated_at": "2026-12-24T22:06:41+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -612,28 +612,10 @@
       {
         "ten": "Robusta",
         "phu": "London · USD/⁠tấn\nPhiên Thứ 5, 24/12",
-        "mo_lai": {
-          "san": "robusta",
-          "luc": "2026-12-29T16:00:00+07:00"
-        },
         "gia": "2.889",
         "doi": {
           "chu": "▲ 1,1%",
           "mau": "tang"
-        },
-        "doi_ngay": {
-          "2026-12-24": {
-            "chu": "▲ 1,1%",
-            "mau": "tang"
-          },
-          "2026-12-25": {
-            "chu": "▲ 1,1%",
-            "mau": "tang"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "exchange": "robusta",
@@ -649,6 +631,10 @@
           "gia": 2889,
           "tham_chieu": 2857,
           "mo_cua": 2852
+        },
+        "mo_lai": {
+          "san": "robusta",
+          "luc": "2026-12-29T16:00:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -803,6 +789,20 @@
               "tu": "2027-01-08T00:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-24": {
+            "chu": "▲ 1,1%",
+            "mau": "tang"
+          },
+          "2026-12-25": {
+            "chu": "▲ 1,1%",
+            "mau": "tang"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -812,20 +812,6 @@
         "doi": {
           "chu": "▼ 0,61%",
           "mau": "giam"
-        },
-        "doi_ngay": {
-          "2026-12-24": {
-            "chu": "▼ 0,61%",
-            "mau": "giam"
-          },
-          "2026-12-25": {
-            "chu": "▼ 0,61%",
-            "mau": "giam"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "exchange": "arabica",
@@ -860,13 +846,13 @@
               "tu": "2026-12-24T16:15:00+07:00",
               "mo": true,
               "chu": {
-                "2026-12-25": "Đang mở cửa · đóng 01:30 hôm nay",
-                "2026-12-24": "Đang mở cửa · đóng 01:30 ngày mai",
-                "khac": "Đang mở cửa · đóng 01:30 Thứ 6, 25/12"
+                "2026-12-25": "Đang mở cửa · đóng 01:05 hôm nay",
+                "2026-12-24": "Đang mở cửa · đóng 01:05 ngày mai",
+                "khac": "Đang mở cửa · đóng 01:05 Thứ 6, 25/12"
               }
             },
             {
-              "tu": "2026-12-25T01:30:00+07:00",
+              "tu": "2026-12-25T01:05:00+07:00",
               "mo": false,
               "chu": {
                 "2026-12-28": "Đang đóng cửa · mở lại 16:15 hôm nay",
@@ -995,6 +981,20 @@
               "tu": "2027-01-07T01:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-24": {
+            "chu": "▼ 0,61%",
+            "mau": "giam"
+          },
+          "2026-12-25": {
+            "chu": "▼ 0,61%",
+            "mau": "giam"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -1013,6 +1013,20 @@
         "bieu_do_ty_gia": true
       }
     ],
+    "san_mo_lai": "Sàn London mở lại 16:00 Thứ 3",
+    "bieu_do_the_gioi": {
+      "diem": {
+        "robusta": {
+          "ngay": "2026-12-24",
+          "gia": 2889
+        },
+        "arabica": {
+          "ngay": "2026-12-24",
+          "gia": 6474
+        }
+      },
+      "moi_nhat": "2.889 USD/tấn · Thứ Năm, 24/12/2026 · 22:06"
+    },
     "ky_han": {
       "san": [
         {
@@ -1272,13 +1286,13 @@
                 "tu": "2026-12-24T16:15:00+07:00",
                 "mo": true,
                 "chu": {
-                  "2026-12-25": "Đang mở cửa · đóng 01:30 hôm nay",
-                  "2026-12-24": "Đang mở cửa · đóng 01:30 ngày mai",
-                  "khac": "Đang mở cửa · đóng 01:30 Thứ 6, 25/12"
+                  "2026-12-25": "Đang mở cửa · đóng 01:05 hôm nay",
+                  "2026-12-24": "Đang mở cửa · đóng 01:05 ngày mai",
+                  "khac": "Đang mở cửa · đóng 01:05 Thứ 6, 25/12"
                 }
               },
               {
-                "tu": "2026-12-25T01:30:00+07:00",
+                "tu": "2026-12-25T01:05:00+07:00",
                 "mo": false,
                 "chu": {
                   "2026-12-28": "Đang đóng cửa · mở lại 16:15 hôm nay",
@@ -1526,7 +1540,7 @@
             }
           },
           {
-            "tu": "2026-12-25T01:30:00+07:00",
+            "tu": "2026-12-25T01:05:00+07:00",
             "mo": false,
             "chu": {
               "khac": "Đang đóng cửa"
@@ -1740,10 +1754,6 @@
       "price_tray_hours": 24,
       "alert_windows": [
         {
-          "alert_from": "2026-12-24T05:45:00+07:00",
-          "alert_until": "2026-12-24T22:00:00+07:00"
-        },
-        {
           "alert_from": "2026-12-25T05:45:00+07:00",
           "alert_until": "2026-12-25T22:00:00+07:00"
         },
@@ -1766,22 +1776,12 @@
         {
           "alert_from": "2026-12-30T05:45:00+07:00",
           "alert_until": "2026-12-30T22:00:00+07:00"
+        },
+        {
+          "alert_from": "2026-12-31T05:45:00+07:00",
+          "alert_until": "2026-12-31T22:00:00+07:00"
         }
       ]
-    },
-    "bieu_do_the_gioi": {
-      "diem": {
-        "robusta": {
-          "ngay": "2026-12-24",
-          "gia": 2889
-        },
-        "arabica": {
-          "ngay": "2026-12-24",
-          "gia": 6474
-        }
-      },
-      "moi_nhat": "2.889 USD/tấn · Thứ Năm, 24/12/2026 · 22:06"
-    },
-    "san_mo_lai": "Sàn London mở lại 16:00 Thứ 3"
+    }
   }
 }
