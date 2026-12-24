@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T07:55:13+07:00",
+  "updated_at": "2026-12-24T08:00:11+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -10,10 +10,10 @@
     "highest": 73800,
     "regions": [
       {
-        "id": "gialai",
-        "name": "Gia Lai",
-        "price": 73500,
-        "change": -300
+        "id": "daknong",
+        "name": "Đắk Nông",
+        "price": 73800,
+        "change": -200
       },
       {
         "id": "daklak",
@@ -28,10 +28,10 @@
         "change": -500
       },
       {
-        "id": "daknong",
-        "name": "Đắk Nông",
-        "price": 73800,
-        "change": -200
+        "id": "gialai",
+        "name": "Gia Lai",
+        "price": 73500,
+        "change": -300
       }
     ]
   },
@@ -41,6 +41,9 @@
     "https://giacaphe-pixel5.tail8cc2f2.ts.net/",
     "https://lamhoangx.github.io/giacaphe/"
   ],
+  "fx": {
+    "usd_vnd": 25820
+  },
   "hien_thi": {
     "schema": 1,
     "ngay": "2026-12-24",
@@ -129,25 +132,25 @@
           }
         }
       },
-      "gialai": {
-        "ten": "Gia Lai",
-        "don_vi": "đồng/kg · Gia Lai",
+      "daknong": {
+        "ten": "Đắk Nông",
+        "don_vi": "đồng/kg · Đắk Nông",
         "doi": {
-          "chu": "▼ Giảm 300đ",
+          "chu": "▼ Giảm 200đ",
           "mau": "giam"
         },
         "doi_gon": {
-          "chu": "▼ 300đ",
+          "chu": "▼ 200đ",
           "mau": "giam"
         },
         "vi_the": {
           "tu_ngay": "2026-11-25",
           "den_ngay": "2026-12-24",
-          "cao": 73900,
-          "thap": 69700,
+          "cao": 74000,
+          "thap": 70000,
           "tieu_de": "Trong 26 ngày có giá gần đây",
-          "dong_cao": "Cao nhất 73.900 đ/⁠kg (ngày 03/12)",
-          "dong_thap": "Thấp nhất 69.700 đ/⁠kg (ngày 12/12)",
+          "dong_cao": "Cao nhất 74.000 đ/⁠kg (ngày 23/12)",
+          "dong_thap": "Thấp nhất 70.000 đ/⁠kg (ngày 16/12)",
           "nhan_cham": {
             "2026-12-24": "Hôm nay",
             "khac": "Ngày 24/12"
@@ -158,58 +161,58 @@
           }
         },
         "cung_ky": {
-          "tieu_de": "Cùng kỳ các năm trước · Gia Lai",
+          "tieu_de": "Cùng kỳ các năm trước · Đắk Nông",
           "nam": [
             {
               "nam": "Năm 2025",
-              "gia": "khoảng 94.700 đ/⁠kg"
+              "gia": "khoảng 95.200 đ/⁠kg"
             },
             {
               "nam": "Năm 2023",
-              "gia": "khoảng 67.700 đ/⁠kg"
+              "gia": "khoảng 68.000 đ/⁠kg"
             }
           ],
           "so_sanh": {
-            "chu": "▼ Giá ngày 24/12 thấp hơn cùng kỳ 2025 khoảng 21.200đ/kg (22%)",
+            "chu": "▼ Giá ngày 24/12 thấp hơn cùng kỳ 2025 khoảng 21.400đ/kg (22%)",
             "mau": "giam"
           },
           "ghi_chu": "Giá mỗi năm tính từ các ngày quanh ngày 24/12 (trước và sau 3 ngày), làm tròn 100đ. Nguồn: Bộ Nông nghiệp và Môi trường."
         },
         "chia_se": {
-          "2026-12-24": "Giá cà phê Gia Lai ngày 24/12/2026\n73.500 đ/kg\n▼ Giảm 300đ",
-          "khac": "Giá cà phê Gia Lai ngày 24/12/2026\n73.500 đ/kg\n▼ Giảm 300đ"
+          "2026-12-24": "Giá cà phê Đắk Nông ngày 24/12/2026\n73.800 đ/kg\n▼ Giảm 200đ",
+          "khac": "Giá cà phê Đắk Nông ngày 24/12/2026\n73.800 đ/kg\n▼ Giảm 200đ"
         },
         "widget": {
           "vung": {
-            "2026-12-24": "Gia Lai · giá ngày 24/12",
-            "khac": "Gia Lai · giá ngày 24/12, chưa cập nhật hôm nay"
+            "2026-12-24": "Đắk Nông · giá ngày 24/12",
+            "khac": "Đắk Nông · giá ngày 24/12, chưa cập nhật hôm nay"
           },
-          "gia": "73.500 đ/kg",
+          "gia": "73.800 đ/kg",
           "doi": {
-            "chu": "▼ Giảm 300đ",
+            "chu": "▼ Giảm 200đ",
             "mau": "giam"
           }
         },
         "thong_bao": {
           "gia": {
-            "tieu_de": "Giá cà phê Gia Lai hôm nay",
-            "noi_dung": "73.500 đ/kg, giảm 300đ",
-            "gia": "73.500 đ/kg",
+            "tieu_de": "Giá cà phê Đắk Nông hôm nay",
+            "noi_dung": "73.800 đ/kg, giảm 200đ",
+            "gia": "73.800 đ/kg",
             "doi": {
-              "chu": "▼ Giảm 300đ",
+              "chu": "▼ Giảm 200đ",
               "mau": "giam"
             }
           },
           "doi_trong_ngay": {
-            "tieu_de": "Giá cà phê Gia Lai vừa thay đổi",
-            "so_hom_qua": "giảm 300đ so với hôm qua"
+            "tieu_de": "Giá cà phê Đắk Nông vừa thay đổi",
+            "so_hom_qua": "giảm 200đ so với hôm qua"
           },
           "tong_ket_tuan": {
             "ngay": "2026-12-27",
             "show_from": "2026-12-27T06:50:00+07:00",
             "tray_until": "2026-12-28T06:50:00+07:00",
-            "tieu_de": "Giá cà phê Gia Lai tuần qua",
-            "noi_dung": "Cả tuần tăng 2.700đ.\n• Cao nhất 73.800 đ/kg ngày 23/12\n• Thấp nhất 70.800 đ/kg ngày 17/12"
+            "tieu_de": "Giá cà phê Đắk Nông tuần qua",
+            "noi_dung": "Cả tuần tăng 2.800đ.\n• Cao nhất 74.000 đ/kg ngày 23/12\n• Thấp nhất 71.000 đ/kg ngày 17/12"
           }
         }
       },
@@ -381,25 +384,25 @@
           }
         }
       },
-      "daknong": {
-        "ten": "Đắk Nông",
-        "don_vi": "đồng/kg · Đắk Nông",
+      "gialai": {
+        "ten": "Gia Lai",
+        "don_vi": "đồng/kg · Gia Lai",
         "doi": {
-          "chu": "▼ Giảm 200đ",
+          "chu": "▼ Giảm 300đ",
           "mau": "giam"
         },
         "doi_gon": {
-          "chu": "▼ 200đ",
+          "chu": "▼ 300đ",
           "mau": "giam"
         },
         "vi_the": {
           "tu_ngay": "2026-11-25",
           "den_ngay": "2026-12-24",
-          "cao": 74000,
-          "thap": 70000,
+          "cao": 73900,
+          "thap": 69700,
           "tieu_de": "Trong 26 ngày có giá gần đây",
-          "dong_cao": "Cao nhất 74.000 đ/⁠kg (ngày 23/12)",
-          "dong_thap": "Thấp nhất 70.000 đ/⁠kg (ngày 16/12)",
+          "dong_cao": "Cao nhất 73.900 đ/⁠kg (ngày 03/12)",
+          "dong_thap": "Thấp nhất 69.700 đ/⁠kg (ngày 12/12)",
           "nhan_cham": {
             "2026-12-24": "Hôm nay",
             "khac": "Ngày 24/12"
@@ -410,63 +413,72 @@
           }
         },
         "cung_ky": {
-          "tieu_de": "Cùng kỳ các năm trước · Đắk Nông",
+          "tieu_de": "Cùng kỳ các năm trước · Gia Lai",
           "nam": [
             {
               "nam": "Năm 2025",
-              "gia": "khoảng 95.200 đ/⁠kg"
+              "gia": "khoảng 94.700 đ/⁠kg"
             },
             {
               "nam": "Năm 2023",
-              "gia": "khoảng 68.000 đ/⁠kg"
+              "gia": "khoảng 67.700 đ/⁠kg"
             }
           ],
           "so_sanh": {
-            "chu": "▼ Giá ngày 24/12 thấp hơn cùng kỳ 2025 khoảng 21.400đ/kg (22%)",
+            "chu": "▼ Giá ngày 24/12 thấp hơn cùng kỳ 2025 khoảng 21.200đ/kg (22%)",
             "mau": "giam"
           },
           "ghi_chu": "Giá mỗi năm tính từ các ngày quanh ngày 24/12 (trước và sau 3 ngày), làm tròn 100đ. Nguồn: Bộ Nông nghiệp và Môi trường."
         },
         "chia_se": {
-          "2026-12-24": "Giá cà phê Đắk Nông ngày 24/12/2026\n73.800 đ/kg\n▼ Giảm 200đ",
-          "khac": "Giá cà phê Đắk Nông ngày 24/12/2026\n73.800 đ/kg\n▼ Giảm 200đ"
+          "2026-12-24": "Giá cà phê Gia Lai ngày 24/12/2026\n73.500 đ/kg\n▼ Giảm 300đ",
+          "khac": "Giá cà phê Gia Lai ngày 24/12/2026\n73.500 đ/kg\n▼ Giảm 300đ"
         },
         "widget": {
           "vung": {
-            "2026-12-24": "Đắk Nông · giá ngày 24/12",
-            "khac": "Đắk Nông · giá ngày 24/12, chưa cập nhật hôm nay"
+            "2026-12-24": "Gia Lai · giá ngày 24/12",
+            "khac": "Gia Lai · giá ngày 24/12, chưa cập nhật hôm nay"
           },
-          "gia": "73.800 đ/kg",
+          "gia": "73.500 đ/kg",
           "doi": {
-            "chu": "▼ Giảm 200đ",
+            "chu": "▼ Giảm 300đ",
             "mau": "giam"
           }
         },
         "thong_bao": {
           "gia": {
-            "tieu_de": "Giá cà phê Đắk Nông hôm nay",
-            "noi_dung": "73.800 đ/kg, giảm 200đ",
-            "gia": "73.800 đ/kg",
+            "tieu_de": "Giá cà phê Gia Lai hôm nay",
+            "noi_dung": "73.500 đ/kg, giảm 300đ",
+            "gia": "73.500 đ/kg",
             "doi": {
-              "chu": "▼ Giảm 200đ",
+              "chu": "▼ Giảm 300đ",
               "mau": "giam"
             }
           },
           "doi_trong_ngay": {
-            "tieu_de": "Giá cà phê Đắk Nông vừa thay đổi",
-            "so_hom_qua": "giảm 200đ so với hôm qua"
+            "tieu_de": "Giá cà phê Gia Lai vừa thay đổi",
+            "so_hom_qua": "giảm 300đ so với hôm qua"
           },
           "tong_ket_tuan": {
             "ngay": "2026-12-27",
             "show_from": "2026-12-27T06:50:00+07:00",
             "tray_until": "2026-12-28T06:50:00+07:00",
-            "tieu_de": "Giá cà phê Đắk Nông tuần qua",
-            "noi_dung": "Cả tuần tăng 2.800đ.\n• Cao nhất 74.000 đ/kg ngày 23/12\n• Thấp nhất 71.000 đ/kg ngày 17/12"
+            "tieu_de": "Giá cà phê Gia Lai tuần qua",
+            "noi_dung": "Cả tuần tăng 2.700đ.\n• Cao nhất 73.800 đ/kg ngày 23/12\n• Thấp nhất 70.800 đ/kg ngày 17/12"
           }
         }
       }
     },
-    "thi_truong": [],
+    "thi_truong": [
+      {
+        "ten": "Tỷ giá USD",
+        "phu": "đồng/USD",
+        "gia": "25.820",
+        "doi": null,
+        "bieu_do_the_gioi": false,
+        "bieu_do_ty_gia": true
+      }
+    ],
     "tieu_de_tab": {
       "trong_nuoc": {
         "khac": "Trung bình 73.600 đ/⁠kg"
