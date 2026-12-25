@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T10:18:11+07:00",
+  "updated_at": "2026-12-26T05:40:13+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -1031,6 +1031,19 @@
       }
     ],
     "san_mo_lai": "Sàn New York mở lại 20:00 Thứ 2\nSàn London mở lại 16:00 Thứ 3",
+    "bieu_do_the_gioi": {
+      "diem": {
+        "robusta": {
+          "ngay": "2026-12-25",
+          "gia": 2889
+        },
+        "arabica": {
+          "ngay": "2026-12-25",
+          "gia": 6463
+        }
+      },
+      "moi_nhat": "2.889 USD/tấn · Thứ Sáu, 25/12/2026 · 19:33"
+    },
     "ky_han": {
       "san": [
         {
@@ -1756,10 +1769,6 @@
       "price_tray_hours": 24,
       "alert_windows": [
         {
-          "alert_from": "2026-12-25T05:45:00+07:00",
-          "alert_until": "2026-12-25T22:00:00+07:00"
-        },
-        {
           "alert_from": "2026-12-26T05:45:00+07:00",
           "alert_until": "2026-12-26T22:00:00+07:00"
         },
@@ -1782,21 +1791,12 @@
         {
           "alert_from": "2026-12-31T05:45:00+07:00",
           "alert_until": "2026-12-31T22:00:00+07:00"
+        },
+        {
+          "alert_from": "2027-01-01T05:45:00+07:00",
+          "alert_until": "2027-01-01T22:00:00+07:00"
         }
       ]
-    },
-    "bieu_do_the_gioi": {
-      "diem": {
-        "robusta": {
-          "ngay": "2026-12-25",
-          "gia": 2889
-        },
-        "arabica": {
-          "ngay": "2026-12-25",
-          "gia": 6463
-        }
-      },
-      "moi_nhat": "2.889 USD/tấn · Thứ Sáu, 25/12/2026 · 19:33"
     }
   }
 }
