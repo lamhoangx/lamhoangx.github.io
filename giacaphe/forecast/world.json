@@ -1,31 +1,13 @@
 {
   "model": "robusta-technical-v3",
-  "generated_at": "2026-12-28T06:15:22+07:00",
+  "generated_at": "2026-12-28T15:03:29+07:00",
   "horizon_days": 7,
-  "trained_days": 112,
+  "trained_days": 113,
   "anchor": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "price": 2889
   },
   "predictions": [
-    {
-      "date": "2026-12-26",
-      "price": 2889,
-      "low": 2865,
-      "high": 2913
-    },
-    {
-      "date": "2026-12-27",
-      "price": 2889,
-      "low": 2865,
-      "high": 2913
-    },
-    {
-      "date": "2026-12-28",
-      "price": 2889,
-      "low": 2865,
-      "high": 2913
-    },
     {
       "date": "2026-12-29",
       "price": 2891,
@@ -35,72 +17,90 @@
     {
       "date": "2026-12-30",
       "price": 2893,
-      "low": 2770,
-      "high": 3016
+      "low": 2771,
+      "high": 3015
     },
     {
       "date": "2026-12-31",
       "price": 2894,
-      "low": 2743,
-      "high": 3044
+      "low": 2744,
+      "high": 3043
     },
     {
       "date": "2027-01-01",
       "price": 2894,
-      "low": 2720,
-      "high": 3068
+      "low": 2721,
+      "high": 3067
+    },
+    {
+      "date": "2027-01-02",
+      "price": 2893,
+      "low": 2700,
+      "high": 3086
+    },
+    {
+      "date": "2027-01-03",
+      "price": 2893,
+      "low": 2700,
+      "high": 3086
+    },
+    {
+      "date": "2027-01-04",
+      "price": 2893,
+      "low": 2700,
+      "high": 3086
     }
   ],
   "accuracy_30d": {
-    "samples": 21,
-    "mae": 43,
-    "direction_hit_rate": 0.571
+    "samples": 22,
+    "mae": 42,
+    "direction_hit_rate": 0.545
   },
   "pre_session": {
-    "anchor_date": "2026-12-25",
+    "anchor_date": "2026-12-28",
     "anchor_price": 2889,
     "predictions": [
       {
-        "date": "2026-12-26",
-        "price": 2897,
-        "low": 2811,
-        "high": 2984
-      },
-      {
-        "date": "2026-12-27",
-        "price": 2897,
-        "low": 2811,
-        "high": 2984
-      },
-      {
-        "date": "2026-12-28",
-        "price": 2897,
-        "low": 2811,
-        "high": 2984
-      },
-      {
         "date": "2026-12-29",
-        "price": 2893,
-        "low": 2771,
-        "high": 3016
+        "price": 2891,
+        "low": 2805,
+        "high": 2978
       },
       {
         "date": "2026-12-30",
-        "price": 2895,
-        "low": 2744,
-        "high": 3045
+        "price": 2893,
+        "low": 2771,
+        "high": 3015
       },
       {
         "date": "2026-12-31",
-        "price": 2895,
-        "low": 2721,
-        "high": 3068
+        "price": 2894,
+        "low": 2744,
+        "high": 3043
       },
       {
         "date": "2027-01-01",
+        "price": 2894,
+        "low": 2721,
+        "high": 3067
+      },
+      {
+        "date": "2027-01-02",
         "price": 2893,
-        "low": 2699,
-        "high": 3087
+        "low": 2700,
+        "high": 3086
+      },
+      {
+        "date": "2027-01-03",
+        "price": 2893,
+        "low": 2700,
+        "high": 3086
+      },
+      {
+        "date": "2027-01-04",
+        "price": 2893,
+        "low": 2700,
+        "high": 3086
       }
     ]
   },
@@ -116,7 +116,7 @@
     "rsi": 53.04854577508783,
     "close": 2889.0,
     "unit": "USD/tấn",
-    "fetched_at": "2026-12-28T06:15:22+07:00",
+    "fetched_at": "2026-12-28T15:03:29+07:00",
     "open": 2852.0,
     "high": 2901.0,
     "low": 2839.0,
@@ -125,6 +125,6 @@
   "the": {
     "schema": 1,
     "the": [],
-    "sai_so": "21 lần dự đoán Robusta gần nhất lệch giá thật trung bình 43 USD/tấn"
+    "sai_so": "22 lần dự đoán Robusta gần nhất lệch giá thật trung bình 42 USD/tấn"
   }
 }
