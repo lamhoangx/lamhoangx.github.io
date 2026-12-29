@@ -1,6 +1,6 @@
 # Sổ học kinh nghiệm dự đoán giá cà phê
 
-Cập nhật: 29/12/2026 06:15. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
+Cập nhật: 29/12/2026 18:45. Sổ giữ 60 ngày mốc gần nhất; mọi con số đo trên giá THẬT đã về, không con số nào do mô hình ngôn ngữ viết. Sai số tính bằng đ/kg (nội địa) hoặc USD/tấn (thế giới).
 
 Đây là sổ nội bộ để cải thiện mô hình — không phải khuyến nghị mua bán.
 
@@ -116,8 +116,8 @@ Tỷ lệ truyền dẫn thực (giá trong nước chép bao nhiêu phần cú 
 | Lâm Đồng | 29 | 347 đ | 741 đ | 83% | 97% |
 | Gia Lai | 29 | 348 đ | 724 đ | 86% | 97% |
 | Đắk Nông | 29 | 381 đ | 717 đ | 79% | 97% |
-| Robusta London | 30 | 6 USD | 41 USD | 100% | 93% |
-| Arabica New York | 38 | 23 USD | 79 USD | 90% | 95% |
+| Robusta London | 29 | 6 USD | 42 USD | 100% | 93% |
+| Arabica New York | 37 | 24 USD | 78 USD | 89% | 95% |
 
 ## Dự đoán sàn TRƯỚC PHIÊN (lời đầu của hai chuỗi sàn)
 
@@ -125,8 +125,8 @@ Bản dựng lúc bảng sàn vừa sang ngày, phiên tối nay chưa mở: ch�
 
 | Chuỗi | Số mốc | Trước phiên: sai số TB | Đứng yên | Đúng chiều | Lời cuối |
 |---|---|---|---|---|---|
-| Robusta London | 29 | 41 USD | 41 USD | 62% | 6 USD |
-| Arabica New York | 38 | 87 USD | 79 USD | 39% | 23 USD |
+| Robusta London | 28 | 43 USD | 43 USD | 64% | 7 USD |
+| Arabica New York | 37 | 86 USD | 78 USD | 40% | 24 USD |
 
 - Robusta London: → bản trước phiên ngang đoán đứng yên (0 USD, trong ngưỡng 3%). Giữ theo quyết định của user.
 - Arabica New York: → bản trước phiên đang THUA đoán đứng yên (+8 USD, quá ngưỡng 3%): báo user xét bỏ tín hiệu TradingView khỏi bước trước phiên (đổi tên mô hình sàn).
