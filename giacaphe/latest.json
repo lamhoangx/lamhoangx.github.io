@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "updated_at": "2026-12-29T06:16:56+07:00",
+  "updated_at": "2026-12-29T07:55:14+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -47,7 +47,11 @@
     "change": null
   },
   "fx": {
-    "usd_vnd": 25680
+    "usd_vnd": 25680,
+    "latest": {
+      "date": "2026-12-29",
+      "value": 25760
+    }
   },
   "international": {
     "robusta_london": {
@@ -816,28 +820,10 @@
       {
         "ten": "Arabica",
         "phu": "New York · USD/⁠tấn\nPhiên Thứ 2, 28/12",
-        "mo_lai": {
-          "san": "arabica",
-          "luc": "2026-12-29T16:15:00+07:00"
-        },
         "gia": "6.345",
         "doi": {
           "chu": "▼ 1,83%",
           "mau": "giam"
-        },
-        "doi_ngay": {
-          "2026-12-28": {
-            "chu": "▼ 1,83%",
-            "mau": "giam"
-          },
-          "2026-12-29": {
-            "chu": "▼ 1,83%",
-            "mau": "giam"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "exchange": "arabica",
@@ -853,6 +839,10 @@
           "gia": 6345,
           "tham_chieu": 6463,
           "mo_cua": 6437
+        },
+        "mo_lai": {
+          "san": "arabica",
+          "luc": "2026-12-29T16:15:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -1007,6 +997,20 @@
               "tu": "2027-01-08T01:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-28": {
+            "chu": "▼ 1,83%",
+            "mau": "giam"
+          },
+          "2026-12-29": {
+            "chu": "▼ 1,83%",
+            "mau": "giam"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
@@ -1019,7 +1023,7 @@
       {
         "ten": "Tỷ giá USD",
         "phu": "đồng/USD",
-        "gia": "25.680",
+        "gia": "25.760",
         "doi": null,
         "bieu_do_the_gioi": false,
         "bieu_do_ty_gia": true
