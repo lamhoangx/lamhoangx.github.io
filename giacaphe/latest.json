@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "date": "2026-12-28",
-  "updated_at": "2026-12-30T06:16:49+07:00",
+  "updated_at": "2026-12-30T07:55:13+07:00",
   "fallback_host": "https://giacaphe-s21fe.tail8cc2f2.ts.net/",
   "domestic": {
     "unit": "VND/kg",
@@ -49,7 +49,7 @@
   "fx": {
     "usd_vnd": 25680,
     "latest": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "value": 25740
     }
   },
@@ -636,28 +636,10 @@
       {
         "ten": "Robusta",
         "phu": "London · USD/⁠tấn\nPhiên Thứ 3, 29/12",
-        "mo_lai": {
-          "san": "robusta",
-          "luc": "2026-12-30T16:00:00+07:00"
-        },
         "gia": "2.864",
         "doi": {
           "chu": "▼ 0,9%",
           "mau": "giam"
-        },
-        "doi_ngay": {
-          "2026-12-29": {
-            "chu": "▼ 0,9%",
-            "mau": "giam"
-          },
-          "2026-12-30": {
-            "chu": "▼ 0,9%",
-            "mau": "giam"
-          },
-          "khac": {
-            "chu": "---",
-            "mau": null
-          }
         },
         "bieu_do_the_gioi": true,
         "exchange": "robusta",
@@ -673,6 +655,10 @@
           "gia": 2864,
           "tham_chieu": 2889,
           "mo_cua": 2841
+        },
+        "mo_lai": {
+          "san": "robusta",
+          "luc": "2026-12-30T16:00:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -827,33 +813,29 @@
               "tu": "2027-01-08T00:30:00+07:00"
             }
           ]
-        }
-      },
-      {
-        "ten": "Arabica",
-        "phu": "New York · USD/⁠tấn\nPhiên Thứ 3, 29/12",
-        "mo_lai": {
-          "san": "arabica",
-          "luc": "2026-12-30T16:15:00+07:00"
-        },
-        "gia": "6.236",
-        "doi": {
-          "chu": "▼ 1,72%",
-          "mau": "giam"
         },
         "doi_ngay": {
           "2026-12-29": {
-            "chu": "▼ 1,72%",
+            "chu": "▼ 0,9%",
             "mau": "giam"
           },
           "2026-12-30": {
-            "chu": "▼ 1,72%",
+            "chu": "▼ 0,9%",
             "mau": "giam"
           },
           "khac": {
             "chu": "---",
             "mau": null
           }
+        }
+      },
+      {
+        "ten": "Arabica",
+        "phu": "New York · USD/⁠tấn\nPhiên Thứ 3, 29/12",
+        "gia": "6.236",
+        "doi": {
+          "chu": "▼ 1,72%",
+          "mau": "giam"
         },
         "bieu_do_the_gioi": true,
         "exchange": "arabica",
@@ -869,6 +851,10 @@
           "gia": 6236,
           "tham_chieu": 6345,
           "mo_cua": 6392
+        },
+        "mo_lai": {
+          "san": "arabica",
+          "luc": "2026-12-30T16:15:00+07:00"
         },
         "phien": {
           "mo": "Đang mở cửa",
@@ -1023,6 +1009,20 @@
               "tu": "2027-01-08T01:30:00+07:00"
             }
           ]
+        },
+        "doi_ngay": {
+          "2026-12-29": {
+            "chu": "▼ 1,72%",
+            "mau": "giam"
+          },
+          "2026-12-30": {
+            "chu": "▼ 1,72%",
+            "mau": "giam"
+          },
+          "khac": {
+            "chu": "---",
+            "mau": null
+          }
         }
       },
       {
